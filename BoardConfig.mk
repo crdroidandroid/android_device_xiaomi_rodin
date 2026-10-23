@@ -6,6 +6,7 @@
 DEVICE_PATH := device/xiaomi/rodin
 KERNEL_PATH := $(DEVICE_PATH)-kernel
 BUILD_BROKEN_DUP_RULES := true
+BUILD_BROKEN_VENDOR_PROPERTY_NAMESPACE := true
 
 # Allow non-prefixed vendor properties required by hardcoded MediaTek audio blobs
 BUILD_BROKEN_VENDOR_PROPERTY_NAMESPACE := true
