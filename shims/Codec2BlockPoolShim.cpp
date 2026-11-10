@@ -21,8 +21,10 @@
 #include <utility>
 #include <mutex>
 #include <unordered_map>
+#include <dirent.h>
 #include <android/hardware_buffer.h>
 #include <vndk/hardware_buffer.h>
+#include <cutils/native_handle.h>
 
 #include <cstdlib>
 #include <cstring>
@@ -57,6 +59,18 @@ static const bool gIsDolbyVisionService = []() {
 }();
 
 /*
+ * Helper to inspect the current process's open file descriptor count.
+ */
+static int countOpenFds() {
+    DIR* d = opendir("/proc/self/fd");
+    if (!d) return -1;
+    int count = 0;
+    while (readdir(d)) count++;
+    closedir(d);
+    return count;
+}
+
+/*
  * Dolby Vision Slot-Cache Wrapper:
  * Bridges Android 17's per-frame dynamic buffer allocation back to the
  * slot-reusing semantics expected by legacy Dolby Vision decoder blobs.
@@ -65,29 +79,41 @@ static const bool gIsDolbyVisionService = []() {
  * completion acknowledgement, but the underlying GraphicBuffer remains alive
  * in BufferQueue and is recycled across frames with the same unique buffer ID.
  *
- * By retaining the canonical AHardwareBuffer in mCache across deallocate() calls,
- * subsequent allocate() calls hit the cache, immediately releasing the fresh
- * Binder-unpacked clone to destroy its duplicated DMA-BUF FDs, and returning the
- * cached buffer with an acquired reference.
+ * Crucially, Android's GraphicBuffer::free_handle() only invokes
+ * GraphicBufferMapper::freeBuffer() on the vendor mapper without calling
+ * native_handle_close() on the unflattened handle. In vendor Gralloc (Mali),
+ * mapper freeBuffer() unbinds userspace tracking but leaves the 3 duplicated
+ * DMA-BUF FDs open in the process table.
+ *
+ * By explicitly closing the fresh clone's native_handle via native_handle_close()
+ * before releasing the AHardwareBuffer, and returning the canonical cached buffer,
+ * the 3 duplicated FDs per frame are synchronously destroyed, preventing the
+ * 32,768 process descriptor limit exhaustion.
  */
 class DolbyIgbaSlotCacheWrapper : public C2IgbaInterface {
 public:
     explicit DolbyIgbaSlotCacheWrapper(std::shared_ptr<C2IgbaInterface> underlying)
         : mUnderlying(std::move(underlying)) {
-        ALOGI("shim: DolbyIgbaSlotCacheWrapper attached to Dolby Vision pipeline");
+        ALOGI("shim: DolbyIgbaSlotCacheWrapper attached to Dolby Vision pipeline (initial openFDs=%d)",
+              countOpenFds());
     }
 
     ~DolbyIgbaSlotCacheWrapper() override {
         std::lock_guard<std::mutex> lock(mLock);
         for (auto& [id, ahwb] : mCache) {
             if (ahwb) {
+                const native_handle_t* h = AHardwareBuffer_getNativeHandle(ahwb);
+                if (h) {
+                    native_handle_close(h);
+                }
                 AHardwareBuffer_release(ahwb);
             }
         }
-        ALOGI("shim: DolbyIgbaSlotCacheWrapper destroyed: %zu buffers purged, total hits=%" PRIu64 ", misses=%" PRIu64,
+        ALOGI("shim: DolbyIgbaSlotCacheWrapper destroyed: %zu buffers purged, total hits=%" PRIu64 ", misses=%" PRIu64 ", final openFDs=%d",
               mCache.size(),
               static_cast<uint64_t>(mHits.load()),
-              static_cast<uint64_t>(mMisses.load()));
+              static_cast<uint64_t>(mMisses.load()),
+              countOpenFds());
         mCache.clear();
     }
 
@@ -118,8 +144,12 @@ public:
         std::lock_guard<std::mutex> lock(mLock);
         auto it = mCache.find(bid);
         if (it != mCache.end() && it->second != nullptr) {
-            // Canonical buffer already cached: drop the Binder-unpacked clone
-            // immediately to close its newly duplicated FDs.
+            // Canonical buffer already cached: explicitly close the duplicated DMA-BUF FDs
+            // in the freshly unmarshalled Binder clone before releasing it.
+            const native_handle_t* h = AHardwareBuffer_getNativeHandle(freshAhwb);
+            if (h) {
+                native_handle_close(h);
+            }
             AHardwareBuffer_release(freshAhwb);
 
             // Return the canonical cached instance with an acquired refcount.
@@ -128,8 +158,8 @@ public:
 
             uint64_t hits = ++mHits;
             if (hits == 1 || (hits % 600 == 0)) {
-                ALOGI("shim: Dolby Vision IGBA cache HIT #%" PRIu64 " (bid=%" PRIu64 ", poolSize=%zu, FDs recycled)",
-                      hits, bid, mCache.size());
+                ALOGI("shim: Dolby Vision IGBA cache HIT #%" PRIu64 " (bid=%" PRIu64 ", poolSize=%zu, openFDs=%d)",
+                      hits, bid, mCache.size(), countOpenFds());
             }
             return C2_OK;
         }
@@ -140,6 +170,10 @@ public:
         if (mCache.size() >= kMaxCacheEntries) {
             auto oldest = mCache.begin();
             if (oldest->second) {
+                const native_handle_t* h = AHardwareBuffer_getNativeHandle(oldest->second);
+                if (h) {
+                    native_handle_close(h);
+                }
                 AHardwareBuffer_release(oldest->second);
             }
             mCache.erase(oldest);
@@ -150,8 +184,8 @@ public:
         *pBuf = freshAhwb;
 
         uint64_t misses = ++mMisses;
-        ALOGI("shim: Dolby Vision IGBA cache MISS #%" PRIu64 " (bid=%" PRIu64 ", poolSize=%zu)",
-              misses, bid, mCache.size());
+        ALOGI("shim: Dolby Vision IGBA cache MISS #%" PRIu64 " (bid=%" PRIu64 ", poolSize=%zu, openFDs=%d)",
+              misses, bid, mCache.size(), countOpenFds());
         return C2_OK;
     }
 
