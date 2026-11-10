@@ -18,6 +18,10 @@
 #include <atomic>
 #include <memory>
 #include <utility>
+#include <mutex>
+#include <unordered_map>
+#include <android/hardware_buffer.h>
+#include <vndk/hardware_buffer.h>
 
 #include <cstdlib>
 #include <cstring>
@@ -50,6 +54,100 @@ static const bool gIsDolbyVisionService = []() {
                     name,
                     "vendor.dolby.media.c2-service-vision") == 0;
 }();
+
+/*
+ * Dolby Vision Slot-Cache Wrapper:
+ * Bridges Android 17's per-frame dynamic buffer allocation back to the
+ * slot-reusing semantics expected by legacy Dolby Vision decoder blobs.
+ *
+ * Without this, each frame deserialized by Binder creates new duplicated
+ * DMA-BUF file descriptors, which leak inside the unpatched vendor blob
+ * until the 32,768 FD ceiling is hit (~7.5 minutes).
+ */
+class DolbyIgbaSlotCacheWrapper : public C2IgbaInterface {
+public:
+    explicit DolbyIgbaSlotCacheWrapper(std::shared_ptr<C2IgbaInterface> underlying)
+        : mUnderlying(std::move(underlying)) {
+        ALOGI("shim: DolbyIgbaSlotCacheWrapper attached to Dolby Vision pipeline");
+    }
+
+    ~DolbyIgbaSlotCacheWrapper() override {
+        std::lock_guard<std::mutex> lock(mLock);
+        for (auto& [id, ahwb] : mCache) {
+            if (ahwb) {
+                AHardwareBuffer_release(ahwb);
+            }
+        }
+        mCache.clear();
+        ALOGI("shim: DolbyIgbaSlotCacheWrapper destroyed, cache purged");
+    }
+
+    c2_status_t allocate(
+            uint32_t width, uint32_t height, uint32_t format, uint64_t usage,
+            AHardwareBuffer **pBuf, int *syncFence) override {
+        if (!pBuf || !mUnderlying) {
+            return C2_BAD_VALUE;
+        }
+
+        AHardwareBuffer* freshAhwb = nullptr;
+        c2_status_t res = mUnderlying->allocate(width, height, format, usage, &freshAhwb, syncFence);
+        if (res != C2_OK || !freshAhwb) {
+            return res;
+        }
+
+        uint64_t bid = 0;
+        if (__builtin_available(android __ANDROID_API_T__, *)) {
+            if (AHardwareBuffer_getId(freshAhwb, &bid) != 0 || bid == 0) {
+                *pBuf = freshAhwb;
+                return C2_OK;
+            }
+        } else {
+            *pBuf = freshAhwb;
+            return C2_OK;
+        }
+
+        std::lock_guard<std::mutex> lock(mLock);
+        auto it = mCache.find(bid);
+        if (it != mCache.end() && it->second != nullptr) {
+            // Canonical buffer already cached: drop the Binder-unpacked clone
+            // immediately to close its newly duplicated FDs.
+            AHardwareBuffer_release(freshAhwb);
+
+            // Return the canonical cached instance with an acquired refcount.
+            AHardwareBuffer_acquire(it->second);
+            *pBuf = it->second;
+            return C2_OK;
+        }
+
+        // First time seeing this buffer ID (initial pool allocation): cache it.
+        AHardwareBuffer_acquire(freshAhwb);
+        mCache[bid] = freshAhwb;
+        *pBuf = freshAhwb;
+        return C2_OK;
+    }
+
+    c2_status_t deallocate(uint64_t ahwbId, bool *deallocated) override {
+        if (!mUnderlying) {
+            return C2_BAD_VALUE;
+        }
+        {
+            std::lock_guard<std::mutex> lock(mLock);
+            auto it = mCache.find(ahwbId);
+            if (it != mCache.end()) {
+                if (it->second) {
+                    AHardwareBuffer_release(it->second);
+                }
+                mCache.erase(it);
+            }
+        }
+        return mUnderlying->deallocate(ahwbId, deallocated);
+    }
+
+private:
+    const std::shared_ptr<C2IgbaInterface> mUnderlying;
+    std::mutex mLock;
+    std::unordered_map<uint64_t, AHardwareBuffer*> mCache;
+};
 
 
 /*
@@ -106,14 +204,18 @@ static C2PlatformAllocatorDescV2 toV2(
             legacy.blockFenceSupport;
 
     if (legacy.igba) {
-        v2.igba = 
-            std::make_shared<C2IgbaInterfaceImpl>(legacy.igba);
+        auto baseIgba = std::make_shared<C2IgbaInterfaceImpl>(legacy.igba);
+        if (gIsDolbyVisionService) {
+            v2.igba = std::make_shared<DolbyIgbaSlotCacheWrapper>(baseIgba);
+        } else {
+            v2.igba = baseIgba;
+        }
 
         v2.waitableFd = std::move(legacy.waitableFd);
 
-        ALOGW("shim: normal IGBA allocator=%u legacyIgba=%p wrappedIgba=%p fd=%d",
+        ALOGW("shim: normal IGBA allocator=%u legacyIgba=%p wrappedIgba=%p fd=%d (dolbyCache=%d)",
               static_cast<unsigned>(legacy.allocatorId), legacy.igba.get(),
-              v2.igba.get(), v2.waitableFd.get());
+              v2.igba.get(), v2.waitableFd.get(), gIsDolbyVisionService);
     }
 
     return v2;
