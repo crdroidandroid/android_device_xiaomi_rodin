@@ -107,17 +107,7 @@
     </effects>
 
     <postprocess>
-        <!-- Disabled dlb_music_listener to prevent parameter update storm on app switch
-        <stream type="music">
-            <apply effect="dlb_music_listener"/>
-        </stream>
-        -->
-        <stream type="ring">
-            <apply effect="dlb_ring_listener"/> <!--DOLBY ADD-->
-        </stream>
-        <stream type="alarm">
-            <apply effect="dlb_alarm_listener"/> <!--DOLBY ADD-->
-        </stream>
+        <!-- Disconnected dlb_*_listener hooks to prevent out_write deadlocks on MTK tinysys -->
     </postprocess>
 
     <preprocess>
