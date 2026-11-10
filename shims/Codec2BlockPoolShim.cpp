@@ -16,6 +16,7 @@
  */
 
 #include <atomic>
+#include <cinttypes>
 #include <memory>
 #include <utility>
 #include <mutex>
@@ -60,9 +61,14 @@ static const bool gIsDolbyVisionService = []() {
  * Bridges Android 17's per-frame dynamic buffer allocation back to the
  * slot-reusing semantics expected by legacy Dolby Vision decoder blobs.
  *
- * Without this, each frame deserialized by Binder creates new duplicated
- * DMA-BUF file descriptors, which leak inside the unpatched vendor blob
- * until the 32,768 FD ceiling is hit (~7.5 minutes).
+ * In Android 17, C2IgbaBlockPoolData calls deallocate() per frame as a render
+ * completion acknowledgement, but the underlying GraphicBuffer remains alive
+ * in BufferQueue and is recycled across frames with the same unique buffer ID.
+ *
+ * By retaining the canonical AHardwareBuffer in mCache across deallocate() calls,
+ * subsequent allocate() calls hit the cache, immediately releasing the fresh
+ * Binder-unpacked clone to destroy its duplicated DMA-BUF FDs, and returning the
+ * cached buffer with an acquired reference.
  */
 class DolbyIgbaSlotCacheWrapper : public C2IgbaInterface {
 public:
@@ -78,8 +84,11 @@ public:
                 AHardwareBuffer_release(ahwb);
             }
         }
+        ALOGI("shim: DolbyIgbaSlotCacheWrapper destroyed: %zu buffers purged, total hits=%" PRIu64 ", misses=%" PRIu64,
+              mCache.size(),
+              static_cast<uint64_t>(mHits.load()),
+              static_cast<uint64_t>(mMisses.load()));
         mCache.clear();
-        ALOGI("shim: DolbyIgbaSlotCacheWrapper destroyed, cache purged");
     }
 
     c2_status_t allocate(
@@ -116,13 +125,33 @@ public:
             // Return the canonical cached instance with an acquired refcount.
             AHardwareBuffer_acquire(it->second);
             *pBuf = it->second;
+
+            uint64_t hits = ++mHits;
+            if (hits == 1 || (hits % 600 == 0)) {
+                ALOGI("shim: Dolby Vision IGBA cache HIT #%" PRIu64 " (bid=%" PRIu64 ", poolSize=%zu, FDs recycled)",
+                      hits, bid, mCache.size());
+            }
             return C2_OK;
         }
 
-        // First time seeing this buffer ID (initial pool allocation): cache it.
+        // Cache miss: initial pool allocation or adaptive bitrate step.
+        // Cap upper bound to NUM_BUFFER_SLOTS (64) to guard against unbounded growth across resolution changes.
+        static constexpr size_t kMaxCacheEntries = 64;
+        if (mCache.size() >= kMaxCacheEntries) {
+            auto oldest = mCache.begin();
+            if (oldest->second) {
+                AHardwareBuffer_release(oldest->second);
+            }
+            mCache.erase(oldest);
+        }
+
         AHardwareBuffer_acquire(freshAhwb);
         mCache[bid] = freshAhwb;
         *pBuf = freshAhwb;
+
+        uint64_t misses = ++mMisses;
+        ALOGI("shim: Dolby Vision IGBA cache MISS #%" PRIu64 " (bid=%" PRIu64 ", poolSize=%zu)",
+              misses, bid, mCache.size());
         return C2_OK;
     }
 
@@ -130,16 +159,11 @@ public:
         if (!mUnderlying) {
             return C2_BAD_VALUE;
         }
-        {
-            std::lock_guard<std::mutex> lock(mLock);
-            auto it = mCache.find(ahwbId);
-            if (it != mCache.end()) {
-                if (it->second) {
-                    AHardwareBuffer_release(it->second);
-                }
-                mCache.erase(it);
-            }
-        }
+        // In Android 17, deallocate() is invoked per frame when C2IgbaBlockPoolData
+        // destroys the C2GraphicBlock after display. The physical GraphicBuffer is
+        // recycled in BufferQueue and will reappear in subsequent allocate() calls.
+        // DO NOT erase from mCache here; retain the canonical AHardwareBuffer reference
+        // so allocate() continues to hit the cache and suppress FD duplication.
         return mUnderlying->deallocate(ahwbId, deallocated);
     }
 
@@ -147,6 +171,8 @@ private:
     const std::shared_ptr<C2IgbaInterface> mUnderlying;
     std::mutex mLock;
     std::unordered_map<uint64_t, AHardwareBuffer*> mCache;
+    std::atomic<uint64_t> mHits{0};
+    std::atomic<uint64_t> mMisses{0};
 };
 
 
