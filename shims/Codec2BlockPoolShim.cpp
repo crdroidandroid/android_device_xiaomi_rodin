@@ -59,15 +59,60 @@ static const bool gIsDolbyVisionService = []() {
 }();
 
 /*
- * Helper to inspect the current process's open file descriptor count.
+ * Helper to inspect the current process's open file descriptor count and categories.
  */
-static int countOpenFds() {
+static int countOpenFds(int* outDma = nullptr, int* outSync = nullptr) {
     DIR* d = opendir("/proc/self/fd");
     if (!d) return -1;
     int count = 0;
-    while (readdir(d)) count++;
+    int dma = 0;
+    int sync = 0;
+    struct dirent* de;
+    while ((de = readdir(d))) {
+        if (de->d_name[0] == '.') continue;
+        count++;
+        if (outDma || outSync) {
+            char path[64];
+            snprintf(path, sizeof(path), "/proc/self/fd/%s", de->d_name);
+            char target[256];
+            ssize_t len = readlink(path, target, sizeof(target) - 1);
+            if (len > 0) {
+                target[len] = '\0';
+                if (strstr(target, "dmabuf")) {
+                    dma++;
+                } else if (strstr(target, "sync")) {
+                    sync++;
+                }
+            }
+        }
+    }
     closedir(d);
+    if (outDma) *outDma = dma;
+    if (outSync) *outSync = sync;
     return count;
+}
+
+static void logSampleFds(int numSamples = 5) {
+    DIR* d = opendir("/proc/self/fd");
+    if (!d) return;
+    struct dirent* de;
+    int logged = 0;
+    while ((de = readdir(d)) && logged < numSamples) {
+        if (de->d_name[0] == '.') continue;
+        int fd = atoi(de->d_name);
+        if (fd > 50) {
+            char path[64];
+            snprintf(path, sizeof(path), "/proc/self/fd/%s", de->d_name);
+            char target[256];
+            ssize_t len = readlink(path, target, sizeof(target) - 1);
+            if (len > 0) {
+                target[len] = '\0';
+                ALOGI("shim: sample open fd %d -> %s", fd, target);
+                logged++;
+            }
+        }
+    }
+    closedir(d);
 }
 
 /*
@@ -158,8 +203,13 @@ public:
 
             uint64_t hits = ++mHits;
             if (hits == 1 || (hits % 600 == 0)) {
-                ALOGI("shim: Dolby Vision IGBA cache HIT #%" PRIu64 " (bid=%" PRIu64 ", poolSize=%zu, openFDs=%d)",
-                      hits, bid, mCache.size(), countOpenFds());
+                int dma = 0, sync = 0;
+                int total = countOpenFds(&dma, &sync);
+                ALOGI("shim: Dolby Vision IGBA cache HIT #%" PRIu64 " (bid=%" PRIu64 ", poolSize=%zu, fds=%d [dma=%d, sync=%d], freshHandle=%p fds=%d)",
+                      hits, bid, mCache.size(), total, dma, sync, h, h ? h->numFds : -1);
+                if (hits == 1 || (hits % 1800 == 0)) {
+                    logSampleFds(5);
+                }
             }
             return C2_OK;
         }
@@ -184,8 +234,10 @@ public:
         *pBuf = freshAhwb;
 
         uint64_t misses = ++mMisses;
-        ALOGI("shim: Dolby Vision IGBA cache MISS #%" PRIu64 " (bid=%" PRIu64 ", poolSize=%zu, openFDs=%d)",
-              misses, bid, mCache.size(), countOpenFds());
+        int dma = 0, sync = 0;
+        int total = countOpenFds(&dma, &sync);
+        ALOGI("shim: Dolby Vision IGBA cache MISS #%" PRIu64 " (bid=%" PRIu64 ", poolSize=%zu, fds=%d [dma=%d, sync=%d])",
+              misses, bid, mCache.size(), total, dma, sync);
         return C2_OK;
     }
 
@@ -266,6 +318,10 @@ static C2PlatformAllocatorDescV2 toV2(
     if (legacy.igba) {
         auto baseIgba = std::make_shared<C2IgbaInterfaceImpl>(legacy.igba);
         if (gIsDolbyVisionService) {
+            // Legacy Dolby Vision decoder blobs do not consume or wait on output block
+            // fences, leaking the sync fence FD on every frame. Forcing blockFenceSupport
+            // to false makes C2IgbaBlockPool synchronously wait and close the fence.
+            v2.blockFenceSupport = false;
             v2.igba = std::make_shared<DolbyIgbaSlotCacheWrapper>(baseIgba);
         } else {
             v2.igba = baseIgba;
