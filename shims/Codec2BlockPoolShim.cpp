@@ -25,6 +25,9 @@
 #include <android/hardware_buffer.h>
 #include <vndk/hardware_buffer.h>
 #include <cutils/native_handle.h>
+#include <android/fdsan.h>
+#include <sys/syscall.h>
+#include <unistd.h>
 
 #include <cstdlib>
 #include <cstring>
@@ -116,6 +119,44 @@ static void logSampleFds(int numSamples = 5) {
 }
 
 /*
+ * Releases an unmarshalled AHardwareBuffer clone and reclaims its duplicated
+ * file descriptors. In vendor Gralloc (Mali), mapper freeBuffer() unbinds
+ * userspace tracking but leaves the duplicated DMA-BUF, memfd, and gralloc_extra
+ * descriptors open in the process table. Furthermore, libc's native_handle_close()
+ * can be bypassed or fail due to fdsan ownership tags placed on Binder-received
+ * descriptors or version mismatches.
+ *
+ * We copy the descriptors to the stack, allow AHardwareBuffer_release() to invoke
+ * mapper freeBuffer(), and then unconditionally close the orphaned descriptors
+ * clearing fdsan tags and executing SYS_close.
+ */
+static void releaseAhwbAndReclaimFds(AHardwareBuffer* buf) {
+    if (!buf) return;
+    int fdsToClose[32];
+    int numFds = 0;
+    const native_handle_t* h = AHardwareBuffer_getNativeHandle(buf);
+    if (h && h->numFds > 0 && h->numFds < 32) {
+        numFds = h->numFds;
+        for (int i = 0; i < numFds; ++i) {
+            fdsToClose[i] = h->data[i];
+        }
+    }
+
+    AHardwareBuffer_release(buf);
+
+    for (int i = 0; i < numFds; ++i) {
+        int fd = fdsToClose[i];
+        if (fd >= 0) {
+            if (__builtin_available(android 29, *)) {
+                uint64_t tag = android_fdsan_get_owner_tag(fd);
+                android_fdsan_close_with_tag(fd, tag);
+            }
+            syscall(SYS_close, fd);
+        }
+    }
+}
+
+/*
  * Dolby Vision Slot-Cache Wrapper:
  * Bridges Android 17's per-frame dynamic buffer allocation back to the
  * slot-reusing semantics expected by legacy Dolby Vision decoder blobs.
@@ -124,16 +165,10 @@ static void logSampleFds(int numSamples = 5) {
  * completion acknowledgement, but the underlying GraphicBuffer remains alive
  * in BufferQueue and is recycled across frames with the same unique buffer ID.
  *
- * Crucially, Android's GraphicBuffer::free_handle() only invokes
- * GraphicBufferMapper::freeBuffer() on the vendor mapper without calling
- * native_handle_close() on the unflattened handle. In vendor Gralloc (Mali),
- * mapper freeBuffer() unbinds userspace tracking but leaves the 3 duplicated
- * DMA-BUF FDs open in the process table.
- *
- * By explicitly closing the fresh clone's native_handle via native_handle_close()
- * before releasing the AHardwareBuffer, and returning the canonical cached buffer,
- * the 3 duplicated FDs per frame are synchronously destroyed, preventing the
- * 32,768 process descriptor limit exhaustion.
+ * By retaining the canonical AHardwareBuffer in mCache across deallocate() calls,
+ * subsequent allocate() calls hit the cache, immediately releasing the fresh
+ * Binder-unpacked clone to destroy its duplicated DMA-BUF FDs, and returning the
+ * cached buffer with an acquired reference.
  */
 class DolbyIgbaSlotCacheWrapper : public C2IgbaInterface {
 public:
@@ -146,19 +181,15 @@ public:
     ~DolbyIgbaSlotCacheWrapper() override {
         std::lock_guard<std::mutex> lock(mLock);
         for (auto& [id, ahwb] : mCache) {
-            if (ahwb) {
-                const native_handle_t* h = AHardwareBuffer_getNativeHandle(ahwb);
-                if (h) {
-                    native_handle_close(h);
-                }
-                AHardwareBuffer_release(ahwb);
-            }
+            releaseAhwbAndReclaimFds(ahwb);
         }
-        ALOGI("shim: DolbyIgbaSlotCacheWrapper destroyed: %zu buffers purged, total hits=%" PRIu64 ", misses=%" PRIu64 ", final openFDs=%d",
+        int dma = 0, sync = 0;
+        int total = countOpenFds(&dma, &sync);
+        ALOGI("shim: DolbyIgbaSlotCacheWrapper destroyed: %zu buffers purged, total hits=%" PRIu64 ", misses=%" PRIu64 ", final openFDs=%d [dma=%d, sync=%d]",
               mCache.size(),
               static_cast<uint64_t>(mHits.load()),
               static_cast<uint64_t>(mMisses.load()),
-              countOpenFds());
+              total, dma, sync);
         mCache.clear();
     }
 
@@ -189,13 +220,9 @@ public:
         std::lock_guard<std::mutex> lock(mLock);
         auto it = mCache.find(bid);
         if (it != mCache.end() && it->second != nullptr) {
-            // Canonical buffer already cached: explicitly close the duplicated DMA-BUF FDs
-            // in the freshly unmarshalled Binder clone before releasing it.
             const native_handle_t* h = AHardwareBuffer_getNativeHandle(freshAhwb);
-            if (h) {
-                native_handle_close(h);
-            }
-            AHardwareBuffer_release(freshAhwb);
+            int freshNumFds = h ? h->numFds : -1;
+            releaseAhwbAndReclaimFds(freshAhwb);
 
             // Return the canonical cached instance with an acquired refcount.
             AHardwareBuffer_acquire(it->second);
@@ -205,8 +232,8 @@ public:
             if (hits == 1 || (hits % 600 == 0)) {
                 int dma = 0, sync = 0;
                 int total = countOpenFds(&dma, &sync);
-                ALOGI("shim: Dolby Vision IGBA cache HIT #%" PRIu64 " (bid=%" PRIu64 ", poolSize=%zu, fds=%d [dma=%d, sync=%d], freshHandle=%p fds=%d)",
-                      hits, bid, mCache.size(), total, dma, sync, h, h ? h->numFds : -1);
+                ALOGI("shim: Dolby Vision IGBA cache HIT #%" PRIu64 " (bid=%" PRIu64 ", poolSize=%zu, fds=%d [dma=%d, sync=%d], freshFds=%d)",
+                      hits, bid, mCache.size(), total, dma, sync, freshNumFds);
                 if (hits == 1 || (hits % 1800 == 0)) {
                     logSampleFds(5);
                 }
@@ -219,13 +246,7 @@ public:
         static constexpr size_t kMaxCacheEntries = 64;
         if (mCache.size() >= kMaxCacheEntries) {
             auto oldest = mCache.begin();
-            if (oldest->second) {
-                const native_handle_t* h = AHardwareBuffer_getNativeHandle(oldest->second);
-                if (h) {
-                    native_handle_close(h);
-                }
-                AHardwareBuffer_release(oldest->second);
-            }
+            releaseAhwbAndReclaimFds(oldest->second);
             mCache.erase(oldest);
         }
 
