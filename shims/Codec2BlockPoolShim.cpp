@@ -17,6 +17,8 @@
 
 #include <atomic>
 #include <cinttypes>
+#include <climits>
+#include <dlfcn.h>
 #include <memory>
 #include <utility>
 #include <mutex>
@@ -483,6 +485,137 @@ int createCodec2BlockPool(
     }
 
     return ret;
+}
+
+/*
+ * In AOSP, WrapNativeCodec2AhwbHandle calls native_handle_clone(handle),
+ * duplicating (dup) all file descriptors (DMA-BUF, memfd, gralloc_extra)
+ * on every single frame. Because Dolby Vision decoders cycle buffers continuously
+ * and C2AllocationGralloc deletes the handle via native_handle_delete() without
+ * native_handle_close(), these duplicated file descriptors leak indefinitely
+ * until RLIMIT_NOFILE (32768) is exhausted after ~8.5 minutes.
+ *
+ * For Dolby Vision, we provide a true non-owning wrap: we copy the native handle
+ * structure and descriptor integers directly from the cached canonical handle
+ * WITHOUT duplicating descriptors. The descriptors remain owned and kept alive
+ * by DolbyIgbaSlotCacheWrapper::mCache, completely eliminating the descriptor leak.
+ */
+C2Handle *WrapNativeCodec2AhwbHandle(
+        const native_handle_t *const handle,
+        uint32_t width, uint32_t height, uint32_t format, uint64_t usage, uint32_t stride,
+        uint64_t origId) {
+    if (!handle) return nullptr;
+
+    if (gIsDolbyVisionService) {
+        struct ExtraData {
+            uint32_t width;
+            uint32_t height;
+            uint32_t format;
+            uint32_t usage_lo;
+            uint32_t usage_hi;
+            uint32_t stride;
+            uint32_t origId_lo;
+            uint32_t origId_hi;
+            uint32_t magic;
+        };
+        static constexpr uint32_t MAGIC = '\xc2hw\x00';
+        static constexpr int NUM_INTS = sizeof(ExtraData) / sizeof(int);
+
+        if ((size_t)handle->version != sizeof(native_handle_t) ||
+            handle->numFds < 0 || handle->numInts < 0 ||
+            handle->numInts > int((INT_MAX - handle->version) / sizeof(int)) - NUM_INTS - handle->numFds) {
+            return nullptr;
+        }
+
+        native_handle_t *res = native_handle_create(handle->numFds, handle->numInts + NUM_INTS);
+        if (!res) return nullptr;
+
+        memcpy(&res->data, &handle->data, sizeof(int) * (handle->numFds + handle->numInts));
+        ExtraData *xd = reinterpret_cast<ExtraData *>(
+                &res->data[res->numFds + res->numInts - NUM_INTS]);
+        *xd = {
+            width, height, format,
+            uint32_t(usage & 0xFFFFFFFF), uint32_t(usage >> 32),
+            stride,
+            uint32_t(origId & 0xFFFFFFFF), uint32_t(origId >> 32),
+            MAGIC
+        };
+
+        static std::atomic<uint64_t> sWrapCount{0};
+        uint64_t cnt = ++sWrapCount;
+        if (cnt == 1 || (cnt % 600 == 0)) {
+            int dma = 0, sync = 0;
+            int total = countOpenFds(&dma, &sync);
+            ALOGI("shim: WrapNativeCodec2AhwbHandle #%" PRIu64 " (origId=%" PRIu64 ", zero-dup active, fds=%d [dma=%d, sync=%d])",
+                  cnt, origId, total, dma, sync);
+        }
+
+        return reinterpret_cast<C2Handle *>(res);
+    }
+
+    using RealFn = C2Handle* (*)(const native_handle_t*, uint32_t, uint32_t, uint32_t, uint64_t, uint32_t, uint64_t);
+    static RealFn sRealFn = reinterpret_cast<RealFn>(
+            dlsym(RTLD_NEXT, "_ZN7android26WrapNativeCodec2AhwbHandleEPK13native_handlejjjmjm"));
+    if (sRealFn) {
+        return sRealFn(handle, width, height, format, usage, stride, origId);
+    }
+    return nullptr;
+}
+
+C2Handle *WrapNativeCodec2GrallocHandle(
+        const native_handle_t *const handle,
+        uint32_t width, uint32_t height, uint32_t format, uint64_t usage, uint32_t stride,
+        uint32_t generation, uint64_t igbp_id, uint32_t igbp_slot) {
+    if (!handle) return nullptr;
+
+    if (gIsDolbyVisionService) {
+        struct ExtraData {
+            uint32_t width;
+            uint32_t height;
+            uint32_t format;
+            uint32_t usage_lo;
+            uint32_t usage_hi;
+            uint32_t stride;
+            uint32_t generation;
+            uint32_t igbp_id_lo;
+            uint32_t igbp_id_hi;
+            uint32_t igbp_slot;
+            uint32_t magic;
+        };
+        static constexpr uint32_t MAGIC = '\xc2gr\x00';
+        static constexpr int NUM_INTS = sizeof(ExtraData) / sizeof(int);
+
+        if ((size_t)handle->version != sizeof(native_handle_t) ||
+            handle->numFds < 0 || handle->numInts < 0 ||
+            handle->numInts > int((INT_MAX - handle->version) / sizeof(int)) - NUM_INTS - handle->numFds) {
+            return nullptr;
+        }
+
+        native_handle_t *res = native_handle_create(handle->numFds, handle->numInts + NUM_INTS);
+        if (!res) return nullptr;
+
+        memcpy(&res->data, &handle->data, sizeof(int) * (handle->numFds + handle->numInts));
+        ExtraData *xd = reinterpret_cast<ExtraData *>(
+                &res->data[res->numFds + res->numInts - NUM_INTS]);
+        *xd = {
+            width, height, format,
+            uint32_t(usage & 0xFFFFFFFF), uint32_t(usage >> 32),
+            stride, generation,
+            uint32_t(igbp_id & 0xFFFFFFFF), uint32_t(igbp_id >> 32),
+            uint32_t(igbp_slot),
+            MAGIC
+        };
+
+        return reinterpret_cast<C2Handle *>(res);
+    }
+
+    using RealFn = C2Handle* (*)(const native_handle_t*, uint32_t, uint32_t, uint32_t, uint64_t, uint32_t, uint32_t, uint64_t, uint32_t);
+    static RealFn sRealFn = reinterpret_cast<RealFn>(
+            dlsym(RTLD_NEXT, "_ZN7android29WrapNativeCodec2GrallocHandleEPK13native_handlejjjmjjmj"));
+    if (sRealFn) {
+        return sRealFn(handle, width, height, format, usage, stride, generation, igbp_id, igbp_slot);
+    }
+    return nullptr;
 }
 
 }  // namespace android
