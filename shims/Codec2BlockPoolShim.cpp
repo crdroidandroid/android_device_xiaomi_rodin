@@ -167,6 +167,16 @@ C2Handle *WrapNativeCodec2AhwbHandle(
         uint32_t width, uint32_t height, uint32_t format, uint64_t usage, uint32_t stride,
         uint64_t origId);
 
+class DolbyBlockPoolWrapper;
+
+/*
+ * Cache of wrapped Dolby BlockPools by local ID.
+ * Weak references ensure we don't leak or prevent timely destruction of pools
+ * when the decoding session finishes.
+ */
+static std::mutex sWrappedPoolMutex;
+static std::unordered_map<C2BlockPool::local_id_t, std::weak_ptr<DolbyBlockPoolWrapper>> sWrappedPools;
+
 /*
  * Dolby Vision BlockPool Wrapper:
  * Directly intercepts fetchGraphicBlock() on the C2BlockPool returned to the
@@ -221,6 +231,10 @@ public:
     }
 
     ~DolbyBlockPoolWrapper() override {
+        {
+            std::lock_guard<std::mutex> lock(sWrappedPoolMutex);
+            sWrappedPools.erase(mLocalId);
+        }
         std::lock_guard<std::mutex> lock(mLock);
         for (auto& [bid, ahwb] : mAhwbCache) {
             releaseAhwbAndReclaimFds(ahwb);
@@ -617,10 +631,16 @@ int filterWrapper_createBlockPool(
             }
             ::android::base::unique_fd waitFd(dupWaitFd);
             dupWaitFd = -1;
-            *pool = std::make_shared<DolbyBlockPoolWrapper>(
+            auto wrapper = std::make_shared<DolbyBlockPoolWrapper>(
                     *pool, grallocAlloc, v2.igba, std::move(waitFd),
                     (*pool)->getLocalId(), (*pool)->getAllocatorId());
-            ALOGW("shim: FILTER DOLBY wrapped pool=%p with DolbyBlockPoolWrapper", pool->get());
+            *pool = wrapper;
+            {
+                std::lock_guard<std::mutex> lock(sWrappedPoolMutex);
+                sWrappedPools[wrapper->getLocalId()] = wrapper;
+            }
+            ALOGW("shim: FILTER DOLBY wrapped pool=%p with DolbyBlockPoolWrapper (id=%" PRIu64 ")",
+                  pool->get(), static_cast<uint64_t>(wrapper->getLocalId()));
         }
     }
 
@@ -698,10 +718,16 @@ int createCodec2BlockPool(
             }
             ::android::base::unique_fd waitFd(dupWaitFd);
             dupWaitFd = -1;
-            *pool = std::make_shared<DolbyBlockPoolWrapper>(
+            auto wrapper = std::make_shared<DolbyBlockPoolWrapper>(
                     *pool, grallocAlloc, v2.igba, std::move(waitFd),
                     (*pool)->getLocalId(), (*pool)->getAllocatorId());
-            ALOGW("shim: FREE DOLBY wrapped pool=%p with DolbyBlockPoolWrapper", pool->get());
+            *pool = wrapper;
+            {
+                std::lock_guard<std::mutex> lock(sWrappedPoolMutex);
+                sWrappedPools[wrapper->getLocalId()] = wrapper;
+            }
+            ALOGW("shim: FREE DOLBY wrapped pool=%p with DolbyBlockPoolWrapper (id=%" PRIu64 ")",
+                  pool->get(), static_cast<uint64_t>(wrapper->getLocalId()));
         }
     }
 
@@ -841,6 +867,79 @@ C2Handle *WrapNativeCodec2GrallocHandle(
         return sRealFn(handle, width, height, format, usage, stride, generation, igbp_id, igbp_slot);
     }
     return nullptr;
+}
+
+/*
+ * Intercepted android::GetCodec2BlockPool:
+ *
+ * When the Dolby Vision HAL decoders (c2.dolby.hevc.sec.dec.so and c2.dolby.hevc.dec.so)
+ * start decoding, DolbyVisionC2DecComponent::fetchBlockPool() calls:
+ *     android::GetCodec2BlockPool(id, component, &mBlockPool)
+ *
+ * In stock AOSP, GetCodec2BlockPool queries the internal cache in C2Store.cpp
+ * which only holds the raw unwrapped C2IgbaBlockPool.
+ *
+ * By intercepting GetCodec2BlockPool here, we return the cached DolbyBlockPoolWrapper
+ * that was registered during Component::createBlockPool. This ensures the decoder
+ * fetches all graphic blocks through DolbyBlockPoolWrapper, eliminating the handle
+ * cloning and file descriptor leak.
+ */
+c2_status_t GetCodec2BlockPool(
+        C2BlockPool::local_id_t id,
+        std::shared_ptr<const C2Component> component,
+        std::shared_ptr<C2BlockPool> *pool)
+    asm("_ZN7android18GetCodec2BlockPoolEmNSt3__110shared_ptrIK11C2ComponentEEPNS1_I11C2BlockPoolEE");
+
+c2_status_t GetCodec2BlockPool(
+        C2BlockPool::local_id_t id,
+        std::shared_ptr<const C2Component> component,
+        std::shared_ptr<C2BlockPool> *pool) {
+    if (!pool) {
+        return C2_BAD_VALUE;
+    }
+    pool->reset();
+
+    {
+        std::lock_guard<std::mutex> lock(sWrappedPoolMutex);
+        auto it = sWrappedPools.find(id);
+        if (it != sWrappedPools.end()) {
+            if (auto sp = it->second.lock()) {
+                *pool = sp;
+                ALOGI("shim: GetCodec2BlockPool(%" PRIu64 ") intercepted -> returning DolbyBlockPoolWrapper %p",
+                      static_cast<uint64_t>(id), pool->get());
+                return C2_OK;
+            } else {
+                sWrappedPools.erase(it);
+            }
+        }
+    }
+
+    typedef c2_status_t (*RealGetCodec2BlockPoolFn)(
+            C2BlockPool::local_id_t,
+            std::shared_ptr<const C2Component>,
+            std::shared_ptr<C2BlockPool>*);
+    static RealGetCodec2BlockPoolFn sRealGetCodec2BlockPool = []() -> RealGetCodec2BlockPoolFn {
+        void* handle = dlopen("libcodec2_vndk.so", RTLD_NOW);
+        if (!handle) {
+            ALOGE("shim: failed to dlopen libcodec2_vndk.so: %s", dlerror());
+            return nullptr;
+        }
+        auto fn = reinterpret_cast<RealGetCodec2BlockPoolFn>(
+                dlsym(handle, "_ZN7android18GetCodec2BlockPoolEmNSt3__110shared_ptrIK11C2ComponentEEPNS1_I11C2BlockPoolEE"));
+        if (!fn) {
+            ALOGE("shim: failed to dlsym GetCodec2BlockPool in libcodec2_vndk.so: %s", dlerror());
+        }
+        return fn;
+    }();
+
+    if (!sRealGetCodec2BlockPool) {
+        return C2_CORRUPTED;
+    }
+
+    c2_status_t res = sRealGetCodec2BlockPool(id, component, pool);
+    ALOGI("shim: GetCodec2BlockPool(%" PRIu64 ") forwarded to platform -> res=%d pool=%p",
+          static_cast<uint64_t>(id), res, (pool && *pool) ? pool->get() : nullptr);
+    return res;
 }
 
 }  // namespace android

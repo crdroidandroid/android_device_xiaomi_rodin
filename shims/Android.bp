@@ -20,6 +20,7 @@ cc_library_shared {
         "libnativewindow",
 		"libbinder_ndk",
         "android.hardware.media.c2-V1-ndk",
+        "libdl",
     ],
     cflags: [
         "-Wall",

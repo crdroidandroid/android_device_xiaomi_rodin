@@ -277,6 +277,7 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/c2.dolby.hevc.dec.so',
         'vendor/lib64/c2.dolby.hevc.sec.dec.so',
     ): blob_fixup()
+        .add_needed('libcodec2_shim_blockpool.so')
         .replace_needed('libcodec2_aidl.so', 'libcodec2_aidl_prebuilt.so')
         .replace_needed('libstagefright_foundation.so', 'libstagefright_foundation-v35.so')
         .replace_needed('libui.so','libui-v35.so'),
