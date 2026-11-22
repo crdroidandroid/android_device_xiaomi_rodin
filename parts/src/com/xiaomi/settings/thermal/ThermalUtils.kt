@@ -133,8 +133,8 @@ class ThermalUtils private constructor(private val context: Context) {
                 isVideoCallApp(packageName)       -> ThermalState.VIDEO_CALL
                 is4KVideoApp(packageName)         -> ThermalState.VIDEO_4K
                 isVideoApp(packageName)           -> ThermalState.VIDEO
-                isMusicApp(appInfo, pm)           -> ThermalState.VIDEO
-                isSocialApp(appInfo)              -> ThermalState.VIDEO
+                isMusicApp(appInfo, pm)          -> ThermalState.DEFAULT
+                isSocialApp(appInfo)             -> ThermalState.DEFAULT
                 isNavigationApp(packageName, pm)  -> ThermalState.NAVIGATION
                 else                              -> ThermalState.DEFAULT
             }
@@ -171,25 +171,59 @@ class ThermalUtils private constructor(private val context: Context) {
         }.getOrDefault(false)
 
     private fun isVideoCallApp(packageName: String): Boolean =
-        VIDEO_CALL_PKGS.any { packageName.startsWith(it) }
+        // Use exact match for known apps, prefix match for others.
+        // Only Telegram (org.telegram.messenger) uses video calls; the other apps
+        // are always video-call apps.
+        VIDEO_CALL_PKGS.any { pkg ->
+            when {
+                pkg == "org.telegram.messenger" -> packageName == pkg  // exact match only
+                else -> packageName.startsWith(pkg)
+            }
+        }
 
     private fun is4KVideoApp(packageName: String): Boolean =
         VIDEO_4K_PKGS.any { packageName.startsWith(it) }
 
     private fun isVideoApp(packageName: String): Boolean =
-        VIDEO_PKGS.any { packageName.startsWith(it) }
+        // Use exact match or strict prefix matching to avoid false positives.
+        // Exclude messaging apps and video-call apps that are handled separately.
+        VIDEO_PKGS.any { pkg ->
+            when {
+                pkg == "com.google.android.youtube" -> packageName == pkg  // exact match only
+                pkg.startsWith("com.google.android") -> packageName.startsWith(pkg)
+                else -> packageName.startsWith(pkg)
+            }
+        }
 
     private fun isMusicApp(appInfo: ApplicationInfo, pm: PackageManager): Boolean =
+        // Only match known music apps by exact package name or known prefixes.
+        // Explicitly exclude YouTube Music and other video-heavy apps.
         appInfo.category == ApplicationInfo.CATEGORY_AUDIO ||
-            MUSIC_PKGS.any { appInfo.packageName.startsWith(it) } ||
+            MUSIC_PKGS.any { appInfo.packageName.startsWith(it) } &&
+            !appInfo.packageName.contains("youtube", ignoreCase = true) &&
+            !appInfo.packageName.contains("video", ignoreCase = true) ||
             pm.queryIntentActivities(
                 Intent(Intent.ACTION_VIEW).setType("audio/*"),
                 PackageManager.MATCH_DEFAULT_ONLY,
             ).any { it.activityInfo.packageName == appInfo.packageName }
 
     private fun isSocialApp(appInfo: ApplicationInfo): Boolean =
+        // Only match known social apps by exact package name or known prefixes.
+        // Exclude messaging apps and video-heavy social apps from being classified as video apps.
         appInfo.category == ApplicationInfo.CATEGORY_SOCIAL ||
-            SOCIAL_PKGS.any { appInfo.packageName.startsWith(it) }
+            SOCIAL_PKGS.any { appInfo.packageName.startsWith(it) } &&
+            !appInfo.packageName.contains("messaging", ignoreCase = true) &&
+            !appInfo.packageName.contains("chat", ignoreCase = true) &&
+            !appInfo.packageName.contains("telegram", ignoreCase = true) &&
+            !appInfo.packageName.contains("whatsapp", ignoreCase = true) &&
+            !appInfo.packageName.contains("signal", ignoreCase = true) &&
+            !appInfo.packageName.contains("viber", ignoreCase = true) &&
+            !appInfo.packageName.contains("skype", ignoreCase = true) &&
+            !appInfo.packageName.contains("discord", ignoreCase = true) &&
+            !appInfo.packageName.contains("line", ignoreCase = true) &&
+            !appInfo.packageName.contains("wechat", ignoreCase = true) &&
+            !appInfo.packageName.contains("messenger", ignoreCase = true) &&
+            !appInfo.packageName.contains("snapchat", ignoreCase = true)
 
     private fun isNavigationApp(packageName: String, pm: PackageManager): Boolean =
         pm.queryIntentActivities(
@@ -225,8 +259,8 @@ class ThermalUtils private constructor(private val context: Context) {
      *   5   thermal-phone.conf         DIALER
      *   6   thermal-nolimits.conf      NOLIMITS (benchmarks)
      *   10  thermal-navigation.conf    NAVIGATION
-     *   11  thermal-video.conf         VIDEO (video, music, social)
-     *   14  thermal-videochat.conf     VIDEO_CALL
+     *   11  thermal-video.conf         VIDEO (video playback apps)
+     *   14  thermal-videochat.conf     VIDEO_CALL (video call apps)
      *   15  thermal-camera.conf        CAMERA
      *   16  thermal-4k.conf            VIDEO_4K
      *   18  thermal-tgame.conf         GAMING_HEAVY
@@ -342,7 +376,6 @@ class ThermalUtils private constructor(private val context: Context) {
             "com.soundcloud.android",
             "com.pandora.android",
             "com.amazon.mp3",
-            "com.google.android.apps.youtube.music",
             "deezer.android.app"
         )
         private val SOCIAL_PKGS = listOf(
