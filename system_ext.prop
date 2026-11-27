@@ -1,7 +1,7 @@
 # Radio
 ro.fota.oem=Xiaomi
 ro.radio.device_type=1
-ro.vendor.imeisv=24
+ro.vendor.imeisv=25
 
 # Version
 ro.mi.os.version.code=3
