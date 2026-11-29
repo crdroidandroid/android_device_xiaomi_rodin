@@ -7,10 +7,15 @@
 ### ...                                              ###
 ########################################################
 
-if [ $# -eq 1 ]; then
+if [ $# -ge 1 ]; then
   cfg_file=$1
+  bootmode=$2
 else
   exit 1
+fi
+
+if [ -z "${bootmode}" ]; then
+  bootmode=$(getprop ro.bootmode)
 fi
 
 if [ -f $cfg_file ]; then
@@ -40,11 +45,22 @@ if [ -f $cfg_file ]; then
             if [ ! -f "${modules_dir}/modules.load" ]; then
               continue
             fi
+            if [ "${bootmode}" = "charger" ]; then
+              mods=""
+              while IFS= read -r mod || [ -n "${mod}" ]; do
+                case "${mod}" in
+                  clk-disable-unused.ko*|mtk-pm-domain-disable-unused.ko*) continue ;;
+                  *) mods="${mods} ${mod}" ;;
+                esac
+              done < "${modules_dir}/modules.load"
+            else
+              mods="$(cat ${modules_dir}/modules.load)"
+            fi
             case ${insmod_arg} in
               "-b *" | "-b")
-                arg="-b $(cat ${modules_dir}/modules.load)" ;;
+                arg="-b ${mods}" ;;
               "*" | "")
-                arg="$(cat ${modules_dir}/modules.load)" ;;
+                arg="${mods}" ;;
             esac
             modprobe -a -d ${modules_dir} $arg
           done

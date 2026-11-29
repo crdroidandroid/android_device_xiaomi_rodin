@@ -37,3 +37,6 @@ set_prop(vendor_init, vendor_sensors_prop)
 
 # MTK video decoder
 set_prop(vendor_init, vendor_mtk_video_prop)
+
+# Offline charging poweroffmode flag written on boot, charger, and shutdown.
+allow vendor_init sysfs_batteryinfo:file w_file_perms;
