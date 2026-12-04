@@ -201,12 +201,10 @@ class ThermalUtils private constructor(private val context: Context) {
 
     fun writePackage(packageName: String, stateId: Int) {
         val key = "$THERMAL_PACKAGE_PREFIX$packageName"
-        if (stateId == ThermalState.DEFAULT.id) {
-            // Explicitly remove so contains() correctly returns false = auto-classify
-            sharedPrefs.edit().remove(key).apply()
-        } else {
-            sharedPrefs.edit().putInt(key, stateId).apply()
-        }
+        // A user-selected DEFAULT is an explicit normal-profile override, not auto.
+        // Only resetProfiles() removes overrides and restores automatic classification.
+        if (ThermalState.entries.none { it.id == stateId }) return
+        sharedPrefs.edit().putInt(key, stateId).apply()
     }
 
     fun resetProfiles() {
