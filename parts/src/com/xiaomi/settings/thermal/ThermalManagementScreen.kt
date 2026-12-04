@@ -251,15 +251,13 @@ fun ThermalManagementScreen(onBack: () -> Unit) {
             onSelect   = { tempProfile = it },
             onDismiss  = { pendingNewApp = null },
             onConfirm  = {
-                if (tempProfile != ThermalUtils.ThermalState.DEFAULT.id) {
+                val selectedProfile = tempProfile
+                scope.launch {
                     runCatching {
-                        ThermalService.setAppProfile(context, newApp.packageName, tempProfile)
-                        val newEntry = AppThermalEntry(
-                            packageName = newApp.packageName,
-                            label       = newApp.label,
-                            profileId   = tempProfile,
-                        )
-                        appList = (appList + newEntry).sortedBy { it.label.lowercase() }
+                        appList = withContext(Dispatchers.IO) {
+                            ThermalService.setAppProfile(context, newApp.packageName, selectedProfile)
+                            ThermalService.getAppList(context)
+                        }
                     }
                 }
                 pendingNewApp = null
@@ -276,13 +274,12 @@ fun ThermalManagementScreen(onBack: () -> Unit) {
             onSelect   = { tempProfile = it },
             onDismiss  = { pendingApp = null },
             onConfirm  = {
-                runCatching {
-                    ThermalService.setAppProfile(context, app.packageName, tempProfile)
-                    appList = if (tempProfile == ThermalUtils.ThermalState.DEFAULT.id) {
-                        appList.filter { it.packageName != app.packageName }
-                    } else {
-                        appList.map {
-                            if (it.packageName == app.packageName) it.copy(profileId = tempProfile) else it
+                val selectedProfile = tempProfile
+                scope.launch {
+                    runCatching {
+                        appList = withContext(Dispatchers.IO) {
+                            ThermalService.setAppProfile(context, app.packageName, selectedProfile)
+                            ThermalService.getAppList(context)
                         }
                     }
                 }
@@ -312,9 +309,13 @@ fun ThermalManagementScreen(onBack: () -> Unit) {
             confirmButton = {
                 TextButton(
                     onClick = {
-                        runCatching {
-                            ThermalUtils.getInstance(context).resetProfiles()
-                            appList = emptyList()
+                        scope.launch {
+                            runCatching {
+                                appList = withContext(Dispatchers.IO) {
+                                    ThermalUtils.getInstance(context).resetProfiles()
+                                    ThermalService.getAppList(context)
+                                }
+                            }
                         }
                         showResetDialog = false
                     },
