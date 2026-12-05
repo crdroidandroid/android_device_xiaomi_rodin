@@ -32,8 +32,8 @@ PRODUCT_CHARACTERISTICS := nosdcard
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="missi-user 16 BP2A.250605.031.A3 OS3.0.304.0.WOJMIXM release-keys" \
-    BuildFingerprint=POCO/rodin_global/rodin:16/BP2A.250605.031.A3/OS3.0.304.0.WOJMIXM:user/release-keys \
+    BuildDesc="rodin-user 17 CP2A.260605.016 OS4.0.2.0.XOJMIXM release-keys" \
+    BuildFingerprint=POCO/rodin_global/rodin:15/AP3A.240905.015.A2/OS4.0.2.0.XOJMI:user/release-keys \
     DeviceName=rodin \
     DeviceProduct=rodin_global \
     SystemDevice=rodin \

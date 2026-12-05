@@ -200,10 +200,8 @@ on post-fs-data
     # multi-gen LRU
     write /sys/kernel/mm/lru_gen/enabled y
 
-    # Enable zram early so it is available during the rest of boot.
-    setprop persist.sys.zram_enabled 1
-    swapon_all /vendor/etc/fstab.enableswap
 
+    # zram
     write /sys/block/zram0/comp_algorithm lz4
     write /proc/sys/vm/page-cluster 3
     write /proc/sys/vm/swappiness 100
@@ -340,77 +338,6 @@ on post-fs-data
     chown system system /sys/class/touch/touch_dev/gesture_double_tap_state
     chmod 0664 /sys/class/touch/touch_dev/gesture_double_tap_state
 
-# metis
-    chmod 0666 /dev/metis
-    restorecon /dev/metis
-    chown 0666 /sys/module/metis/parameters
-    chmod 0664 /sys/module/metis/parameters/add_rebind_task_lit
-    chmod 0664 /sys/module/metis/parameters/add_rebind_task_mid
-    chmod 0664 /sys/module/metis/parameters/add_rebind_task_big
-    chmod 0664 /sys/module/metis/parameters/del_rebind_task_lit
-    chmod 0664 /sys/module/metis/parameters/del_rebind_task_mid
-    chmod 0664 /sys/module/metis/parameters/del_rebind_task_big
-    chmod 0664 /sys/module/metis/parameters/add_lclus_affinity_uidlist
-    chmod 0664 /sys/module/metis/parameters/del_lclus_affinity_uidlist
-    chmod 0664 /sys/module/metis/parameters/add_mclus_affinity_uidlist
-    chmod 0664 /sys/module/metis/parameters/del_mclus_affinity_uidlist
-    chmod 0664 /sys/module/metis/parameters/add_bclus_affinity_uidlist
-    chmod 0664 /sys/module/metis/parameters/del_bclus_affinity_uidlist
-    chmod 0664 /sys/module/metis/parameters/reset_clus_affinity_uidlist
-    chown root system /sys/module/metis/parameters
-    chown root system /sys/module/metis/parameters/add_rebind_task_lit
-    chown root system /sys/module/metis/parameters/add_rebind_task_mid
-    chown root system /sys/module/metis/parameters/add_rebind_task_big
-    chown root system /sys/module/metis/parameters/del_rebind_task_lit
-    chown root system /sys/module/metis/parameters/del_rebind_task_mid
-    chown root system /sys/module/metis/parameters/del_rebind_task_big
-    chown root system /sys/module/metis/parameters/add_lclus_affinity_uidlist
-    chown root system /sys/module/metis/parameters/del_lclus_affinity_uidlist
-    chown root system /sys/module/metis/parameters/add_mclus_affinity_uidlist
-    chown root system /sys/module/metis/parameters/del_mclus_affinity_uidlist
-    chown root system /sys/module/metis/parameters/add_bclus_affinity_uidlist
-    chown root system /sys/module/metis/parameters/del_bclus_affinity_uidlist
-    chown root system /sys/module/metis/parameters/reset_clus_affinity_uidlist
-    chmod 0666 /dev/metis
-    restorecon /dev/metis
-    chmod 0666 /sys/module/metis/parameters/mi_viptask
-    restorecon /sys/module/metis/parameters/mi_viptask
-    chmod 0666 /sys/module/metis/parameters/mi_viptask_balance
-    restorecon /sys/module/metis/parameters/mi_viptask_balance
-    chmod 0666 /sys/module/metis/parameters/mi_boost_duration
-    restorecon /sys/module/metis/parameters/mi_boost_duration
-    chmod 0666 /sys/class/thermal/thermal_message/boost
-    restorecon /sys/class/thermal/thermal_message/boost
-    chmod 0666 /sys/module/metis/parameters/vip_link_enable
-    restorecon /sys/module/metis/parameters/vip_link_enable
-    chmod 0666 /sys/module/metis/parameters/vip_link_async_binder
-    restorecon /sys/module/metis/parameters/vip_link_async_binder
-    chmod 0666 /sys/module/metis/parameters/mi_fboost_enable
-    restorecon /sys/module/metis/parameters/mi_fboost_enable
-    chmod 0666 /sys/module/metis/parameters/add_mi_viptask_enqueue_boost
-    restorecon /sys/module/metis/parameters/add_mi_viptask_enqueue_boost
-    chmod 0666 /sys/module/metis/parameters/del_mi_viptask_enqueue_boost
-    restorecon /sys/module/metis/parameters/del_mi_viptask_enqueue_boost
-    chmod 0666 /sys/module/metis/parameters/add_mi_viptask_sched_priority
-    restorecon /sys/module/metis/parameters/add_mi_viptask_sched_priority
-    chmod 0666 /sys/module/metis/parameters/del_mi_viptask_sched_priority
-    restorecon /sys/module/metis/parameters/del_mi_viptask_sched_priority
-    chmod 0666 /sys/module/metis/parameters/add_mi_viptask_sched_lit_core
-    restorecon /sys/module/metis/parameters/add_mi_viptask_sched_lit_core
-    chmod 0666 /sys/module/metis/parameters/del_mi_viptask_sched_lit_core
-    restorecon /sys/module/metis/parameters/del_mi_viptask_sched_lit_core
-    chmod 0666 /sys/module/metis/parameters/is_break_enable
-    restorecon /sys/module/metis/parameters/is_break_enable
-    chmod 0666 /sys/module/metis/parameters/trace_motion_event
-    restorecon /sys/module/metis/parameters/trace_motion_event
-    chown root system /sys/module/metis/parameters/trace_motion_event
-    chmod 0666 /sys/module/metis/parameters/cold_start_app_tgid
-    restorecon /sys/module/metis/parameters/cold_start_app_tgid
-    chmod 0666 /sys/module/metis/parameters/protect_cs
-    restorecon /sys/module/metis/parameters/protect_cs
-    chmod 0666 /sys/module/metis/parameters/set_static_vip
-    restorecon /sys/module/metis/parameters/set_static_vip
-
 # GPS
     chmod 0775 /vendor/xbin/MPED
     chmod 0666 /dev/gps_emi
@@ -511,7 +438,6 @@ on post-fs-data
     chown root system /sys/class/misc/adsp_0/log_enable
     chmod 0660 /sys/class/misc/adsp_1/log_enable
     chown root system /sys/class/misc/adsp_1/log_enable
-
     chmod 0660 /dev/adsp
     chown root media /dev/adsp
     chmod 0440 /dev/adsp_0
@@ -966,7 +892,6 @@ on early-boot
     chown root log /proc/ccci_sib
     chown root system /proc/ccci_dump
     chown root system /proc/ccci_lp_mem
-    chmod 0774 /proc/ccci_lp_mem
 
     chmod 0664 /sys/class/leds/lcd-backlight/brightness
     chown system system /sys/class/leds/lcd-backlight/brightness
@@ -1220,6 +1145,10 @@ on property:sys.boot_completed=1
     write /sys/block/dm-4/queue/read_ahead_kb 128
     write /sys/block/dm-5/queue/read_ahead_kb 128
 
+    # zram writeback
+    setprop persist.sys.zram_enabled 1
+    swapon_all /vendor/etc/fstab.enableswap
+
 on property:sys.boot_completed=1
 
     write /proc/bootprof "boot_completed"
@@ -1317,9 +1246,6 @@ on property:persist.vendor.mediatek.charger.log.enable=1
 on property:ro.boot.crash_reason=*
   setprop vendor.minidump.crash_reason ${ro.boot.crash_reason}
 
-on property:persist.sys.turbosched.enable.coreApp.optimizer=true
-    write  /sys/module/metis/parameters/mi_fboost_enable 1
-
 # MSYNC Game
 on boot
     insmod /vendor/lib/modules/msync2_dms.ko
@@ -1342,9 +1268,11 @@ on property:sys.boot_completed=1 && property:ro.build.type=user && property:ro.d
     chmod 0755 /sys/kernel/tracing
     setprop persist.dbg.keep_debugfs_mounted true
 
-on property:persist.sys.turbosched.enable.coreApp.optimizer=true
-    write  /sys/module/metis/parameters/mi_fboost_enable 1
-
+on property:persist.sys.stability.node_cache=on
+    write /sys/kernel/node_cache/comp_enable 1
+on property:persist.sys.stability.node_cache=off
+    write /sys/kernel/node_cache/comp_enable 0
+    
 service vendor.fingerprint-default /vendor/bin/hw/android.hardware.biometrics.fingerprint-service.xiaomi
     override
     # "class hal" causes a race condition on some devices due to files created
