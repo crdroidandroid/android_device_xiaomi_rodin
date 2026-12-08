@@ -1,3 +1,31 @@
+on early-init
+    mkdir /vendor/odm 0755 root root
+    mkdir /vendor/odm/lib64 0755 root root
+    mkdir /vendor/odm/firmware 0755 root root
+    symlink /system/lib64/libtouchreport.so /vendor/odm/lib64/libtouchreport.so
+    symlink /system/lib64/libtouchreport_alg_goodix.so /vendor/odm/lib64/libtouchreport_alg_goodix.so
+    symlink /system/lib64/libtouchreport_alg_fts.so /vendor/odm/lib64/libtouchreport_alg_fts.so
+    symlink /system/lib64/libtouchreport_hal.so /vendor/odm/lib64/libtouchreport_hal.so
+    symlink /system/lib64/libtouchreport_sensor.so /vendor/odm/lib64/libtouchreport_sensor.so
+    symlink /system/lib64/libtensorflowlite_touch_c.so /vendor/odm/lib64/libtensorflowlite_touch_c.so
+    symlink /vendor/firmware/rodin_gtp_thp_config.ini /vendor/odm/firmware/rodin_gtp_thp_config.ini
+    symlink /vendor/firmware/rodin_gtp_thp_config_vendor.ini /vendor/odm/firmware/rodin_gtp_thp_config_vendor.ini
+    symlink /vendor/firmware/rodin_fts_thp_config.ini /vendor/odm/firmware/rodin_fts_thp_config.ini
+
 on init
     setprop sys.usb.configfs 1
     setprop sys.usb.controller "11201000.usb0"
+
+on early-boot
+    insmod /lib/modules/scp_recovery_stub.ko
+    insmod /lib/modules/xiaomi_touch_rodin.ko
+    insmod /lib/modules/goodix_core_rodin.ko
+    insmod /lib/modules/focaltech_touch_rodin.ko
+    wait /dev/xiaomi-touch 5
+    start rodin-touchfeature
+
+service rodin-touchfeature /system/bin/vendor.xiaomi.hw.touchfeature-service-recovery
+    disabled
+    user root
+    group root input system
+    seclabel u:r:recovery:s0

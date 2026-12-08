@@ -239,6 +239,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/init/init.recovery.mt6899.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.mt6899.rc
 
+# Recovery touch (Xiaomi TouchReport THP pipeline)
+$(call inherit-product-if-exists, vendor/xiaomi/rodin/recovery-touch/recovery-touch.mk)
+
 # Keymint
 PRODUCT_PACKAGES += \
     android.hardware.security.keymint3-service.strongbox.nxp \
