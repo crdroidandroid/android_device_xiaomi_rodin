@@ -155,9 +155,6 @@
     <string name="thermal_apply">მისადაგება</string>
     <string name="thermal_no_apps">ჯერ არ არის კონფიგურირებული აპი</string>
     <string name="thermal_failed_toast">თერმული ოპერაცია ჩაიშალა</string>
-    <string name="thermal_charging_toast_connected">დატენვის პროფილი აქტიურია</string>
-    <string name="thermal_charging_toast_disconnected">თითო აპის პროფილები განახლდა</string>
-    <string name="thermal_charging_banner_body">თითო აპის პროფილები დაპაუზებულია დატენვისას</string>
     <string name="thermal_reset_title">გადატვირთეთ ყველა პროფილი</string>
     <string name="thermal_reset_summary">აღადგინეთ ყველა თითო აპის პროფილი ნაგულისხმევად</string>
     <string name="thermal_reset_confirm">გადატვირთვა</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">თამაში (მძიმე)</string>
     <string name="thermal_gaming_competitive">თამაში (კონკურენტული)</string>
     <string name="thermal_yuanshen">იუანშენი</string>
-    <string name="thermal_charge">დამუხტვა</string>
     <string name="touch_boost_title">შეხების გაძლიერება</string>
     <string name="touch_boost_summary">უფრო სწრაფი შეხებით პასუხი</string>
     <string name="touch_boost_description">ზრდის სენსორული კონტროლერის გამოკითხვის სიხშირეს, ამცირებს შეხება-პასუხის შეყოვნებას. აქტიური გამოყენებისას შეიძლება ოდნავ გაზარდოს ენერგიის მოხმარება.</string>

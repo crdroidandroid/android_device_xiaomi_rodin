@@ -155,9 +155,6 @@
     <string name="thermal_apply">تطبيق</string>
     <string name="thermal_no_apps">لم يتم تكوين أي تطبيقات حتى الآن</string>
     <string name="thermal_failed_toast">فشل التشغيل الحراري</string>
-    <string name="thermal_charging_toast_connected">ملف الشحن نشط</string>
-    <string name="thermal_charging_toast_disconnected">تم استئناف الملفات الشخصية لكل تطبيق</string>
-    <string name="thermal_charging_banner_body">يتم إيقاف الملفات الشخصية لكل تطبيق مؤقتًا أثناء الشحن</string>
     <string name="thermal_reset_title">إعادة ضبط كافة الملفات الشخصية</string>
     <string name="thermal_reset_summary">استعادة كافة الملفات الشخصية لكل تطبيق إلى إعداداتها الافتراضية</string>
     <string name="thermal_reset_confirm">إعادة تعيين</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">الألعاب (ثقيلة)</string>
     <string name="thermal_gaming_competitive">الألعاب (تنافسية)</string>
     <string name="thermal_yuanshen">يوانشن</string>
-    <string name="thermal_charge">الشحن</string>
     <string name="touch_boost_title">تعزيز اللمس</string>
     <string name="touch_boost_summary">استجابة لمس أسرع</string>
     <string name="touch_boost_description">يرفع معدل استقصاء وحدة التحكم باللمس، مما يقلل زمن استجابة النقر للاستجابة. قد يزيد قليلاً من استهلاك الطاقة أثناء الاستخدام النشط.</string>

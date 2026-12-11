@@ -155,9 +155,6 @@
     <string name="thermal_apply">প্রয়োগ করুন</string>
     <string name="thermal_no_apps">এখনো কোনো অ্যাপ কনফিগার করা হয়নি</string>
     <string name="thermal_failed_toast">থার্মাল অপারেশন ব্যর্থ হয়েছে</string>
-    <string name="thermal_charging_toast_connected">চার্জিং প্রোফাইল সক্রিয়</string>
-    <string name="thermal_charging_toast_disconnected">প্রতি-অ্যাপ প্রোফাইলগুলি পুনরায় শুরু হয়েছে৷</string>
-    <string name="thermal_charging_banner_body">প্রতি-অ্যাপ প্রোফাইল চার্জ করার সময় বিরতি দেওয়া হয়</string>
     <string name="thermal_reset_title">সমস্ত প্রোফাইল রিসেট করুন</string>
     <string name="thermal_reset_summary">সমস্ত অ্যাপ-প্রতি প্রোফাইল তাদের ডিফল্টে পুনরুদ্ধার করুন</string>
     <string name="thermal_reset_confirm">রিসেট করুন</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">গেমিং (ভারী)</string>
     <string name="thermal_gaming_competitive">গেমিং (প্রতিযোগীতামূলক)</string>
     <string name="thermal_yuanshen">ইউয়ানশেন</string>
-    <string name="thermal_charge">চার্জিং</string>
     <string name="touch_boost_title">টাচ বুস্ট</string>
     <string name="touch_boost_summary">দ্রুত স্পর্শ প্রতিক্রিয়া</string>
     <string name="touch_boost_description">টাচ কন্ট্রোলার পোলিং রেট বাড়ায়, ট্যাপ-টু-প্রতিক্রিয়া লেটেন্সি হ্রাস করে। সক্রিয় ব্যবহারের সময় পাওয়ার ড্র কিছুটা বাড়তে পারে।</string>

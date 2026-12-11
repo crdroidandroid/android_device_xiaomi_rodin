@@ -155,9 +155,6 @@
     <string name="thermal_apply">ใช้</string>
     <string name="thermal_no_apps">ยังไม่มีการกำหนดค่าแอป</string>
     <string name="thermal_failed_toast">การดำเนินการระบายความร้อนล้มเหลว</string>
-    <string name="thermal_charging_toast_connected">โปรไฟล์การชาร์จทำงานอยู่</string>
-    <string name="thermal_charging_toast_disconnected">โปรไฟล์ต่อแอปกลับมาทำงานต่อ</string>
-    <string name="thermal_charging_banner_body">โปรไฟล์ต่อแอปจะหยุดชั่วคราวขณะชาร์จ</string>
     <string name="thermal_reset_title">รีเซ็ตโปรไฟล์ทั้งหมด</string>
     <string name="thermal_reset_summary">กู้คืนโปรไฟล์ต่อแอปทั้งหมดเป็นค่าเริ่มต้น</string>
     <string name="thermal_reset_confirm">รีเซ็ต</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">เล่นเกม (หนัก)</string>
     <string name="thermal_gaming_competitive">การเล่นเกม (การแข่งขัน)</string>
     <string name="thermal_yuanshen">หยวนเสิน</string>
-    <string name="thermal_charge">กำลังชาร์จ</string>
     <string name="touch_boost_title">เพิ่มการสัมผัส</string>
     <string name="touch_boost_summary">การตอบสนองการสัมผัสเร็วขึ้น</string>
     <string name="touch_boost_description">เพิ่มอัตราการโพลคอนโทรลเลอร์ระบบสัมผัส ช่วยลดเวลาแฝงในการแตะเพื่อตอบกลับ อาจเพิ่มการดึงพลังเล็กน้อยระหว่างการใช้งาน</string>

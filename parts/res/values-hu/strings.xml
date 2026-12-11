@@ -155,9 +155,6 @@
     <string name="thermal_apply">Alkalmaz</string>
     <string name="thermal_no_apps">Még nincsenek konfigurálva alkalmazások</string>
     <string name="thermal_failed_toast">A hőkezelés nem sikerült</string>
-    <string name="thermal_charging_toast_connected">Töltési profil aktív</string>
-    <string name="thermal_charging_toast_disconnected">Az alkalmazásonkénti profilok újraindultak</string>
-    <string name="thermal_charging_banner_body">Az alkalmazásonkénti profilok töltés közben szünetelnek</string>
     <string name="thermal_reset_title">Minden profil visszaállítása</string>
     <string name="thermal_reset_summary">Minden alkalmazásonkénti profil visszaállítása az alapértelmezett értékre</string>
     <string name="thermal_reset_confirm">Visszaállítás</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Játék (nehéz)</string>
     <string name="thermal_gaming_competitive">Játék (versenyképes)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Töltés</string>
     <string name="touch_boost_title">Touch boost</string>
     <string name="touch_boost_summary">Gyorsabb érintésre adott válasz</string>
     <string name="touch_boost_description">Növeli az érintésvezérlő lekérdezési gyakoriságát, csökkentve az érintéssel történő válaszadás késését. Aktív használat során kismértékben növelheti az áramfelvételt.</string>

@@ -155,9 +155,6 @@
     <string name="thermal_apply">Apliche</string>
     <string name="thermal_no_apps">Nissune aplicazion e je ancjemò configurade</string>
     <string name="thermal_failed_toast">La operazion termiche e je falide</string>
-    <string name="thermal_charging_toast_connected">Profil di cjarie atîf</string>
-    <string name="thermal_charging_toast_disconnected">I profîi par aplicazion a son stâts ripresâts</string>
-    <string name="thermal_charging_banner_body">I profîi par aplicazion a son metûts in pause intant che si cjariche</string>
     <string name="thermal_reset_title">Azerâ ducj i profîi</string>
     <string name="thermal_reset_summary">Restaurâ ducj i profîi par aplicazion ai lôr predefinîts</string>
     <string name="thermal_reset_confirm">Azerâ</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Zûc (pesant)</string>
     <string name="thermal_gaming_competitive">Zûcs (competitîfs)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Cjaricament</string>
     <string name="touch_boost_title">Aument dal tocj</string>
     <string name="touch_boost_summary">Rispueste al tocj plui veloç</string>
     <string name="touch_boost_description">Aumente il tas di sondaç dal controladôr di tocj, ridusint la latence dal tocjâ a rispueste. Al pues aumentâ un tic la produzion di energjie vie pal ûs atîf.</string>

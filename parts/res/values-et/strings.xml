@@ -155,9 +155,6 @@
     <string name="thermal_apply">Rakenda</string>
     <string name="thermal_no_apps">Ühtegi rakendust pole veel konfigureeritud</string>
     <string name="thermal_failed_toast">Termiline töö ebaõnnestus</string>
-    <string name="thermal_charging_toast_connected">Laadimisprofiil on aktiivne</string>
-    <string name="thermal_charging_toast_disconnected">Rakendusepõhiseid profiile jätkati</string>
-    <string name="thermal_charging_banner_body">Rakendusepõhised profiilid peatatakse laadimise ajal</string>
     <string name="thermal_reset_title">Lähtestage kõik profiilid</string>
     <string name="thermal_reset_summary">Taastage kõik rakendusepõhised profiilid nende vaikeseadetele</string>
     <string name="thermal_reset_confirm">Lähtesta</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Mängimine (raske)</string>
     <string name="thermal_gaming_competitive">Mängimine (konkurentsipõhine)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Laadimine</string>
     <string name="touch_boost_title">Puutevõimendus</string>
     <string name="touch_boost_summary">Kiirem puutele reageerimine</string>
     <string name="touch_boost_description">Suurendab puutekontrolleri küsitlussagedust, vähendades vastamise puudutuse latentsust. Aktiivse kasutamise ajal võib see veidi suurendada võimsust.</string>

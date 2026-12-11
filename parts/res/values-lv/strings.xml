@@ -155,9 +155,6 @@
     <string name="thermal_apply">Lietot</string>
     <string name="thermal_no_apps">Vēl nav konfigurēta neviena lietotne</string>
     <string name="thermal_failed_toast">Termiskā darbība neizdevās</string>
-    <string name="thermal_charging_toast_connected">Uzlādes profils ir aktīvs</string>
-    <string name="thermal_charging_toast_disconnected">Katrai lietotnei ir atsākta profilu darbība</string>
-    <string name="thermal_charging_banner_body">Katras lietotnes profili tiek apturēti uzlādes laikā</string>
     <string name="thermal_reset_title">Atiestatīt visus profilus</string>
     <string name="thermal_reset_summary">Atjaunojiet visiem katras lietotnes profiliem to noklusējuma iestatījumus</string>
     <string name="thermal_reset_confirm">Atiestatīt</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Spēles (smaga)</string>
     <string name="thermal_gaming_competitive">Spēles (konkurences)</string>
     <string name="thermal_yuanshen">Juaņšeņ</string>
-    <string name="thermal_charge">Uzlāde</string>
     <string name="touch_boost_title">Pieskāriena pastiprināšana</string>
     <string name="touch_boost_summary">Ātrāka skāriena reakcija</string>
     <string name="touch_boost_description">Palielina skārienvadības pults aptaujas ātrumu, samazinot pieskaršanās, lai atbildētu latentumu. Aktīvās lietošanas laikā var nedaudz palielināt enerģijas patēriņu.</string>

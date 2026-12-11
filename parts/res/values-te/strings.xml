@@ -155,9 +155,6 @@
     <string name="thermal_apply">వర్తింపజేయి</string>
     <string name="thermal_no_apps">ఇంకా ఏ యాప్‌లు కాన్ఫిగర్ చేయబడలేదు</string>
     <string name="thermal_failed_toast">థర్మల్ ఆపరేషన్ విఫలమైంది</string>
-    <string name="thermal_charging_toast_connected">ఛార్జింగ్ ప్రొఫైల్ సక్రియంగా ఉంది</string>
-    <string name="thermal_charging_toast_disconnected">ఒక్కో యాప్ ప్రొఫైల్‌లు పునఃప్రారంభించబడ్డాయి</string>
-    <string name="thermal_charging_banner_body">ఛార్జింగ్ చేస్తున్నప్పుడు ఒక్కో యాప్ ప్రొఫైల్‌లు పాజ్ చేయబడతాయి</string>
     <string name="thermal_reset_title">అన్ని ప్రొఫైల్‌లను రీసెట్ చేయండి</string>
     <string name="thermal_reset_summary">ప్రతి యాప్ ప్రొఫైల్‌లన్నింటినీ వాటి డిఫాల్ట్‌లకు పునరుద్ధరించండి</string>
     <string name="thermal_reset_confirm">రీసెట్</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">గేమింగ్ (భారీ)</string>
     <string name="thermal_gaming_competitive">గేమింగ్ (పోటీ)</string>
     <string name="thermal_yuanshen">యువాన్షెన్</string>
-    <string name="thermal_charge">ఛార్జింగ్</string>
     <string name="touch_boost_title">టచ్ బూస్ట్</string>
     <string name="touch_boost_summary">వేగవంతమైన స్పర్శ ప్రతిస్పందన</string>
     <string name="touch_boost_description">టచ్ కంట్రోలర్ పోలింగ్ రేటును పెంచుతుంది, ట్యాప్-టు-రెస్పాన్స్ లేటెన్సీని తగ్గిస్తుంది. క్రియాశీల ఉపయోగం సమయంలో పవర్ డ్రాను కొద్దిగా పెంచవచ్చు.</string>

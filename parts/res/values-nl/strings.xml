@@ -155,9 +155,6 @@
     <string name="thermal_apply">Toepassen</string>
     <string name="thermal_no_apps">Nog geen apps geconfigureerd</string>
     <string name="thermal_failed_toast">Thermische werking mislukt</string>
-    <string name="thermal_charging_toast_connected">Oplaadprofiel actief</string>
-    <string name="thermal_charging_toast_disconnected">Profielen per app hervat</string>
-    <string name="thermal_charging_banner_body">Profielen per app worden gepauzeerd tijdens het opladen</string>
     <string name="thermal_reset_title">Reset alle profielen</string>
     <string name="thermal_reset_summary">Herstel alle per-app-profielen naar hun standaardwaarden</string>
     <string name="thermal_reset_confirm">Opnieuw instellen</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Gamen (zwaar)</string>
     <string name="thermal_gaming_competitive">Gamen (competitief)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Opladen</string>
     <string name="touch_boost_title">Aanslagversterking</string>
     <string name="touch_boost_summary">Snellere aanrakingsreactie</string>
     <string name="touch_boost_description">Verhoogt de pollingsnelheid van de touchcontroller, waardoor de latentie tussen tikken en reageren wordt verminderd. Kan het stroomverbruik licht verhogen tijdens actief gebruik.</string>

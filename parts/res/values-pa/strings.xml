@@ -155,9 +155,6 @@
     <string name="thermal_apply">ਲਾਗੂ ਕਰੋ</string>
     <string name="thermal_no_apps">ਅਜੇ ਤੱਕ ਕੋਈ ਐਪਸ ਕੌਂਫਿਗਰ ਨਹੀਂ ਕੀਤੇ ਗਏ ਹਨ</string>
     <string name="thermal_failed_toast">ਥਰਮਲ ਓਪਰੇਸ਼ਨ ਅਸਫਲ ਰਿਹਾ</string>
-    <string name="thermal_charging_toast_connected">ਚਾਰਜਿੰਗ ਪ੍ਰੋਫਾਈਲ ਕਿਰਿਆਸ਼ੀਲ</string>
-    <string name="thermal_charging_toast_disconnected">ਪ੍ਰਤੀ-ਐਪ ਪ੍ਰੋਫਾਈਲ ਮੁੜ-ਚਾਲੂ</string>
-    <string name="thermal_charging_banner_body">ਪ੍ਰਤੀ-ਐਪ ਪ੍ਰੋਫਾਈਲਾਂ ਨੂੰ ਚਾਰਜ ਕਰਨ ਵੇਲੇ ਰੋਕਿਆ ਜਾਂਦਾ ਹੈ</string>
     <string name="thermal_reset_title">ਸਾਰੇ ਪ੍ਰੋਫਾਈਲਾਂ ਨੂੰ ਰੀਸੈਟ ਕਰੋ</string>
     <string name="thermal_reset_summary">ਸਾਰੇ ਪ੍ਰਤੀ-ਐਪ ਪ੍ਰੋਫਾਈਲਾਂ ਨੂੰ ਉਹਨਾਂ ਦੇ ਡਿਫੌਲਟ ਵਿੱਚ ਰੀਸਟੋਰ ਕਰੋ</string>
     <string name="thermal_reset_confirm">ਰੀਸੈਟ</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">ਗੇਮਿੰਗ (ਭਾਰੀ)</string>
     <string name="thermal_gaming_competitive">ਗੇਮਿੰਗ (ਪ੍ਰਤੀਯੋਗੀ)</string>
     <string name="thermal_yuanshen">ਯੂਆਨਸ਼ੇਨ</string>
-    <string name="thermal_charge">ਚਾਰਜਿੰਗ</string>
     <string name="touch_boost_title">ਟੱਚ ਬੂਸਟ</string>
     <string name="touch_boost_summary">ਤੇਜ਼ ਟੱਚ ਜਵਾਬ</string>
     <string name="touch_boost_description">ਟੈਪ-ਟੂ-ਜਵਾਬ ਲੇਟੈਂਸੀ ਨੂੰ ਘਟਾਉਂਦੇ ਹੋਏ, ਟੱਚ ਕੰਟਰੋਲਰ ਪੋਲਿੰਗ ਦਰ ਨੂੰ ਵਧਾਉਂਦਾ ਹੈ। ਕਿਰਿਆਸ਼ੀਲ ਵਰਤੋਂ ਦੌਰਾਨ ਪਾਵਰ ਡਰਾਅ ਨੂੰ ਥੋੜ੍ਹਾ ਵਧਾ ਸਕਦਾ ਹੈ।</string>

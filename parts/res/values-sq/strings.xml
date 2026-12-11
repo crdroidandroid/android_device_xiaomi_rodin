@@ -155,9 +155,6 @@
     <string name="thermal_apply">Zbato</string>
     <string name="thermal_no_apps">Nuk është konfiguruar ende asnjë aplikacion</string>
     <string name="thermal_failed_toast">Funksionimi termik dështoi</string>
-    <string name="thermal_charging_toast_connected">Profili i karikimit është aktiv</string>
-    <string name="thermal_charging_toast_disconnected">Profilet për aplikacion rifilluan</string>
-    <string name="thermal_charging_banner_body">Profilet për aplikacion ndërpriten gjatë karikimit</string>
     <string name="thermal_reset_title">Rivendos të gjitha profilet</string>
     <string name="thermal_reset_summary">Rikthe të gjitha profilet për aplikacion në standardet e tyre</string>
     <string name="thermal_reset_confirm">Rivendos</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Lojëra (të rënda)</string>
     <string name="thermal_gaming_competitive">Lojëra (konkurruese)</string>
     <string name="thermal_yuanshen">Juanshen</string>
-    <string name="thermal_charge">Ngarkimi</string>
     <string name="touch_boost_title">Nxitja e prekjes</string>
     <string name="touch_boost_summary">Përgjigje më e shpejtë me prekje</string>
     <string name="touch_boost_description">Rrit shkallën e sondazhit të kontrolluesit me prekje, duke reduktuar vonesën nga prekja në përgjigje. Mund të rrisë pak fuqinë gjatë përdorimit aktiv.</string>

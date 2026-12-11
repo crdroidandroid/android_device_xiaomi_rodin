@@ -155,9 +155,6 @@
     <string name="thermal_apply">ബാധകമാക്കുക</string>
     <string name="thermal_no_apps">ഇതുവരെ ആപ്പുകളൊന്നും കോൺഫിഗർ ചെയ്തിട്ടില്ല</string>
     <string name="thermal_failed_toast">താപ പ്രവർത്തനം പരാജയപ്പെട്ടു</string>
-    <string name="thermal_charging_toast_connected">ചാർജിംഗ് പ്രൊഫൈൽ സജീവമാണ്</string>
-    <string name="thermal_charging_toast_disconnected">ഓരോ ആപ്പ് പ്രൊഫൈലുകൾ പുനരാരംഭിച്ചു</string>
-    <string name="thermal_charging_banner_body">ചാർജ് ചെയ്യുമ്പോൾ ഓരോ ആപ്പ് പ്രൊഫൈലുകൾ താൽക്കാലികമായി നിർത്തി</string>
     <string name="thermal_reset_title">എല്ലാ പ്രൊഫൈലുകളും പുനഃസജ്ജമാക്കുക</string>
     <string name="thermal_reset_summary">എല്ലാ ആപ്പ് പ്രൊഫൈലുകളും അവയുടെ ഡിഫോൾട്ടുകളിലേക്ക് പുനഃസ്ഥാപിക്കുക</string>
     <string name="thermal_reset_confirm">പുനഃസജ്ജമാക്കുക</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">ഗെയിമിംഗ് (ഹെവി)</string>
     <string name="thermal_gaming_competitive">ഗെയിമിംഗ് (മത്സരം)</string>
     <string name="thermal_yuanshen">യുവാൻഷെൻ</string>
-    <string name="thermal_charge">ചാർജിംഗ്</string>
     <string name="touch_boost_title">ടച്ച് ബൂസ്റ്റ്</string>
     <string name="touch_boost_summary">വേഗതയേറിയ സ്പർശന പ്രതികരണം</string>
     <string name="touch_boost_description">ടച്ച് കൺട്രോളർ പോളിംഗ് നിരക്ക് ഉയർത്തുന്നു, ടാപ്പ്-ടു-റെസ്‌പോൺസ് ലേറ്റൻസി കുറയ്ക്കുന്നു. സജീവമായ ഉപയോഗ സമയത്ത് പവർ ഡ്രോ ചെറുതായി വർദ്ധിപ്പിക്കാം.</string>

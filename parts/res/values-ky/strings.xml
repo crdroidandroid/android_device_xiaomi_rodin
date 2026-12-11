@@ -155,9 +155,6 @@
     <string name="thermal_apply">Колдонуу</string>
     <string name="thermal_no_apps">Азырынча конфигурацияланган колдонмолор жок</string>
     <string name="thermal_failed_toast">Термикалык операция ишке ашкан жок</string>
-    <string name="thermal_charging_toast_connected">Заряддоо профили активдүү</string>
-    <string name="thermal_charging_toast_disconnected">Ар бир колдонмонун профилдери улантылды</string>
-    <string name="thermal_charging_banner_body">Ар бир колдонмонун профилдери кубатталып жатканда тындырылат</string>
     <string name="thermal_reset_title">Бардык профилдерди баштапкы абалга келтирүү</string>
     <string name="thermal_reset_summary">Ар бир колдонмодогу бардык профилдерди демейки абалына келтириңиз</string>
     <string name="thermal_reset_confirm">Калыбына келтирүү</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Оюндар (оор)</string>
     <string name="thermal_gaming_competitive">Оюндар (атаандаштык)</string>
     <string name="thermal_yuanshen">Юаньшен</string>
-    <string name="thermal_charge">Заряддоо</string>
     <string name="touch_boost_title">Тийүү күчөтүү</string>
     <string name="touch_boost_summary">Тезирээк тийүү жооп</string>
     <string name="touch_boost_description">Сенсордук контроллердин добуш берүү ылдамдыгын жогорулатып, тийүү үчүн жооп күтүү убактысын азайтат. Активдүү колдонуу учурунда кубаттуулукту бир аз көбөйтүүсү мүмкүн.</string>

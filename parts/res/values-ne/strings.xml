@@ -155,9 +155,6 @@
     <string name="thermal_apply">लागू गर्नुहोस्</string>
     <string name="thermal_no_apps">कुनै एपहरू अझै कन्फिगर गरिएको छैन</string>
     <string name="thermal_failed_toast">थर्मल सञ्चालन असफल भयो</string>
-    <string name="thermal_charging_toast_connected">चार्जिङ प्रोफाइल सक्रिय</string>
-    <string name="thermal_charging_toast_disconnected">प्रति-एप प्रोफाइलहरू पुन: सुरु भयो</string>
-    <string name="thermal_charging_banner_body">प्रति-एप प्रोफाइलहरू चार्ज गर्दा रोकिएको छ</string>
     <string name="thermal_reset_title">सबै प्रोफाइलहरू रिसेट गर्नुहोस्</string>
     <string name="thermal_reset_summary">सबै प्रति-एप प्रोफाइलहरूलाई तिनीहरूको पूर्वनिर्धारितमा पुनर्स्थापना गर्नुहोस्</string>
     <string name="thermal_reset_confirm">रिसेट गर्नुहोस्</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">गेमिङ (भारी)</string>
     <string name="thermal_gaming_competitive">गेमिङ (प्रतिस्पर्धी)</string>
     <string name="thermal_yuanshen">युआनसेन</string>
-    <string name="thermal_charge">चार्ज गर्दै</string>
     <string name="touch_boost_title">टच बूस्ट</string>
     <string name="touch_boost_summary">छिटो स्पर्श प्रतिक्रिया</string>
     <string name="touch_boost_description">ट्याप-टु-प्रतिक्रिया विलम्बता घटाउँदै, टच कन्ट्रोलर मतदान दर बढाउँछ। सक्रिय प्रयोगको क्रममा पावर ड्रलाई थोरै बढाउन सक्छ।</string>

@@ -155,9 +155,6 @@
     <string name="thermal_apply">Taikyti</string>
     <string name="thermal_no_apps">Dar nesukonfigūruota jokių programų</string>
     <string name="thermal_failed_toast">Šiluminė operacija nepavyko</string>
-    <string name="thermal_charging_toast_connected">Įkrovimo profilis aktyvus</string>
-    <string name="thermal_charging_toast_disconnected">Kiekvienos programos profiliai atnaujinami</string>
-    <string name="thermal_charging_banner_body">Įkrovimo metu kiekvienos programos profiliai pristabdomi</string>
     <string name="thermal_reset_title">Iš naujo nustatyti visus profilius</string>
     <string name="thermal_reset_summary">Atkurti visų programos profilių numatytuosius nustatymus</string>
     <string name="thermal_reset_confirm">Nustatyti iš naujo</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Žaidimai (sunkūs)</string>
     <string name="thermal_gaming_competitive">Žaidimai (konkurencinis)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Įkrovimas</string>
     <string name="touch_boost_title">Padidinimas palietus</string>
     <string name="touch_boost_summary">Greitesnis prisilietimo atsakas</string>
     <string name="touch_boost_description">Padidina jutiklinio valdiklio apklausos dažnį, sumažindama atsakymo palietimo delsą. Aktyvaus naudojimo metu gali šiek tiek padidėti energijos suvartojimas.</string>

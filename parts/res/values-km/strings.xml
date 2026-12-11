@@ -155,9 +155,6 @@
     <string name="thermal_apply">អនុវត្ត</string>
     <string name="thermal_no_apps">មិនទាន់មានកម្មវិធីដែលបានកំណត់រចនាសម្ព័ន្ធនៅឡើយទេ</string>
     <string name="thermal_failed_toast">ប្រតិបត្តិការកម្ដៅបានបរាជ័យ</string>
-    <string name="thermal_charging_toast_connected">កម្រងព័ត៌មានកំពុងដំណើរការ</string>
-    <string name="thermal_charging_toast_disconnected">កម្រងព័ត៌មានក្នុងមួយកម្មវិធីបានបន្ត</string>
-    <string name="thermal_charging_banner_body">ទម្រង់កម្មវិធីនីមួយៗត្រូវបានផ្អាកពេលកំពុងសាកថ្ម</string>
     <string name="thermal_reset_title">កំណត់ទម្រង់ទាំងអស់ឡើងវិញ</string>
     <string name="thermal_reset_summary">ស្តារទម្រង់កម្មវិធីនីមួយៗឡើងវិញតាមលំនាំដើមរបស់វា។</string>
     <string name="thermal_reset_confirm">កំណត់ឡើងវិញ</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">លេងហ្គេម (ធ្ងន់)</string>
     <string name="thermal_gaming_competitive">ហ្គេម (ប្រកួតប្រជែង)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">សាកថ្ម</string>
     <string name="touch_boost_title">ប៉ះជំរុញ</string>
     <string name="touch_boost_summary">ការឆ្លើយតបការប៉ះលឿនជាងមុន</string>
     <string name="touch_boost_description">បង្កើនអត្រាស្ទង់មតិរបស់ឧបករណ៍បញ្ជាប៉ះ កាត់បន្ថយភាពយឺតយ៉ាវក្នុងការប៉ះ។ អាចបង្កើនការទាញថាមពលបន្តិច កំឡុងពេលប្រើប្រាស់សកម្ម។</string>

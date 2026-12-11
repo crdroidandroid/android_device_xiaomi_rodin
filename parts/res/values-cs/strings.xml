@@ -155,9 +155,6 @@
     <string name="thermal_apply">Použít</string>
     <string name="thermal_no_apps">Zatím nejsou nakonfigurovány žádné aplikace</string>
     <string name="thermal_failed_toast">Tepelný provoz se nezdařil</string>
-    <string name="thermal_charging_toast_connected">Nabíjecí profil je aktivní</string>
-    <string name="thermal_charging_toast_disconnected">Profily pro jednotlivé aplikace byly obnoveny</string>
-    <string name="thermal_charging_banner_body">Profily jednotlivých aplikací jsou během nabíjení pozastaveny</string>
     <string name="thermal_reset_title">Obnovit všechny profily</string>
     <string name="thermal_reset_summary">Obnovte všechny profily jednotlivých aplikací na výchozí hodnoty</string>
     <string name="thermal_reset_confirm">Resetovat</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Hraní (těžké)</string>
     <string name="thermal_gaming_competitive">Herní (soutěžní)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Nabíjení</string>
     <string name="touch_boost_title">Zesílení dotyku</string>
     <string name="touch_boost_summary">Rychlejší odezva na dotyk</string>
     <string name="touch_boost_description">Zvyšuje rychlost dotazování dotykového ovladače a snižuje latenci odezvy klepnutím. Při aktivním používání může mírně zvýšit spotřebu energie.</string>

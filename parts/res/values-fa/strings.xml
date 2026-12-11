@@ -155,9 +155,6 @@
     <string name="thermal_apply">اعمال</string>
     <string name="thermal_no_apps">هنوز هیچ برنامه ای پیکربندی نشده است</string>
     <string name="thermal_failed_toast">عملیات حرارتی ناموفق بود</string>
-    <string name="thermal_charging_toast_connected">نمایه شارژ فعال است</string>
-    <string name="thermal_charging_toast_disconnected">نمایه های هر برنامه از سر گرفته شد</string>
-    <string name="thermal_charging_banner_body">نمایه‌های هر برنامه هنگام شارژ شدن موقتاً متوقف می‌شوند</string>
     <string name="thermal_reset_title">بازنشانی تمام نمایه ها</string>
     <string name="thermal_reset_summary">همه نمایه‌های هر برنامه را به پیش‌فرض خود بازیابی کنید</string>
     <string name="thermal_reset_confirm">بازنشانی کنید</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">بازی (سنگین)</string>
     <string name="thermal_gaming_competitive">بازی (رقابتی)</string>
     <string name="thermal_yuanshen">یوانشن</string>
-    <string name="thermal_charge">شارژ</string>
     <string name="touch_boost_title">تقویت لمسی</string>
     <string name="touch_boost_summary">پاسخ سریعتر لمسی</string>
     <string name="touch_boost_description">نرخ نظرسنجی کنترلر لمسی را افزایش می‌دهد و تأخیر ضربه به پاسخ را کاهش می‌دهد. ممکن است در حین استفاده فعال، مصرف برق را اندکی افزایش دهد.</string>

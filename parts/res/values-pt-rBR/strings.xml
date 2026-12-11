@@ -155,9 +155,6 @@
     <string name="thermal_apply">Aplicar</string>
     <string name="thermal_no_apps">Nenhum aplicativo configurado ainda</string>
     <string name="thermal_failed_toast">Falha na operação térmica</string>
-    <string name="thermal_charging_toast_connected">Perfil de cobrança ativo</string>
-    <string name="thermal_charging_toast_disconnected">Perfis por aplicativo retomados</string>
-    <string name="thermal_charging_banner_body">Perfis por aplicativo são pausados durante o carregamento</string>
     <string name="thermal_reset_title">Redefinir todos os perfis</string>
     <string name="thermal_reset_summary">Restaure todos os perfis por aplicativo para seus padrões</string>
     <string name="thermal_reset_confirm">Redefinir</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Jogos (pesados)</string>
     <string name="thermal_gaming_competitive">Jogos (competitivo)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Carregando</string>
     <string name="touch_boost_title">Aumento de toque</string>
     <string name="touch_boost_summary">Resposta de toque mais rápida</string>
     <string name="touch_boost_description">Aumenta a taxa de pesquisa do controlador de toque, reduzindo a latência do toque para resposta. Pode aumentar ligeiramente o consumo de energia durante o uso ativo.</string>

@@ -155,9 +155,6 @@
     <string name="thermal_apply">Прилагане</string>
     <string name="thermal_no_apps">Все още няма конфигурирани приложения</string>
     <string name="thermal_failed_toast">Термичната операция е неуспешна</string>
-    <string name="thermal_charging_toast_connected">Активен профил за зареждане</string>
-    <string name="thermal_charging_toast_disconnected">Профилите за приложение са възобновени</string>
-    <string name="thermal_charging_banner_body">Профилите за приложение се поставят на пауза по време на зареждане</string>
     <string name="thermal_reset_title">Нулирайте всички профили</string>
     <string name="thermal_reset_summary">Възстановете всички профили за приложение до техните настройки по подразбиране</string>
     <string name="thermal_reset_confirm">Нулиране</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Игри (тежки)</string>
     <string name="thermal_gaming_competitive">Игри (състезателни)</string>
     <string name="thermal_yuanshen">Юеншен</string>
-    <string name="thermal_charge">Зареждане</string>
     <string name="touch_boost_title">Усилване на докосване</string>
     <string name="touch_boost_summary">По-бърза реакция при докосване</string>
     <string name="touch_boost_description">Повишава скоростта на запитване на сензорния контролер, намалявайки закъснението при докосване до отговор. Може леко да увеличи консумацията на енергия по време на активна употреба.</string>

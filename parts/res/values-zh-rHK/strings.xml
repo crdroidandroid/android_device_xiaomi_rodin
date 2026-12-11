@@ -155,9 +155,6 @@
     <string name="thermal_apply">套用</string>
     <string name="thermal_no_apps">尚未配置應用程式</string>
     <string name="thermal_failed_toast">熱操作失敗</string>
-    <string name="thermal_charging_toast_connected">充電設定檔已啟動</string>
-    <string name="thermal_charging_toast_disconnected">每個應用程式設定檔已恢復</string>
-    <string name="thermal_charging_banner_body">每個應用程式設定檔在充電時暫停</string>
     <string name="thermal_reset_title">重置所有設定檔</string>
     <string name="thermal_reset_summary">將所有每個應用程式設定檔還原為其預設值</string>
     <string name="thermal_reset_confirm">重置</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">遊戲（重）</string>
     <string name="thermal_gaming_competitive">遊戲（競技）</string>
     <string name="thermal_yuanshen">元神</string>
-    <string name="thermal_charge">充電</string>
     <string name="touch_boost_title">觸控增強</string>
     <string name="touch_boost_summary">更快的觸控反應</string>
     <string name="touch_boost_description">提高觸控控制器輪詢率，減少點擊回應延遲。在活躍使用期間可能會稍微增加功耗。</string>

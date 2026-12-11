@@ -155,9 +155,6 @@
     <string name="thermal_apply">Tətbiq edin</string>
     <string name="thermal_no_apps">Hələ heç bir proqram konfiqurasiya olunmayıb</string>
     <string name="thermal_failed_toast">Termal əməliyyat uğursuz oldu</string>
-    <string name="thermal_charging_toast_connected">Doldurma profili aktivdir</string>
-    <string name="thermal_charging_toast_disconnected">Hər proqram üçün profillər bərpa edildi</string>
-    <string name="thermal_charging_banner_body">Doldurma zamanı hər proqram üçün profillər dayandırılır</string>
     <string name="thermal_reset_title">Bütün profilləri sıfırlayın</string>
     <string name="thermal_reset_summary">Bütün proqramlar üçün profilləri defoltlarına bərpa edin</string>
     <string name="thermal_reset_confirm">Sıfırlayın</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Oyun (ağır)</string>
     <string name="thermal_gaming_competitive">Oyun (rəqabətli)</string>
     <string name="thermal_yuanshen">Yuanşen</string>
-    <string name="thermal_charge">Doldurulur</string>
     <string name="touch_boost_title">Toxunma gücləndirilməsi</string>
     <string name="touch_boost_summary">Daha sürətli toxunma reaksiyası</string>
     <string name="touch_boost_description">Toxunma nəzarətçisinin səsvermə dərəcəsini yüksəldir, cavab üçün toxunma gecikməsini azaldır. Aktiv istifadə zamanı gücü bir qədər artıra bilər.</string>

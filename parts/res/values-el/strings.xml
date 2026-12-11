@@ -155,9 +155,6 @@
     <string name="thermal_apply">Εφαρμογή</string>
     <string name="thermal_no_apps">Δεν έχουν διαμορφωθεί ακόμη εφαρμογές</string>
     <string name="thermal_failed_toast">Η θερμική λειτουργία απέτυχε</string>
-    <string name="thermal_charging_toast_connected">Ενεργό προφίλ φόρτισης</string>
-    <string name="thermal_charging_toast_disconnected">Τα προφίλ ανά εφαρμογή συνεχίστηκαν</string>
-    <string name="thermal_charging_banner_body">Τα προφίλ ανά εφαρμογή τίθενται σε παύση κατά τη φόρτιση</string>
     <string name="thermal_reset_title">Επαναφορά όλων των προφίλ</string>
     <string name="thermal_reset_summary">Επαναφέρετε όλα τα προφίλ ανά εφαρμογή στις προεπιλογές τους</string>
     <string name="thermal_reset_confirm">Επαναφορά</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Παιχνίδια (βαρύ)</string>
     <string name="thermal_gaming_competitive">Παιχνίδια (ανταγωνιστικό)</string>
     <string name="thermal_yuanshen">Γιουάνσεν</string>
-    <string name="thermal_charge">Φόρτιση</string>
     <string name="touch_boost_title">Ενίσχυση αφής</string>
     <string name="touch_boost_summary">Ταχύτερη απόκριση αφής</string>
     <string name="touch_boost_description">Αυξάνει τον ρυθμό ψηφοφορίας του ελεγκτή αφής, μειώνοντας τον λανθάνοντα χρόνο απόκρισης. Μπορεί να αυξήσει ελαφρώς την κατανάλωση ισχύος κατά την ενεργή χρήση.</string>

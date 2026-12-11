@@ -155,9 +155,6 @@
     <string name="thermal_apply">Қолдану</string>
     <string name="thermal_no_apps">Конфигурацияланған қолданбалар әлі жоқ</string>
     <string name="thermal_failed_toast">Термиялық жұмыс орындалмады</string>
-    <string name="thermal_charging_toast_connected">Зарядтау профилі белсенді</string>
-    <string name="thermal_charging_toast_disconnected">Әр қолданба профильдері жалғасты</string>
-    <string name="thermal_charging_banner_body">Зарядтау кезінде әр қолданба профильдері кідіртіледі</string>
     <string name="thermal_reset_title">Барлық профильдерді қалпына келтіріңіз</string>
     <string name="thermal_reset_summary">Барлық қолданба профильдерін әдепкі параметрлеріне қалпына келтіріңіз</string>
     <string name="thermal_reset_confirm">Қалпына келтіру</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Ойын (ауыр)</string>
     <string name="thermal_gaming_competitive">Ойын (бәсекелестік)</string>
     <string name="thermal_yuanshen">Юаньшен</string>
-    <string name="thermal_charge">Зарядталуда</string>
     <string name="touch_boost_title">Сенсорды күшейту</string>
     <string name="touch_boost_summary">Түртуге жылдамырақ жауап</string>
     <string name="touch_boost_description">түртуден жауап беру кідірісін азайта отырып, сенсорлық контроллердің сұрау жылдамдығын арттырады. Белсенді пайдалану кезінде қуатты аздап арттыруы мүмкін.</string>

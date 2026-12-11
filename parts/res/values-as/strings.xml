@@ -155,9 +155,6 @@
     <string name="thermal_apply">প্ৰয়োগ কৰক</string>
     <string name="thermal_no_apps">এতিয়াও কোনো এপ কনফিগাৰ কৰা হোৱা নাই</string>
     <string name="thermal_failed_toast">থাৰ্মেল অপাৰেচন বিফল</string>
-    <string name="thermal_charging_toast_connected">চাৰ্জিং প্ৰফাইল সক্ৰিয়</string>
-    <string name="thermal_charging_toast_disconnected">প্ৰতি-এপ প্ৰফাইলসমূহ পুনৰ আৰম্ভ কৰা হৈছে</string>
-    <string name="thermal_charging_banner_body">চাৰ্জ কৰাৰ সময়ত প্ৰতি-এপ প্ৰ\'ফাইলসমূহ স্থগিত কৰা হয়</string>
     <string name="thermal_reset_title">সকলো আলেখ্যন পুনৰায় সেট কৰক</string>
     <string name="thermal_reset_summary">সকলো প্ৰতি-এপ আলেখ্যন সিহতৰ অবিকল্পিতলৈ পুনৰুদ্ধাৰ কৰক</string>
     <string name="thermal_reset_confirm">ৰিছেট কৰক</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">গেমিং (গধুৰ)</string>
     <string name="thermal_gaming_competitive">গেমিং (প্ৰতিযোগিতামূলক)</string>
     <string name="thermal_yuanshen">ইউয়ানশ্বেন</string>
-    <string name="thermal_charge">চাৰ্জিং</string>
     <string name="touch_boost_title">টাচ বুষ্ট</string>
     <string name="touch_boost_summary">দ্ৰুত স্পৰ্শ সঁহাৰি</string>
     <string name="touch_boost_description">টাচ কন্ট্ৰ\'লাৰ পলিং হাৰ বৃদ্ধি কৰে, টেপ-টু-ৰেচপন্স লেটেন্সি হ্ৰাস কৰে। সক্ৰিয় ব্যৱহাৰৰ সময়ত শক্তি আহৰণ সামান্য বৃদ্ধি কৰিব পাৰে।</string>

@@ -155,9 +155,6 @@
     <string name="thermal_apply">Gosod</string>
     <string name="thermal_no_apps">Dim apps wedi\'u ffurfweddu eto</string>
     <string name="thermal_failed_toast">Methodd gweithrediad thermol</string>
-    <string name="thermal_charging_toast_connected">Proffil codi tâl yn weithredol</string>
-    <string name="thermal_charging_toast_disconnected">Ailddechreuodd proffiliau fesul ap</string>
-    <string name="thermal_charging_banner_body">Mae proffiliau fesul ap yn cael eu seibio wrth godi tâl</string>
     <string name="thermal_reset_title">Ailosod pob proffil</string>
     <string name="thermal_reset_summary">Adfer yr holl broffiliau fesul ap i\'w rhagosodiadau</string>
     <string name="thermal_reset_confirm">Ailosod</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Hapchwarae (trwm)</string>
     <string name="thermal_gaming_competitive">Hapchwarae (cystadleuol)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Codi Tâl</string>
     <string name="touch_boost_title">Hwb cyffwrdd</string>
     <string name="touch_boost_summary">Ymateb cyffwrdd cyflymach</string>
     <string name="touch_boost_description">Yn codi cyfradd pleidleisio\'r rheolydd cyffwrdd, gan leihau hwyrni tap-i-ymateb. Gall gynyddu tynnu pŵer ychydig yn ystod defnydd gweithredol.</string>

@@ -155,9 +155,6 @@
     <string name="thermal_apply">Tumia</string>
     <string name="thermal_no_apps">Bado hakuna programu zilizosanidiwa</string>
     <string name="thermal_failed_toast">Uendeshaji wa joto umeshindwa</string>
-    <string name="thermal_charging_toast_connected">Wasifu wa kuchaji umewashwa</string>
-    <string name="thermal_charging_toast_disconnected">Wasifu kwa kila programu umeanza tena</string>
-    <string name="thermal_charging_banner_body">Wasifu kwa kila programu husitishwa wakati wa kuchaji</string>
     <string name="thermal_reset_title">Weka upya wasifu wote</string>
     <string name="thermal_reset_summary">Rejesha wasifu wote kwa kila programu kwa chaguomsingi zao</string>
     <string name="thermal_reset_confirm">Weka upya</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Michezo ya kubahatisha (nzito)</string>
     <string name="thermal_gaming_competitive">Michezo ya kubahatisha (ya ushindani)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Inachaji</string>
     <string name="touch_boost_title">Kuongeza mguso</string>
     <string name="touch_boost_summary">Jibu la mguso wa haraka</string>
     <string name="touch_boost_description">Huongeza kasi ya upigaji kura ya kidhibiti cha mguso, na hivyo kupunguza muda wa kugonga-kwa-majibu. Inaweza kuongeza nguvu kidogo wakati wa matumizi amilifu.</string>

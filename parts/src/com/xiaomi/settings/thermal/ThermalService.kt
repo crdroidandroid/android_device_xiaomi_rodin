@@ -138,19 +138,20 @@ class ThermalService : Service() {
                 .orEmpty()
 
         /**
-         * Returns every installed app whose effective thermal profile is not DEFAULT.
+         * Returns every installed app that has a special thermal profile, either
+         * chosen by the user or auto-detected.
          *
          * Two sources are merged:
-         *  1. Explicit pref overrides  — keys written by writePackage() for non-DEFAULT states.
-         *     writePackage() removes the key when DEFAULT is chosen, so any surviving key
-         *     should already be non-DEFAULT; we still guard against stale zero-value keys.
+         *  1. Explicit pref overrides  — keys written by writePackage(). This includes
+         *     an explicit DEFAULT (id=0) chosen for an auto-detected app, so the user's
+         *     choice stays listed (as "Default") and is never re-classified.
          *  2. Auto-classified apps     — apps matched by the hardcoded listOf() package
          *     sets inside classifyApp(). These are never persisted, so scanning prefs
          *     alone misses them entirely. We enumerate installed launcher apps and call
          *     getStateForPackage() to discover their effective profile.
          *
          * Explicit overrides win over auto-classification for the same package.
-         * Only entries with a final profileId != DEFAULT.id are included.
+         * Auto-classified entries are only included when their profile != DEFAULT.
          */
         fun getAppList(context: Context): List<AppThermalEntry> {
             val pm           = context.packageManager
@@ -164,7 +165,6 @@ class ThermalService : Service() {
                 .mapNotNull { key ->
                     val pkg       = key.removePrefix(ThermalUtils.THERMAL_PACKAGE_PREFIX)
                     val profileId = prefs.getInt(key, defaultId)
-                    if (profileId == defaultId) return@mapNotNull null
                     val appInfo = runCatching { pm.getApplicationInfo(pkg, 0) }.getOrNull()
                         ?: return@mapNotNull null
                     pkg to AppThermalEntry(
@@ -206,5 +206,8 @@ class ThermalService : Service() {
         fun setAppProfile(context: Context, packageName: String, profileId: Int) {
             ThermalUtils.getInstance(context).writePackage(packageName, profileId)
         }
+
+        fun hasAppOverride(context: Context, packageName: String): Boolean =
+            ThermalUtils.getInstance(context).hasExplicitOverride(packageName)
     }
 }

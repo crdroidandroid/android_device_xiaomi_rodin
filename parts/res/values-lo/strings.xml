@@ -155,9 +155,6 @@
     <string name="thermal_apply">ນຳໃຊ້</string>
     <string name="thermal_no_apps">ບໍ່ມີແອັບຯໃດຖືກຕັ້ງຄ່າເທື່ອ</string>
     <string name="thermal_failed_toast">ການດໍາເນີນງານຄວາມຮ້ອນລົ້ມເຫລວ</string>
-    <string name="thermal_charging_toast_connected">ກຳລັງສາກໂປຣໄຟລ໌ຢູ່</string>
-    <string name="thermal_charging_toast_disconnected">ສືບຕໍ່ໂປຣໄຟລ໌ຕໍ່ແອັບ</string>
-    <string name="thermal_charging_banner_body">ໂປຣໄຟລ໌ຕໍ່ແອັບຖືກຢຸດໄວ້ຊົ່ວຄາວໃນຂະນະທີ່ສາກໄຟ</string>
     <string name="thermal_reset_title">ຣີເຊັດທຸກໂປຣໄຟລ໌</string>
     <string name="thermal_reset_summary">ຟື້ນຟູທຸກໂປຣໄຟລ໌ຕໍ່ແອັບໃຫ້ເປັນຄ່າເລີ່ມຕົ້ນຂອງພວກມັນ</string>
     <string name="thermal_reset_confirm">ຣີເຊັດ</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">ເກມ (ໜັກ)</string>
     <string name="thermal_gaming_competitive">ເກມ (ແຂ່ງຂັນ)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">ກຳລັງສາກ</string>
     <string name="touch_boost_title">ແຕະ boost</string>
     <string name="touch_boost_summary">ການຕອບສະໜອງການສໍາພັດໄວຂຶ້ນ</string>
     <string name="touch_boost_description">ເພີ່ມອັດຕາການສໍາຜັດຂອງຕົວຄວບຄຸມການສໍາພັດ, ຫຼຸດຜ່ອນເວລາແອັກເພື່ອຕອບສະໜອງ. ອາດຈະເພີ່ມການດຶງພະລັງງານເລັກນ້ອຍໃນລະຫວ່າງການໃຊ້ງານ.</string>

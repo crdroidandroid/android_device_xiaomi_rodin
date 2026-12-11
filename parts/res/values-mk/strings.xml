@@ -155,9 +155,6 @@
     <string name="thermal_apply">Примени</string>
     <string name="thermal_no_apps">Сè уште нема конфигурирани апликации</string>
     <string name="thermal_failed_toast">Термичката работа не успеа</string>
-    <string name="thermal_charging_toast_connected">Профилот за полнење е активен</string>
-    <string name="thermal_charging_toast_disconnected">Профилите по апликација се обновени</string>
-    <string name="thermal_charging_banner_body">Профилите по апликација се паузирани додека се полни</string>
     <string name="thermal_reset_title">Ресетирајте ги сите профили</string>
     <string name="thermal_reset_summary">Вратете ги сите профили по апликација на нивните стандардни вредности</string>
     <string name="thermal_reset_confirm">Ресетирање</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Играње (тешко)</string>
     <string name="thermal_gaming_competitive">Игри на среќа (конкурентни)</string>
     <string name="thermal_yuanshen">Јуаншен</string>
-    <string name="thermal_charge">Полнење</string>
     <string name="touch_boost_title">Засилување на допир</string>
     <string name="touch_boost_summary">Побрз одговор на допир</string>
     <string name="touch_boost_description">Ја зголемува стапката на анкетирање на контролорот на допир, намалувајќи ја доцнењето од допир до одговор. Може малку да го зголеми искористувањето на енергијата при активно користење.</string>

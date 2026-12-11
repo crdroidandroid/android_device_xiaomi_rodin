@@ -155,9 +155,6 @@
     <string name="thermal_apply">لاگو کریں</string>
     <string name="thermal_no_apps">ابھی تک کوئی ایپ کنفیگر نہیں ہوئی۔</string>
     <string name="thermal_failed_toast">تھرمل آپریشن ناکام ہوگیا۔</string>
-    <string name="thermal_charging_toast_connected">چارجنگ پروفائل فعال ہے۔</string>
-    <string name="thermal_charging_toast_disconnected">فی ایپ پروفائلز دوبارہ شروع ہوئے۔</string>
-    <string name="thermal_charging_banner_body">چارج کرتے وقت فی ایپ پروفائلز موقوف ہیں۔</string>
     <string name="thermal_reset_title">تمام پروفائلز کو دوبارہ ترتیب دیں۔</string>
     <string name="thermal_reset_summary">تمام فی ایپ پروفائلز کو ان کے ڈیفالٹس پر بحال کریں۔</string>
     <string name="thermal_reset_confirm">دوبارہ ترتیب دیں۔</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">گیمنگ (بھاری)</string>
     <string name="thermal_gaming_competitive">گیمنگ (مسابقتی)</string>
     <string name="thermal_yuanshen">یوانشین</string>
-    <string name="thermal_charge">چارج ہو رہا ہے۔</string>
     <string name="touch_boost_title">ٹچ بوسٹ</string>
     <string name="touch_boost_summary">تیز تر ٹچ رسپانس</string>
     <string name="touch_boost_description">ٹچ کنٹرولر پولنگ کی شرح کو بڑھاتا ہے، تھپتھپانے سے جواب میں تاخیر کو کم کرتا ہے۔ فعال استعمال کے دوران پاور ڈرا میں قدرے اضافہ ہو سکتا ہے۔</string>

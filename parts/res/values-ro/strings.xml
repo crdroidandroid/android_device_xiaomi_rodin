@@ -155,9 +155,6 @@
     <string name="thermal_apply">Aplică</string>
     <string name="thermal_no_apps">Nicio aplicație configurată încă</string>
     <string name="thermal_failed_toast">Funcționarea termică a eșuat</string>
-    <string name="thermal_charging_toast_connected">Profil de încărcare activ</string>
-    <string name="thermal_charging_toast_disconnected">Profilurile per aplicație au fost reluate</string>
-    <string name="thermal_charging_banner_body">Profilurile per aplicație sunt întrerupte în timpul încărcării</string>
     <string name="thermal_reset_title">Resetați toate profilurile</string>
     <string name="thermal_reset_summary">Restabiliți toate profilurile per aplicație la valorile implicite</string>
     <string name="thermal_reset_confirm">Resetare</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Jocuri (grele)</string>
     <string name="thermal_gaming_competitive">Jocuri (competitiv)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Încărcare</string>
     <string name="touch_boost_title">Amplificare la atingere</string>
     <string name="touch_boost_summary">Răspuns la atingere mai rapid</string>
     <string name="touch_boost_description">Mărește rata de interogare a controlerului tactil, reducând latența de la atingere la răspuns. Poate crește ușor consumul de energie în timpul utilizării active.</string>

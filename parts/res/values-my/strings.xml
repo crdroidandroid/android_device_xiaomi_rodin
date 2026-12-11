@@ -155,9 +155,6 @@
     <string name="thermal_apply">အသုံးပြုရန်</string>
     <string name="thermal_no_apps">အက်ပ်များကို စီစဉ်သတ်မှတ်ထားခြင်းမရှိသေးပါ။</string>
     <string name="thermal_failed_toast">အပူပိုင်းလုပ်ဆောင်ချက် မအောင်မြင်ပါ။</string>
-    <string name="thermal_charging_toast_connected">အားသွင်းပရိုဖိုင်ကို ဖွင့်ထားသည်။</string>
-    <string name="thermal_charging_toast_disconnected">အက်ပ်တစ်ခုချင်း ပရိုဖိုင်များကို ပြန်လည်စတင်ခဲ့သည်။</string>
-    <string name="thermal_charging_banner_body">အားသွင်းနေစဉ် အက်ပ်တစ်ခုစီ၏ ပရိုဖိုင်များကို ခေတ္တရပ်ထားသည်။</string>
     <string name="thermal_reset_title">ပရိုဖိုင်အားလုံးကို ပြန်လည်သတ်မှတ်ပါ။</string>
     <string name="thermal_reset_summary">အက်ပ်တစ်ခုချင်းစီ ပရိုဖိုင်အားလုံးကို ၎င်းတို့၏ မူရင်းအတိုင်း ပြန်ယူပါ။</string>
     <string name="thermal_reset_confirm">ပြန်လည်သတ်မှတ်ပါ။</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">ဂိမ်းကစားခြင်း (ပြင်းထန်သော)</string>
     <string name="thermal_gaming_competitive">ဂိမ်းကစားခြင်း (အပြိုင်အဆိုင်)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">အားသွင်းခြင်း။</string>
     <string name="touch_boost_title">တို့ထိပါ။</string>
     <string name="touch_boost_summary">ထိတွေ့တုံ့ပြန်မှု ပိုမြန်တယ်။</string>
     <string name="touch_boost_description">ထိတွေ့ထိန်းချုပ်သူ၏ မဲရုံနှုန်းကို မြှင့်တင်ပြီး နှိပ်ရန်-တုံ့ပြန်မှု latency ကို လျှော့ချပါ။ လက်ရှိအသုံးပြုနေစဉ်အတွင်း ပါဝါဆွဲအား အနည်းငယ်တိုးနိုင်သည်။</string>

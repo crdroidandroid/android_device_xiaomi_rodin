@@ -155,9 +155,6 @@
     <string name="thermal_apply">Aplicar</string>
     <string name="thermal_no_apps">Aínda non hai ningunha aplicación configurada</string>
     <string name="thermal_failed_toast">Fallou a operación térmica</string>
-    <string name="thermal_charging_toast_connected">Perfil de carga activo</string>
-    <string name="thermal_charging_toast_disconnected">Os perfís por aplicación retomáronse</string>
-    <string name="thermal_charging_banner_body">Os perfís por aplicación están en pausa mentres se cargan</string>
     <string name="thermal_reset_title">Restablecer todos os perfís</string>
     <string name="thermal_reset_summary">Restaura todos os perfís por aplicación aos seus valores predeterminados</string>
     <string name="thermal_reset_confirm">Restablecer</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Xogos (pesado)</string>
     <string name="thermal_gaming_competitive">Xogos (competitivo)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Cargando</string>
     <string name="touch_boost_title">Aumento táctil</string>
     <string name="touch_boost_summary">Resposta táctil máis rápida</string>
     <string name="touch_boost_description">Aumenta a taxa de sondeo do controlador táctil, reducindo a latencia do toque para responder. Pode aumentar lixeiramente o consumo de enerxía durante o uso activo.</string>

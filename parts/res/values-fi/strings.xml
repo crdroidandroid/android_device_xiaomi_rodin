@@ -155,9 +155,6 @@
     <string name="thermal_apply">Hae</string>
     <string name="thermal_no_apps">Sovelluksia ei ole vielä määritetty</string>
     <string name="thermal_failed_toast">Lämpökäyttö epäonnistui</string>
-    <string name="thermal_charging_toast_connected">Latausprofiili aktiivinen</string>
-    <string name="thermal_charging_toast_disconnected">Sovelluskohtaisia profiileja jatkettiin</string>
-    <string name="thermal_charging_banner_body">Sovelluskohtaiset profiilit keskeytetään latauksen ajaksi</string>
     <string name="thermal_reset_title">Palauta kaikki profiilit</string>
     <string name="thermal_reset_summary">Palauta kaikki sovelluskohtaiset profiilit oletusarvoihinsa</string>
     <string name="thermal_reset_confirm">Palauta</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Pelaaminen (raskas)</string>
     <string name="thermal_gaming_competitive">Pelaaminen (kilpaileva)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Lataus</string>
     <string name="touch_boost_title">Kosketustehostin</string>
     <string name="touch_boost_summary">Nopeampi kosketusvaste</string>
     <string name="touch_boost_description">Nostaa kosketusohjaimen kyselytaajuutta, mikä vähentää napauttamalla vastaamisen viivettä. Voi hieman lisätä virrankulutusta aktiivisen käytön aikana.</string>

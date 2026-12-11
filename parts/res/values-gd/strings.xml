@@ -155,9 +155,6 @@
     <string name="thermal_apply">Cuir an sàs</string>
     <string name="thermal_no_apps">Chan eil aplacaidean air an rèiteachadh fhathast</string>
     <string name="thermal_failed_toast">Dh\'fhàillig obrachadh teirmeach</string>
-    <string name="thermal_charging_toast_connected">pròifil cosgais gnìomhach</string>
-    <string name="thermal_charging_toast_disconnected">Thòisich pròifilean per-app a-rithist</string>
-    <string name="thermal_charging_banner_body">Tha pròifilean per-app air an stad fhad ‘s a tha iad a’ cur cosgais</string>
     <string name="thermal_reset_title">Ath-shuidhich a h-uile pròifil</string>
     <string name="thermal_reset_summary">Thoir air ais a h-uile pròifil per-app gu na roghainnean bunaiteach aca</string>
     <string name="thermal_reset_confirm">Ath-shuidheachadh</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Gaming (trom)</string>
     <string name="thermal_gaming_competitive">Gaming (farpaiseach)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">A’ cur cosgais</string>
     <string name="touch_boost_title">Brosnachadh suathaidh</string>
     <string name="touch_boost_summary">Freagairt suathaidh nas luaithe</string>
     <string name="touch_boost_description">Ag àrdachadh ìre bhòtaidh rianadair suathaidh, a’ lughdachadh latency tap-to-freagairt. Dh’ fhaodadh e tarraing cumhachd àrdachadh beagan rè cleachdadh gnìomhach.</string>

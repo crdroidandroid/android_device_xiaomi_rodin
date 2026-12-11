@@ -155,9 +155,6 @@
     <string name="thermal_apply">Gunakan</string>
     <string name="thermal_no_apps">Tiada apl dikonfigurasikan lagi</string>
     <string name="thermal_failed_toast">Operasi terma gagal</string>
-    <string name="thermal_charging_toast_connected">Profil pengecasan aktif</string>
-    <string name="thermal_charging_toast_disconnected">Profil setiap apl disambung semula</string>
-    <string name="thermal_charging_banner_body">Profil setiap apl dijeda semasa mengecas</string>
     <string name="thermal_reset_title">Tetapkan semula semua profil</string>
     <string name="thermal_reset_summary">Pulihkan semua profil setiap apl kepada lalainya</string>
     <string name="thermal_reset_confirm">Tetapkan semula</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Permainan (berat)</string>
     <string name="thermal_gaming_competitive">Permainan (berdaya saing)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Mengecas</string>
     <string name="touch_boost_title">Rangsangan sentuhan</string>
     <string name="touch_boost_summary">Respons sentuhan yang lebih pantas</string>
     <string name="touch_boost_description">Menaikkan kadar undian pengawal sentuh, mengurangkan kependaman ketik-untuk-tindak balas. Boleh meningkatkan sedikit tarikan kuasa semasa penggunaan aktif.</string>

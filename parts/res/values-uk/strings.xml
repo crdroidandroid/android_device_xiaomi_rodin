@@ -155,9 +155,6 @@
     <string name="thermal_apply">Застосувати</string>
     <string name="thermal_no_apps">Ще не налаштовано жодної програми</string>
     <string name="thermal_failed_toast">Помилка термічної операції</string>
-    <string name="thermal_charging_toast_connected">Профіль зарядки активний</string>
-    <string name="thermal_charging_toast_disconnected">Профілі для окремих програм відновлено</string>
-    <string name="thermal_charging_banner_body">Профілі для кожної програми призупиняються під час заряджання</string>
     <string name="thermal_reset_title">Скинути всі профілі</string>
     <string name="thermal_reset_summary">Відновити всі профілі програми до стандартних значень</string>
     <string name="thermal_reset_confirm">Скинути</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Ігри (важкі)</string>
     <string name="thermal_gaming_competitive">Ігри (змагальні)</string>
     <string name="thermal_yuanshen">Юаньшень</string>
-    <string name="thermal_charge">Зарядка</string>
     <string name="touch_boost_title">Посилення дотику</string>
     <string name="touch_boost_summary">Швидша реакція на дотик</string>
     <string name="touch_boost_description">Підвищує частоту опитування сенсорного контролера, зменшуючи затримку дотику до відповіді. Може дещо збільшити енергоспоживання під час активного використання.</string>

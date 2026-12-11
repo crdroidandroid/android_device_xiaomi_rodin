@@ -155,9 +155,6 @@
     <string name="thermal_apply">適用</string>
     <string name="thermal_no_apps">設定されたアプリはまだありません</string>
     <string name="thermal_failed_toast">熱操作が失敗しました</string>
-    <string name="thermal_charging_toast_connected">充電プロファイルがアクティブです</string>
-    <string name="thermal_charging_toast_disconnected">アプリごとのプロファイルが再開されました</string>
-    <string name="thermal_charging_banner_body">充電中はアプリごとのプロファイルが一時停止されます</string>
     <string name="thermal_reset_title">すべてのプロファイルをリセット</string>
     <string name="thermal_reset_summary">すべてのアプリごとのプロファイルをデフォルトに復元します</string>
     <string name="thermal_reset_confirm">リセット</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">ゲーム (重い)</string>
     <string name="thermal_gaming_competitive">ゲーム (競技)</string>
     <string name="thermal_yuanshen">ユアンシェン</string>
-    <string name="thermal_charge">充電中</string>
     <string name="touch_boost_title">タッチブースト</string>
     <string name="touch_boost_summary">より速いタッチ応答</string>
     <string name="touch_boost_description">タッチ コントローラーのポーリング レートを上げ、タップから応答までの待ち時間を短縮します。アクティブな使用中に消費電力がわずかに増加する可能性があります。</string>

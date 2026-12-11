@@ -155,9 +155,6 @@
     <string name="thermal_apply">적용</string>
     <string name="thermal_no_apps">아직 구성된 앱이 없습니다.</string>
     <string name="thermal_failed_toast">열 작업 실패</string>
-    <string name="thermal_charging_toast_connected">충전 프로필이 활성화되었습니다.</string>
-    <string name="thermal_charging_toast_disconnected">앱별 프로필이 재개되었습니다.</string>
-    <string name="thermal_charging_banner_body">충전하는 동안 앱별 프로필이 일시중지됩니다.</string>
     <string name="thermal_reset_title">모든 프로필 재설정</string>
     <string name="thermal_reset_summary">모든 앱별 프로필을 기본값으로 복원합니다.</string>
     <string name="thermal_reset_confirm">재설정</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">게임(무거움)</string>
     <string name="thermal_gaming_competitive">게임(경쟁)</string>
     <string name="thermal_yuanshen">위안셴</string>
-    <string name="thermal_charge">충전 중</string>
     <string name="touch_boost_title">터치 부스트</string>
     <string name="touch_boost_summary">더 빠른 터치 반응</string>
     <string name="touch_boost_description">터치 컨트롤러 폴링 속도를 높여 탭하여 응답까지의 지연 시간을 줄입니다. 활성 사용 중에 전력 소모량이 약간 증가할 수 있습니다.</string>

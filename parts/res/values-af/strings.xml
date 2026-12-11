@@ -155,9 +155,6 @@
     <string name="thermal_apply">Pas toe</string>
     <string name="thermal_no_apps">Geen toepassings is nog opgestel nie</string>
     <string name="thermal_failed_toast">Termiese werking het misluk</string>
-    <string name="thermal_charging_toast_connected">Laaiprofiel aktief</string>
-    <string name="thermal_charging_toast_disconnected">Per-program profiele hervat</string>
-    <string name="thermal_charging_banner_body">Per-program-profiele word onderbreek terwyl hulle laai</string>
     <string name="thermal_reset_title">Stel alle profiele terug</string>
     <string name="thermal_reset_summary">Herstel alle per-program profiele na hul verstek</string>
     <string name="thermal_reset_confirm">Stel terug</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Speletjies (swaar)</string>
     <string name="thermal_gaming_competitive">Speletjies (mededingend)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Laai</string>
     <string name="touch_boost_title">Raakversterking</string>
     <string name="touch_boost_summary">Vinniger raakreaksie</string>
     <string name="touch_boost_description">Verhoog die aanraakbeheerder-peilingstempo, wat tik-tot-reaksie-vertraging verminder. Mag kragverbruik effens verhoog tydens aktiewe gebruik.</string>

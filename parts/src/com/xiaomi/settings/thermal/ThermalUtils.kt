@@ -110,7 +110,9 @@ class ThermalUtils private constructor(private val context: Context) {
 
     fun getStateForPackage(packageName: String): ThermalState {
         val key = "$THERMAL_PACKAGE_PREFIX$packageName"
-        // Use contains() to distinguish "key absent" from "key set to DEFAULT (id=0)"
+        // contains() distinguishes "no override" (auto-classify) from an explicit
+        // user choice, including an explicit DEFAULT (id=0), which must win over
+        // auto-classification.
         if (sharedPrefs.contains(key)) {
             val savedId = sharedPrefs.getInt(key, ThermalState.DEFAULT.id)
             ThermalState.entries.find { it.id == savedId }?.let { return it }
@@ -233,15 +235,30 @@ class ThermalUtils private constructor(private val context: Context) {
             PackageManager.MATCH_DEFAULT_ONLY,
         ).any { it.activityInfo.packageName == packageName }
 
+    /**
+     * Persists the user's per-app choice. Whatever the user picks stays until
+     * they pick something else (or reset all profiles).
+     *
+     * DEFAULT is stored as an explicit 0 whenever the app would otherwise be
+     * auto-classified into another profile. Removing the key in that case would
+     * make getStateForPackage() fall back to classifyApp() and silently bring
+     * the auto-detected profile back.
+     *
+     * If auto-classification already yields DEFAULT, the key is dropped instead,
+     * so no redundant override is kept (and the app leaves the list).
+     */
     fun writePackage(packageName: String, stateId: Int) {
         val key = "$THERMAL_PACKAGE_PREFIX$packageName"
-        if (stateId == ThermalState.DEFAULT.id) {
-            // Explicitly remove so contains() correctly returns false = auto-classify
-            sharedPrefs.edit().remove(key).apply()
-        } else {
-            sharedPrefs.edit().putInt(key, stateId).apply()
-        }
+        val redundant = stateId == ThermalState.DEFAULT.id &&
+            classifyApp(packageName) == ThermalState.DEFAULT
+        sharedPrefs.edit().apply {
+            if (redundant) remove(key) else putInt(key, stateId)
+        }.apply()
     }
+
+    /** True if the user has an explicit (persisted) profile for this app. */
+    fun hasExplicitOverride(packageName: String): Boolean =
+        sharedPrefs.contains("$THERMAL_PACKAGE_PREFIX$packageName")
 
     fun resetProfiles() {
         sharedPrefs.edit()

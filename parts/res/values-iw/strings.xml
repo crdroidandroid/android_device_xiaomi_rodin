@@ -155,9 +155,6 @@
     <string name="thermal_apply">אישור</string>
     <string name="thermal_no_apps">עדיין לא הוגדרו אפליקציות</string>
     <string name="thermal_failed_toast">הפעולה התרמית נכשלה</string>
-    <string name="thermal_charging_toast_connected">פרופיל טעינה פעיל</string>
-    <string name="thermal_charging_toast_disconnected">פרופילים לכל אפליקציה חודשו</string>
-    <string name="thermal_charging_banner_body">פרופילים לכל אפליקציה מושהים בזמן הטעינה</string>
     <string name="thermal_reset_title">אפס את כל הפרופילים</string>
     <string name="thermal_reset_summary">שחזר את כל הפרופילים לכל אפליקציה לברירות המחדל שלהם</string>
     <string name="thermal_reset_confirm">איפוס</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">משחקים (כבדים)</string>
     <string name="thermal_gaming_competitive">משחקים (תחרותיים)</string>
     <string name="thermal_yuanshen">יואנשן</string>
-    <string name="thermal_charge">טעינה</string>
     <string name="touch_boost_title">הגברת מגע</string>
     <string name="touch_boost_summary">תגובה מהירה יותר למגע</string>
     <string name="touch_boost_description">מעלה את קצב התשאול של בקר המגע, ומפחית את זמן האחזור של הקשה לתגובה. עשוי להגביר מעט את צריכת החשמל במהלך שימוש פעיל.</string>

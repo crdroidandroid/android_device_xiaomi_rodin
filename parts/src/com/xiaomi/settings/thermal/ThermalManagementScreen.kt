@@ -251,9 +251,9 @@ fun ThermalManagementScreen(onBack: () -> Unit) {
             onSelect   = { tempProfile = it },
             onDismiss  = { pendingNewApp = null },
             onConfirm  = {
-                if (tempProfile != ThermalUtils.ThermalState.DEFAULT.id) {
-                    runCatching {
-                        ThermalService.setAppProfile(context, newApp.packageName, tempProfile)
+                runCatching {
+                    ThermalService.setAppProfile(context, newApp.packageName, tempProfile)
+                    if (ThermalService.hasAppOverride(context, newApp.packageName)) {
                         val newEntry = AppThermalEntry(
                             packageName = newApp.packageName,
                             label       = newApp.label,
@@ -278,12 +278,15 @@ fun ThermalManagementScreen(onBack: () -> Unit) {
             onConfirm  = {
                 runCatching {
                     ThermalService.setAppProfile(context, app.packageName, tempProfile)
-                    appList = if (tempProfile == ThermalUtils.ThermalState.DEFAULT.id) {
-                        appList.filter { it.packageName != app.packageName }
-                    } else {
+                    // Keep the app listed whenever an explicit choice is stored (even
+                    // "Default" for an auto-detected app). Only drop it when no override
+                    // remains and auto-detection gives DEFAULT, i.e. nothing special left.
+                    appList = if (ThermalService.hasAppOverride(context, app.packageName)) {
                         appList.map {
                             if (it.packageName == app.packageName) it.copy(profileId = tempProfile) else it
                         }
+                    } else {
+                        appList.filter { it.packageName != app.packageName }
                     }
                 }
                 pendingApp = null

@@ -155,9 +155,6 @@
     <string name="thermal_apply">Хэрэгжүүлэх</string>
     <string name="thermal_no_apps">Одоогоор тохируулсан програм байхгүй байна</string>
     <string name="thermal_failed_toast">Дулааны ажиллагаа амжилтгүй болсон</string>
-    <string name="thermal_charging_toast_connected">Цэнэглэх профайл идэвхтэй байна</string>
-    <string name="thermal_charging_toast_disconnected">Аппликешн бүрийн профайлыг үргэлжлүүлэв</string>
-    <string name="thermal_charging_banner_body">Цэнэглэж байх үед апп бүрийн профайлыг түр зогсооно</string>
     <string name="thermal_reset_title">Бүх профайлыг дахин тохируулна уу</string>
     <string name="thermal_reset_summary">Аппликешн бүрийн профайлыг анхдагчаар нь сэргээнэ үү</string>
     <string name="thermal_reset_confirm">Дахин тохируулах</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Тоглоом (хүнд)</string>
     <string name="thermal_gaming_competitive">Тоглоом (өрсөлдөөнтэй)</string>
     <string name="thermal_yuanshen">Юаньшэн</string>
-    <string name="thermal_charge">Цэнэглэж байна</string>
     <string name="touch_boost_title">Мэдрэгчийг нэмэгдүүлэх</string>
     <string name="touch_boost_summary">Хурдан мэдрэгчтэй хариу үйлдэл</string>
     <string name="touch_boost_description">мэдрэгчтэй хянагчийн санал хураалтын хурдыг нэмэгдүүлж, товшихоос хариу өгөх хоцролтыг бууруулдаг. Идэвхтэй ашиглах үед эрчим хүчний зарцуулалтыг бага зэрэг нэмэгдүүлж болно.</string>

@@ -155,9 +155,6 @@
     <string name="thermal_apply">Uygula</string>
     <string name="thermal_no_apps">Henüz yapılandırılmış uygulama yok</string>
     <string name="thermal_failed_toast">Termal işlem başarısız oldu</string>
-    <string name="thermal_charging_toast_connected">Şarj profili etkin</string>
-    <string name="thermal_charging_toast_disconnected">Uygulama başına profiller devam ettirildi</string>
-    <string name="thermal_charging_banner_body">Uygulama başına profiller şarj sırasında duraklatılıyor</string>
     <string name="thermal_reset_title">Tüm profilleri sıfırla</string>
     <string name="thermal_reset_summary">Tüm uygulama başına profilleri varsayılan ayarlarına geri yükleyin</string>
     <string name="thermal_reset_confirm">Sıfırla</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Oyun (ağır)</string>
     <string name="thermal_gaming_competitive">Oyun (rekabetçi)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Şarj oluyor</string>
     <string name="touch_boost_title">Dokunma güçlendirme</string>
     <string name="touch_boost_summary">Daha hızlı dokunma tepkisi</string>
     <string name="touch_boost_description">Dokunma-yanıt gecikmesini azaltarak dokunmatik kontrol cihazının yoklama oranını artırır. Aktif kullanım sırasında güç tüketimini biraz artırabilir.</string>

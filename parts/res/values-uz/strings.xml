@@ -155,9 +155,6 @@
     <string name="thermal_apply">Tatbiq etish</string>
     <string name="thermal_no_apps">Hech qanday ilova hali sozlanmagan</string>
     <string name="thermal_failed_toast">Termik ishlamadi</string>
-    <string name="thermal_charging_toast_connected">Zaryadlash profili faol</string>
-    <string name="thermal_charging_toast_disconnected">Har bir ilova uchun profillar tiklandi</string>
-    <string name="thermal_charging_banner_body">Zaryad olayotganda har bir ilova profillari pauza qilinadi</string>
     <string name="thermal_reset_title">Barcha profillarni tiklash</string>
     <string name="thermal_reset_summary">Har bir ilova uchun barcha profillarni standart sozlamalariga tiklang</string>
     <string name="thermal_reset_confirm">Qayta tiklash</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Oʻyin (ogʻir)</string>
     <string name="thermal_gaming_competitive">Oʻyin (raqobatbardosh)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Zaryadlanmoqda</string>
     <string name="touch_boost_title">Sensorni kuchaytirish</string>
     <string name="touch_boost_summary">Tezroq teginish javobi</string>
     <string name="touch_boost_description">Sensorli kontrollerning ovoz berish tezligini oshiradi, bu esa teginish uchun javob kutish vaqtini kamaytiradi. Faol foydalanish paytida quvvat sarfini biroz oshirishi mumkin.</string>

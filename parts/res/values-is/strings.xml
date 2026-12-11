@@ -155,9 +155,6 @@
     <string name="thermal_apply">Nota</string>
     <string name="thermal_no_apps">Engin forrit stillt ennþá</string>
     <string name="thermal_failed_toast">Hitaaðgerð mistókst</string>
-    <string name="thermal_charging_toast_connected">Hleðslusnið virkt</string>
-    <string name="thermal_charging_toast_disconnected">Prófílar fyrir hvert forrit hófust aftur</string>
-    <string name="thermal_charging_banner_body">Hlé er gert á sniðum fyrir hvert forrit meðan á hleðslu stendur</string>
     <string name="thermal_reset_title">Endurstilla alla prófíla</string>
     <string name="thermal_reset_summary">Endurheimtu öll forritssnið í sjálfgefna stillingar</string>
     <string name="thermal_reset_confirm">Endurstilla</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Leikir (þungir)</string>
     <string name="thermal_gaming_competitive">Leikir (samkeppnishæf)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Hleðsla</string>
     <string name="touch_boost_title">Snertiaukning</string>
     <string name="touch_boost_summary">Hraðari snertiviðbrögð</string>
     <string name="touch_boost_description">Hækkar könnunarhraða snertistjórnandans, dregur úr töfum á svari. Getur örlítið aukið orkunotkun við virka notkun.</string>

@@ -155,9 +155,6 @@
     <string name="thermal_apply">යොදන්න</string>
     <string name="thermal_no_apps">තවමත් යෙදුම් වින්‍යාස කර නොමැත</string>
     <string name="thermal_failed_toast">තාප මෙහෙයුම අසාර්ථක විය</string>
-    <string name="thermal_charging_toast_connected">ආරෝපණ පැතිකඩ සක්‍රීයයි</string>
-    <string name="thermal_charging_toast_disconnected">එක් යෙදුමකට පැතිකඩ නැවත ආරම්භ විය</string>
-    <string name="thermal_charging_banner_body">එක් යෙදුමකට පැතිකඩ ආරෝපණය කරන අතරතුර විරාම කරනු ලැබේ</string>
     <string name="thermal_reset_title">සියලු පැතිකඩ යළි පිහිටුවන්න</string>
     <string name="thermal_reset_summary">සියලුම යෙදුම් පැතිකඩ ඒවායේ පෙරනිමියට ප්‍රතිසාධනය කරන්න</string>
     <string name="thermal_reset_confirm">යළි පිහිටුවන්න</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">ක්‍රීඩා (බර)</string>
     <string name="thermal_gaming_competitive">ක්‍රීඩා (තරඟකාරී)</string>
     <string name="thermal_yuanshen">යුවාන්ෂෙන්</string>
-    <string name="thermal_charge">ආරෝපණය කිරීම</string>
     <string name="touch_boost_title">ස්පර්ශ වැඩි කිරීම</string>
     <string name="touch_boost_summary">වේගවත් ස්පර්ශ ප්‍රතිචාරය</string>
     <string name="touch_boost_description">ස්පර්ශ පාලක ඡන්ද අනුපාතය ඉහළ නංවයි, ටැප්-ටු-ප්‍රතිචාර ප්‍රමාදය අඩු කරයි. සක්‍රීය භාවිතයේදී බලය ලබා ගැනීම තරමක් වැඩි කළ හැක.</string>

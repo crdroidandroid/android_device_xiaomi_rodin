@@ -155,9 +155,6 @@
     <string name="thermal_apply">Áp dụng</string>
     <string name="thermal_no_apps">Chưa có ứng dụng nào được định cấu hình</string>
     <string name="thermal_failed_toast">Hoạt động nhiệt không thành công</string>
-    <string name="thermal_charging_toast_connected">Cấu hình sạc đang hoạt động</string>
-    <string name="thermal_charging_toast_disconnected">Hồ sơ trên mỗi ứng dụng đã được tiếp tục</string>
-    <string name="thermal_charging_banner_body">Cấu hình trên mỗi ứng dụng bị tạm dừng trong khi sạc</string>
     <string name="thermal_reset_title">Đặt lại tất cả hồ sơ</string>
     <string name="thermal_reset_summary">Khôi phục tất cả cấu hình trên mỗi ứng dụng về mặc định</string>
     <string name="thermal_reset_confirm">Đặt lại</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Chơi game (nặng)</string>
     <string name="thermal_gaming_competitive">Chơi game (cạnh tranh)</string>
     <string name="thermal_yuanshen">Nguyên Thần</string>
-    <string name="thermal_charge">Đang sạc</string>
     <string name="touch_boost_title">Tăng cường cảm ứng</string>
     <string name="touch_boost_summary">Phản hồi cảm ứng nhanh hơn</string>
     <string name="touch_boost_description">Tăng tốc độ thăm dò của bộ điều khiển cảm ứng, giảm độ trễ khi chạm để phản hồi. Có thể tăng nhẹ mức tiêu thụ điện năng trong quá trình sử dụng tích cực.</string>

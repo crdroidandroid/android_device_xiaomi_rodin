@@ -155,9 +155,6 @@
     <string name="thermal_apply">Anwenden</string>
     <string name="thermal_no_apps">Noch keine Apps konfiguriert</string>
     <string name="thermal_failed_toast">Der thermische Betrieb ist fehlgeschlagen</string>
-    <string name="thermal_charging_toast_connected">Ladeprofil aktiv</string>
-    <string name="thermal_charging_toast_disconnected">Pro-App-Profile wieder aufgenommen</string>
-    <string name="thermal_charging_banner_body">Pro-App-Profile werden während des Ladevorgangs angehalten</string>
     <string name="thermal_reset_title">Alle Profile zurücksetzen</string>
     <string name="thermal_reset_summary">Alle Pro-App-Profile auf ihre Standardwerte zurücksetzen</string>
     <string name="thermal_reset_confirm">Zurücksetzen</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Gaming (schwer)</string>
     <string name="thermal_gaming_competitive">Gaming (kompetitiv)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Laden</string>
     <string name="touch_boost_title">Touch-Boost</string>
     <string name="touch_boost_summary">Schnellere Berührungsreaktion</string>
     <string name="touch_boost_description">Erhöht die Abfragerate des Touch-Controllers und reduziert so die Latenz vom Tippen bis zur Antwort. Kann den Stromverbrauch bei aktiver Nutzung leicht erhöhen.</string>

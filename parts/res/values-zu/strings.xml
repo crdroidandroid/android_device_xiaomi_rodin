@@ -155,9 +155,6 @@
     <string name="thermal_apply">Faka</string>
     <string name="thermal_no_apps">Azikho izinhlelo zokusebenza ezimisiwe okwamanje</string>
     <string name="thermal_failed_toast">Ukusebenza kokushisa kwehlulekile</string>
-    <string name="thermal_charging_toast_connected">Iphrofayela yokushaja iyasebenza</string>
-    <string name="thermal_charging_toast_disconnected">Amaphrofayela ohlelo lokusebenza aqaliswe kabusha</string>
-    <string name="thermal_charging_banner_body">Amaphrofayili ohlelo lokusebenza aphunyuziwe ngenkathi ishajwa</string>
     <string name="thermal_reset_title">Setha kabusha wonke amaphrofayili</string>
     <string name="thermal_reset_summary">Buyisela wonke amaphrofayili wohlelo lokusebenza kokumisiwe kwawo</string>
     <string name="thermal_reset_confirm">Setha kabusha</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Amageyimu (asindayo)</string>
     <string name="thermal_gaming_competitive">Amageyimu (ukuncintisana)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Iyashaja</string>
     <string name="touch_boost_title">I-Touch boost</string>
     <string name="touch_boost_summary">Impendulo yokuthinta esheshayo</string>
     <string name="touch_boost_description">Ikhuphula izinga lokuvota kwesilawuli sokuthinta, yehlisa ukubambezeleka kokuthepha kuya ekuphenduleni. Ingase inyuse kancane ukudonsa kwamandla ngesikhathi sokusebenza.</string>

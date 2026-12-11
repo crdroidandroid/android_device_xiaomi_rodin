@@ -155,9 +155,6 @@
     <string name="thermal_apply">Tillämpa</string>
     <string name="thermal_no_apps">Inga appar har konfigurerats ännu</string>
     <string name="thermal_failed_toast">Termisk drift misslyckades</string>
-    <string name="thermal_charging_toast_connected">Laddningsprofil aktiv</string>
-    <string name="thermal_charging_toast_disconnected">Profiler per app har återupptagits</string>
-    <string name="thermal_charging_banner_body">Profiler per app pausas under laddning</string>
     <string name="thermal_reset_title">Återställ alla profiler</string>
     <string name="thermal_reset_summary">Återställ alla profiler per app till deras standardinställningar</string>
     <string name="thermal_reset_confirm">Återställ</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Gaming (tungt)</string>
     <string name="thermal_gaming_competitive">Spel (konkurrenskraftigt)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Laddning</string>
     <string name="touch_boost_title">Touch boost</string>
     <string name="touch_boost_summary">Snabbare pekrespons</string>
     <string name="touch_boost_description">Höjer pekkontrollens avfrågningsfrekvens, vilket minskar fördröjningen av tryck-till-svar. Kan öka strömförbrukningen något under aktiv användning.</string>

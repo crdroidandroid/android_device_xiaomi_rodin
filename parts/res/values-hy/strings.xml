@@ -155,9 +155,6 @@
     <string name="thermal_apply">Կիրառել</string>
     <string name="thermal_no_apps">Դեռ ոչ մի հավելված կազմաձևված չէ</string>
     <string name="thermal_failed_toast">Ջերմային աշխատանքը ձախողվեց</string>
-    <string name="thermal_charging_toast_connected">Լիցքավորման պրոֆիլն ակտիվ է</string>
-    <string name="thermal_charging_toast_disconnected">Մեկ հավելվածի պրոֆիլները վերսկսվել են</string>
-    <string name="thermal_charging_banner_body">Մեկ հավելվածի պրոֆիլները լիցքավորվելիս դադարեցվում են</string>
     <string name="thermal_reset_title">Վերականգնել բոլոր պրոֆիլները</string>
     <string name="thermal_reset_summary">Վերականգնել յուրաքանչյուր հավելվածի բոլոր պրոֆիլները իրենց կանխադրվածներին</string>
     <string name="thermal_reset_confirm">Վերականգնել</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Մոլեխաղեր (ծանր)</string>
     <string name="thermal_gaming_competitive">Մոլեխաղեր (մրցակցային)</string>
     <string name="thermal_yuanshen">Յուանշեն</string>
-    <string name="thermal_charge">Լիցքավորում</string>
     <string name="touch_boost_title">Հպման ուժեղացում</string>
     <string name="touch_boost_summary">Ավելի արագ հպման արձագանք</string>
     <string name="touch_boost_description">Բարձրացնում է սենսորային կարգավորիչի քվեարկության արագությունը՝ նվազեցնելով հպում-արձագանքման հետաձգումը: Ակտիվ օգտագործման ընթացքում կարող է մի փոքր մեծացնել էներգիայի սպառումը:</string>

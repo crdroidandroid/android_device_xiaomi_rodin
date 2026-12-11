@@ -155,9 +155,6 @@
     <string name="thermal_apply">Прымяніць</string>
     <string name="thermal_no_apps">Пакуль няма настроеных праграм</string>
     <string name="thermal_failed_toast">Збой цеплавой аперацыі</string>
-    <string name="thermal_charging_toast_connected">Профіль зарадкі актыўны</string>
-    <string name="thermal_charging_toast_disconnected">Профілі для кожнага прыкладання адноўлены</string>
-    <string name="thermal_charging_banner_body">Профілі для кожнай праграмы прыпыняюцца падчас зарадкі</string>
     <string name="thermal_reset_title">Скінуць усе профілі</string>
     <string name="thermal_reset_summary">Аднавіць усе профілі для кожнай праграмы да значэнняў па змаўчанні</string>
     <string name="thermal_reset_confirm">Скінуць</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Гульня (цяжкі)</string>
     <string name="thermal_gaming_competitive">Гульня (спаборніцкая)</string>
     <string name="thermal_yuanshen">Юаньшэнь</string>
-    <string name="thermal_charge">Зарадка</string>
     <string name="touch_boost_title">Сэнсарнае ўзмацненне</string>
     <string name="touch_boost_summary">Больш хуткая рэакцыя на дотык</string>
     <string name="touch_boost_description">Павялічвае хуткасць апытання сэнсарнага кантролера, памяншаючы затрымку ад націску да адказу. Можа крыху павялічыць энергаспажыванне падчас актыўнага выкарыстання.</string>

@@ -155,9 +155,6 @@
     <string name="thermal_apply">Primijeni</string>
     <string name="thermal_no_apps">Još nema konfiguriranih aplikacija</string>
     <string name="thermal_failed_toast">Termalni rad nije uspio</string>
-    <string name="thermal_charging_toast_connected">Profil punjenja aktivan</string>
-    <string name="thermal_charging_toast_disconnected">Profili po aplikaciji nastavljeni</string>
-    <string name="thermal_charging_banner_body">Profili po aplikaciji pauzirani su tijekom punjenja</string>
     <string name="thermal_reset_title">Resetiraj sve profile</string>
     <string name="thermal_reset_summary">Vratite sve profile po aplikaciji na zadane vrijednosti</string>
     <string name="thermal_reset_confirm">Ponovno postavi</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Igranje (teško)</string>
     <string name="thermal_gaming_competitive">Igre (natjecateljski)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Punjenje</string>
     <string name="touch_boost_title">Pojačanje dodirom</string>
     <string name="touch_boost_summary">Brži odziv na dodir</string>
     <string name="touch_boost_description">Povećava stopu prozivanja kontrolera na dodir, smanjujući kašnjenje dodira do odgovora. Može malo povećati potrošnju energije tijekom aktivne upotrebe.</string>

@@ -155,9 +155,6 @@
     <string name="thermal_apply">Aplikatu</string>
     <string name="thermal_no_apps">Oraindik ez dago aplikaziorik konfiguratuta</string>
     <string name="thermal_failed_toast">Eragiketa termikoak huts egin du</string>
-    <string name="thermal_charging_toast_connected">Kargatzeko profila aktibo</string>
-    <string name="thermal_charging_toast_disconnected">Aplikazio bakoitzeko profilak berreskuratu dira</string>
-    <string name="thermal_charging_banner_body">Aplikazio bakoitzeko profilak pausatzen dira kargatzen ari diren bitartean</string>
     <string name="thermal_reset_title">Berrezarri profil guztiak</string>
     <string name="thermal_reset_summary">Berrezarri aplikazio bakoitzeko profil guztiak lehenespenetara</string>
     <string name="thermal_reset_confirm">Berrezarri</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Jokoa (astua)</string>
     <string name="thermal_gaming_competitive">Jokoa (lehiaketa)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Kargatzen</string>
     <string name="touch_boost_title">Ukipenaren bultzada</string>
     <string name="touch_boost_summary">Ukipen-erantzun azkarragoa</string>
     <string name="touch_boost_description">Ukipen-kontrolagailuaren galdeketa-tasa igotzen du, sakatze-erantzunaren latentzia murriztuz. Erabilera aktiboan potentziaren kontsumoa apur bat handitu daiteke.</string>

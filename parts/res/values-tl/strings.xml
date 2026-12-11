@@ -155,9 +155,6 @@
     <string name="thermal_apply">Ilapat</string>
     <string name="thermal_no_apps">Wala pang apps na na-configure</string>
     <string name="thermal_failed_toast">Nabigo ang thermal operation</string>
-    <string name="thermal_charging_toast_connected">Aktibo ang profile sa pag-charge</string>
-    <string name="thermal_charging_toast_disconnected">Ipinagpatuloy ang mga per-app na profile</string>
-    <string name="thermal_charging_banner_body">Ang mga per-app na profile ay naka-pause habang nagcha-charge</string>
     <string name="thermal_reset_title">I-reset ang lahat ng profile</string>
     <string name="thermal_reset_summary">I-restore ang lahat ng per-app na profile sa kanilang mga default</string>
     <string name="thermal_reset_confirm">I-reset</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">Paglalaro (mabigat)</string>
     <string name="thermal_gaming_competitive">Paglalaro (mapagkumpitensya)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Nagcha-charge</string>
     <string name="touch_boost_title">Touch boost</string>
     <string name="touch_boost_summary">Mas mabilis na pagtugon sa pagpindot</string>
     <string name="touch_boost_description">Tinataasan ang touch controller polling rate, binabawasan ang tap-to-response latency. Maaaring bahagyang tumaas ang power draw habang aktibong ginagamit.</string>

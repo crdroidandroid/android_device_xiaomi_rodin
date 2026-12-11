@@ -155,9 +155,6 @@
     <string name="thermal_apply">ଲାଗୁ କରନ୍ତୁ</string>
     <string name="thermal_no_apps">ଏପର୍ଯ୍ୟନ୍ତ କ apps ଣସି ଆପ୍ ବିନ୍ୟାସ ହୋଇନାହିଁ |</string>
     <string name="thermal_failed_toast">ଥର୍ମାଲ୍ ଅପରେସନ୍ ବିଫଳ ହେଲା |</string>
-    <string name="thermal_charging_toast_connected">ଚାର୍ଜିଂ ପ୍ରୋଫାଇଲ୍ ସକ୍ରିୟ |</string>
-    <string name="thermal_charging_toast_disconnected">ପ୍ରତି ଆପ୍ ପ୍ରୋଫାଇଲ୍ ପୁନ umed ଆରମ୍ଭ ହେଲା |</string>
-    <string name="thermal_charging_banner_body">ଚାର୍ଜ କରିବା ସମୟରେ ପ୍ରତି-ଆପ୍ ପ୍ରୋଫାଇଲ୍ ବିରତ |</string>
     <string name="thermal_reset_title">ସମସ୍ତ ପ୍ରୋଫାଇଲ୍ ପୁନ Res ସେଟ୍ କରନ୍ତୁ |</string>
     <string name="thermal_reset_summary">ସମସ୍ତ ଆପ୍ ପ୍ରୋଫାଇଲ୍କୁ ସେମାନଙ୍କର ଡିଫଲ୍ଟକୁ ପୁନ ore ସ୍ଥାପନ କରନ୍ତୁ |</string>
     <string name="thermal_reset_confirm">ପୁନ et ସେଟ୍ କରନ୍ତୁ |</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">ଖେଳ (ଭାରୀ)</string>
     <string name="thermal_gaming_competitive">ଖେଳ (ପ୍ରତିଯୋଗୀ)</string>
     <string name="thermal_yuanshen">ୟୁଆନସେନ୍ |</string>
-    <string name="thermal_charge">ଚାର୍ଜିଂ |</string>
     <string name="touch_boost_title">ସ୍ପର୍ଶ ବୃଦ୍ଧି |</string>
     <string name="touch_boost_summary">ଶୀଘ୍ର ସ୍ପର୍ଶ ପ୍ରତିକ୍ରିୟା |</string>
     <string name="touch_boost_description">ଟଚ୍-ଟୁ-ପ୍ରତିକ୍ରିୟା ବିଳମ୍ବକୁ ହ୍ରାସ କରି ସ୍ପର୍ଶ ନିୟନ୍ତ୍ରକ ମତଦାନ ହାର ବୃଦ୍ଧି କରେ | ସକ୍ରିୟ ବ୍ୟବହାର ସମୟରେ ଶକ୍ତି ଡ୍ରକୁ ସାମାନ୍ୟ ବ increase ାଇପାରେ |</string>

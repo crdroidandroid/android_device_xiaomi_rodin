@@ -155,9 +155,6 @@
     <string name="thermal_apply">ಅನ್ವಯಿಸಿ</string>
     <string name="thermal_no_apps">ಇನ್ನೂ ಯಾವುದೇ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಲಾಗಿಲ್ಲ</string>
     <string name="thermal_failed_toast">ಉಷ್ಣ ಕಾರ್ಯಾಚರಣೆ ವಿಫಲವಾಗಿದೆ</string>
-    <string name="thermal_charging_toast_connected">ಚಾರ್ಜಿಂಗ್ ಪ್ರೊಫೈಲ್ ಸಕ್ರಿಯವಾಗಿದೆ</string>
-    <string name="thermal_charging_toast_disconnected">ಪ್ರತಿ ಅಪ್ಲಿಕೇಶನ್ ಪ್ರೊಫೈಲ್‌ಗಳನ್ನು ಪುನರಾರಂಭಿಸಲಾಗಿದೆ</string>
-    <string name="thermal_charging_banner_body">ಚಾರ್ಜ್ ಮಾಡುವಾಗ ಪ್ರತಿ ಅಪ್ಲಿಕೇಶನ್ ಪ್ರೊಫೈಲ್‌ಗಳನ್ನು ವಿರಾಮಗೊಳಿಸಲಾಗುತ್ತದೆ</string>
     <string name="thermal_reset_title">ಎಲ್ಲಾ ಪ್ರೊಫೈಲ್‌ಗಳನ್ನು ಮರುಹೊಂದಿಸಿ</string>
     <string name="thermal_reset_summary">ಎಲ್ಲಾ ಪ್ರತಿ ಅಪ್ಲಿಕೇಶನ್ ಪ್ರೊಫೈಲ್‌ಗಳನ್ನು ಅವುಗಳ ಡಿಫಾಲ್ಟ್‌ಗಳಿಗೆ ಮರುಸ್ಥಾಪಿಸಿ</string>
     <string name="thermal_reset_confirm">ಮರುಹೊಂದಿಸಿ</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">ಗೇಮಿಂಗ್ (ಭಾರೀ)</string>
     <string name="thermal_gaming_competitive">ಗೇಮಿಂಗ್ (ಸ್ಪರ್ಧಾತ್ಮಕ)</string>
     <string name="thermal_yuanshen">ಯುವಾನ್ಶೆನ್</string>
-    <string name="thermal_charge">ಚಾರ್ಜಿಂಗ್</string>
     <string name="touch_boost_title">ಟಚ್ ಬೂಸ್ಟ್</string>
     <string name="touch_boost_summary">ವೇಗವಾದ ಸ್ಪರ್ಶ ಪ್ರತಿಕ್ರಿಯೆ</string>
     <string name="touch_boost_description">ಟಚ್ ಕಂಟ್ರೋಲರ್ ಪೋಲಿಂಗ್ ದರವನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ, ಟ್ಯಾಪ್-ಟು-ರೆಸ್ಪಾನ್ಸ್ ಲೇಟೆನ್ಸಿಯನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ. ಸಕ್ರಿಯ ಬಳಕೆಯ ಸಮಯದಲ್ಲಿ ವಿದ್ಯುತ್ ಡ್ರಾವನ್ನು ಸ್ವಲ್ಪ ಹೆಚ್ಚಿಸಬಹುದು.</string>

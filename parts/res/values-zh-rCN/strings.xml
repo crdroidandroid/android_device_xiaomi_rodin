@@ -155,9 +155,6 @@
     <string name="thermal_apply">应用</string>
     <string name="thermal_no_apps">尚未配置应用程序</string>
     <string name="thermal_failed_toast">热操作失败</string>
-    <string name="thermal_charging_toast_connected">充电配置文件已激活</string>
-    <string name="thermal_charging_toast_disconnected">每个应用程序配置文件已恢复</string>
-    <string name="thermal_charging_banner_body">每个应用程序配置文件在充电时暂停</string>
     <string name="thermal_reset_title">重置所有配置文件</string>
     <string name="thermal_reset_summary">将所有每个应用程序配置文件恢复为其默认值</string>
     <string name="thermal_reset_confirm">重置</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">游戏（重）</string>
     <string name="thermal_gaming_competitive">游戏（竞技）</string>
     <string name="thermal_yuanshen">元神</string>
-    <string name="thermal_charge">充电</string>
     <string name="touch_boost_title">触摸增强</string>
     <string name="touch_boost_summary">更快的触摸响应</string>
     <string name="touch_boost_description">提高触摸控制器轮询率，减少点击响应延迟。在活跃使用期间可能会稍微增加功耗。</string>

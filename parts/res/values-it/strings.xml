@@ -173,9 +173,6 @@
     <string name="thermal_apply">Applica</string>
     <string name="thermal_no_apps">Nessuna app configurata</string>
     <string name="thermal_failed_toast">Operazione termica non riuscita</string>
-    <string name="thermal_charging_toast_connected">Profilo di ricarica attivo</string>
-    <string name="thermal_charging_toast_disconnected">Profili per app ripristinati</string>
-    <string name="thermal_charging_banner_body">I profili per app sono sospesi durante la ricarica</string>
     <string name="thermal_reset_title">Ripristina tutti i profili</string>
     <string name="thermal_reset_summary">Ripristina i profili predefiniti per tutte le app</string>
     <string name="thermal_reset_confirm">Ripristina</string>
@@ -194,7 +191,6 @@
     <string name="thermal_gaming_heavy">Gioco (intensivo)</string>
     <string name="thermal_gaming_competitive">Gioco (competitivo)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Ricarica</string>
 
     <!-- Tocco -->
     <string name="touch_boost_title">Boost del tocco</string>

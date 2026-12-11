@@ -155,9 +155,6 @@
     <string name="thermal_apply">ተግብር</string>
     <string name="thermal_no_apps">እስካሁን ምንም መተግበሪያዎች አልተዋቀሩም።</string>
     <string name="thermal_failed_toast">የሙቀት አሠራር አልተሳካም።</string>
-    <string name="thermal_charging_toast_connected">የመሙያ መገለጫ ንቁ ነው።</string>
-    <string name="thermal_charging_toast_disconnected">በየመተግበሪያው መገለጫዎች ከቆመበት ቀጥለዋል።</string>
-    <string name="thermal_charging_banner_body">በአንድ መተግበሪያ መገለጫዎች ኃይል በሚሞሉበት ጊዜ ባለበት ቆመዋል</string>
     <string name="thermal_reset_title">ሁሉንም መገለጫዎች ዳግም አስጀምር</string>
     <string name="thermal_reset_summary">ሁሉንም የአንድ መተግበሪያ መገለጫዎችን ወደ ነባሪ ይመልሱ</string>
     <string name="thermal_reset_confirm">ዳግም አስጀምር</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">ጨዋታ (ከባድ)</string>
     <string name="thermal_gaming_competitive">ጨዋታ (ተፎካካሪ)</string>
     <string name="thermal_yuanshen">ዩዋንሽን</string>
-    <string name="thermal_charge">በመሙላት ላይ</string>
     <string name="touch_boost_title">የንክኪ ጭማሪ</string>
     <string name="touch_boost_summary">ፈጣን የንክኪ ምላሽ</string>
     <string name="touch_boost_description">የንክኪ ተቆጣጣሪውን የድምጽ መስጫ መጠን ከፍ ያደርገዋል፣ ወደ ምላሽ የመንካት መዘግየትን ይቀንሳል። በንቃት ጥቅም ላይ በሚውልበት ጊዜ የኃይል መሳብን በትንሹ ሊጨምር ይችላል።</string>

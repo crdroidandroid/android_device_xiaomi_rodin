@@ -155,9 +155,6 @@
     <string name="thermal_apply">جێبەجێکردن</string>
     <string name="thermal_no_apps">هێشتا هیچ ئەپێک ڕێکنەخراوە</string>
     <string name="thermal_failed_toast">کارکردنی گەرمی شکستی هێنا</string>
-    <string name="thermal_charging_toast_connected">پرۆفایلی شەحنکردنەوە چالاکە</string>
-    <string name="thermal_charging_toast_disconnected">پرۆفایلی هەر ئەپێک دەستی پێکردەوە</string>
-    <string name="thermal_charging_banner_body">پرۆفایلی هەر ئەپێک لە کاتی شەحنکردنەوەدا وەستاون</string>
     <string name="thermal_reset_title">هەموو پرۆفایلەکان ڕێست بکەرەوە</string>
     <string name="thermal_reset_summary">گەڕاندنەوەی هەموو پرۆفایلی هەر ئەپێک بۆ پێشوەختەی خۆیان</string>
     <string name="thermal_reset_confirm">ڕێستکردنەوە</string>
@@ -176,7 +173,6 @@
     <string name="thermal_gaming_heavy">یاریکردن (قورس)</string>
     <string name="thermal_gaming_competitive">یاریکردن (ڕکابەری)</string>
     <string name="thermal_yuanshen">یوانشێن</string>
-    <string name="thermal_charge">شەحنکردنەوە</string>
     <string name="touch_boost_title">تاچ بووست</string>
     <string name="touch_boost_summary">خێراتر وەڵامدانەوەی دەست لێدان</string>
     <string name="touch_boost_description">ڕێژەی ڕاپرسی کۆنترۆڵکەری تاچ بەرز دەکاتەوە، کەمکردنەوەی کاتە شاراوەکانی پەنجەدان بۆ وەڵام. لەوانەیە لە کاتی بەکارهێنانی چالاکدا کەمێک کارەبا زیاد بکات.</string>
