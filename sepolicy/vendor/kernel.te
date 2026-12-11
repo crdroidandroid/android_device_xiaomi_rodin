@@ -1,1 +1,2 @@
+allow kernel self:capability net_bind_service;
 allow kernel system_data_file:file read;

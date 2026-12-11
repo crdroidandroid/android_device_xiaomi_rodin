@@ -1,4 +1,4 @@
-# Unpinned blobs from missi-user 16 BP2A.250605.031.A3 OS3.0.304.0.WOJMIXM release-keys
+# Unpinned blobs from rodin-user 17 CP2A.260605.016 OS4.0.2.0.XOJMIXM release-keys
 
 apusys.img;AB
 audio_dsp.img;AB
