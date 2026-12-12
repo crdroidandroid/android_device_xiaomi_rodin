@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.BatteryChargingFull
+import androidx.compose.material.icons.filled.BatterySaver
 import androidx.compose.material.icons.filled.Fingerprint
 import androidx.compose.material.icons.filled.Memory
 import androidx.compose.material.icons.filled.Speaker
@@ -32,6 +33,7 @@ fun XiaomiPartsHomeScreen(
     onNavigateToResolution: () -> Unit,
     onNavigateToCpu: () -> Unit,
     onNavigateToBattery: () -> Unit,
+    onNavigateToBypass: () -> Unit,
     onNavigateToMemory: () -> Unit,
     onNavigateToThermal: () -> Unit,
     onNavigateToTouch: () -> Unit,
@@ -93,6 +95,12 @@ fun XiaomiPartsHomeScreen(
                         title = stringResource(R.string.battery_status_title),
                         summary = stringResource(R.string.battery_status_summary),
                         onClick = onNavigateToBattery,
+                    )
+                    PartsPreference(
+                        icon = Icons.Filled.BatterySaver,
+                        title = stringResource(R.string.bypass_charge_title),
+                        summary = stringResource(R.string.bypass_charge_summary),
+                        onClick = onNavigateToBypass,
                     )
                     PartsPreference(
                         icon = Icons.Filled.Memory,

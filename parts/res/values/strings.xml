@@ -176,9 +176,6 @@
     <string name="thermal_apply">Apply</string>
     <string name="thermal_no_apps">No apps configured yet</string>
     <string name="thermal_failed_toast">Thermal operation failed</string>
-    <string name="thermal_charging_toast_connected">Charging profile active</string>
-    <string name="thermal_charging_toast_disconnected">Per-app profiles resumed</string>
-    <string name="thermal_charging_banner_body">Per-app profiles are paused while charging</string>
     <string name="thermal_reset_title">Reset all profiles</string>
     <string name="thermal_reset_summary">Restore all per-app profiles to their defaults</string>
     <string name="thermal_reset_confirm">Reset</string>
@@ -197,7 +194,19 @@
     <string name="thermal_gaming_heavy">Gaming (heavy)</string>
     <string name="thermal_gaming_competitive">Gaming (competitive)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
-    <string name="thermal_charge">Charging</string>
+
+
+    <!-- ── Bypass charging ────────────────────────────────── -->
+    <string name="bypass_charge_title">Bypass charging</string>
+    <string name="bypass_charge_summary">Power the device directly from the charger</string>
+    <string name="bypass_charge_status_on">Active: running directly from the charger</string>
+    <string name="bypass_charge_status_off">Inactive: charging normally</string>
+    <string name="bypass_charge_status_on_short">On</string>
+    <string name="bypass_charge_status_off_short">Off</string>
+    <string name="bypass_charge_description">Stops charging the battery and powers the device directly from the USB cable. This reduces heat and avoids extra charge cycles while gaming or navigating. Plug in a charger first, and turn it off before unplugging if you want the battery to charge again.</string>
+    <string name="bypass_charge_not_supported">This kernel does not expose the smart_chg node, so bypass charging is not available.</string>
+    <string name="bypass_charge_failed">Bypass charging failed to apply</string>
+    <string name="bypass_tile_not_supported">Not supported</string>
 
     <!-- ── Touch Boost ───────────────────────────────────────── -->
     <string name="touch_boost_title">Touch boost</string>

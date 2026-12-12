@@ -46,6 +46,17 @@
             android:exported="false" />
 
         <service
+            android:name=".battery.BypassTileService"
+            android:label="@string/bypass_charge_title"
+            android:icon="@drawable/ic_battery_bypass"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
+        <service
             android:name=".touchsampling.TouchSamplingService"
             android:exported="false" />
 

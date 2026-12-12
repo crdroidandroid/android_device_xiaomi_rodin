@@ -18,6 +18,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.xiaomi.settings.battery.BatteryStatusScreen
+import com.xiaomi.settings.battery.BypassChargeScreen
 import com.xiaomi.settings.cpu.CpuControlScreen
 import com.xiaomi.settings.display.DisplayColoursScreen
 import com.xiaomi.settings.display.ScreenResolutionScreen
@@ -69,6 +70,7 @@ private fun PartsNavHost() {
                 onNavigateToResolution  = { nav.navigate("screenResolution") },
                 onNavigateToCpu         = { nav.navigate("cpuControl") },
                 onNavigateToBattery     = { nav.navigate("batteryStatus") },
+                onNavigateToBypass      = { nav.navigate("bypassCharge") },
                 onNavigateToMemory      = { nav.navigate("memory") },
                 onNavigateToThermal     = { nav.navigate("thermal") },
                 onNavigateToTouch       = { nav.navigate("touchBoost") },
@@ -78,6 +80,7 @@ private fun PartsNavHost() {
         composable("screenResolution")  { ScreenResolutionScreen { nav.popBackStack() } }
         composable("cpuControl")        { CpuControlScreen { nav.popBackStack() } }
         composable("batteryStatus")     { BatteryStatusScreen { nav.popBackStack() } }
+        composable("bypassCharge")      { BypassChargeScreen { nav.popBackStack() } }
         composable("memory")            { MemoryMonitorScreen { nav.popBackStack() } }
         composable("thermal")           { ThermalManagementScreen { nav.popBackStack() } }
         composable("touchBoost")        { TouchBoostScreen { nav.popBackStack() } }
