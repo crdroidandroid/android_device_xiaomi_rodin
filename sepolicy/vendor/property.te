@@ -49,3 +49,6 @@ typeattribute vendor_camera_xdr_prop mtk_core_property_type;
 
 # --- vendor_mtk_heif_decode_prop ---
 vendor_restricted_prop(vendor_mtk_heif_decode_prop)
+
+# --- vendor_zram_prop ---
+vendor_internal_prop(vendor_zram_prop)

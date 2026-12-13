@@ -1,0 +1,2 @@
+# Mali compression service (vendor type, so it must live in the vendor policy)
+allow surfaceflinger mtk_hal_mali_platform_default_service:service_manager find;

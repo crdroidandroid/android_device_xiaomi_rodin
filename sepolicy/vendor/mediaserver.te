@@ -1,1 +1,4 @@
 get_prop(mediaserver, vendor_mtk_audiohal_prop)
+
+# Mali compression service
+allow mediaserver mtk_hal_mali_platform_default_service:service_manager find;

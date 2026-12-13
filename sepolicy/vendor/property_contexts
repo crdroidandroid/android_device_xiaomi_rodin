@@ -257,3 +257,5 @@ ro.vendor.touchfeature.type              u:object_r:vendor_touchfeature_prop:s0
 vendor.panel.                            u:object_r:vendor_panel_info_prop:s0
 vendor.touchfeature.                     u:object_r:vendor_touchfeature_prop:s0
 
+# zram
+ro.zram_backing_device_min_free_mb      u:object_r:vendor_zram_prop:s0

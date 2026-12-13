@@ -1,3 +1,6 @@
 # MediaTek GPS daemon rules
 allow mnld hf_manager_device:chr_file rw_file_perms;
 binder_use(mnld)
+
+# Sensor service lookup (GPS)
+allow mnld fwk_sensor_service:service_manager find;
