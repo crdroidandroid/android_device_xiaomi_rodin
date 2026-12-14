@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Ús d\'alta potència</string>
     <string name="cpu_extreme_warning">El mode extrem genera considerablement més calor i consum de bateria. L\'acceleració tèrmica mai es desactiva.</string>
     <string name="cpu_frequencies_category">Límits de freqüència manuals</string>
+    <string name="cpu_governors_category">Governador de la CPU</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">Control de GPU</string>
+    <string name="gpu_control_summary">Límits de freqüència</string>
     <string name="cpu_cores_category">Nuclis de CPU</string>
     <string name="cpu_efficiency_cluster">Clúster d\'eficiència</string>
     <string name="cpu_performance_cluster">Clúster de rendiment</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Jocs (pesat)</string>
     <string name="thermal_gaming_competitive">Jocs (competitiu)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Bypass de càrrega</string>
+    <string name="bypass_charge_summary">Alimenta el dispositiu directament des del carregador</string>
+    <string name="bypass_charge_status_on">Actiu: funciona directament des del carregador</string>
+    <string name="bypass_charge_status_off">Inactiu: s\'està carregant normalment</string>
+    <string name="bypass_charge_status_on_short">Encès</string>
+    <string name="bypass_charge_status_off_short">Apagat</string>
+    <string name="bypass_charge_description">Deixa de carregar la bateria i alimenta el dispositiu directament des del cable USB. Això redueix la calor i evita cicles de càrrega addicionals durant el joc o la navegació. Endolleu primer un carregador i apagueu-lo abans de desconnectar si voleu que la bateria es torni a carregar.</string>
+    <string name="bypass_charge_not_supported">Aquest nucli no exposa el node smart_chg, de manera que la càrrega de bypass no està disponible.</string>
+    <string name="bypass_charge_failed">No s\'ha pogut aplicar la càrrega de bypass</string>
+    <string name="bypass_tile_not_supported">No s\'admet</string>
     <string name="touch_boost_title">Augment tàctil</string>
     <string name="touch_boost_summary">Resposta tàctil més ràpida</string>
     <string name="touch_boost_description">Augmenta la taxa de sondeig del controlador tàctil, reduint la latència de toc per respondre. Pot augmentar lleugerament el consum d\'energia durant l\'ús actiu.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Calibració dels altaveus</string>
     <string name="speaker_calibration_summary">Prova d\'autocalibració d\'altaveus CIT</string>
     <string name="speaker_calibration_not_found">La calibració dels altaveus no està disponible</string>
+    <string name="gpu_profiles_category">Perfil de GPU</string>
+    <string name="gpu_profile_standard">Estàndard</string>
+    <string name="gpu_profile_game">Joc</string>
+    <string name="cpu_minimum_label">Mínim</string>
+    <string name="cpu_maximum_label">Màxim</string>
+    <string name="gpu_thermal_title">Ignorar el límit tèrmic</string>
+    <string name="gpu_thermal_summary">Més calor. Restaurat a una bateria de 45 °C o després de reiniciar</string>
+    <string name="gpu_thermal_restored">Bateria calenta, límit tèrmic de la GPU restaurat</string>
 </resources>

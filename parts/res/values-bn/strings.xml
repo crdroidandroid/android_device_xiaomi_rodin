@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">উচ্চ শক্তি ব্যবহার</string>
     <string name="cpu_extreme_warning">চরম মোড যথেষ্ট বেশি তাপ এবং ব্যাটারি ড্রেন উৎপন্ন করে। থার্মাল থ্রটলিং কখনই অক্ষম হয় না।</string>
     <string name="cpu_frequencies_category">ম্যানুয়াল ফ্রিকোয়েন্সি সীমা</string>
+    <string name="cpu_governors_category">সিপিইউ গভর্নর</string>
+    <string name="gpu_category">জিপিইউ</string>
+    <string name="gpu_control_title">GPU নিয়ন্ত্রণ</string>
+    <string name="gpu_control_summary">ফ্রিকোয়েন্সি সীমা</string>
     <string name="cpu_cores_category">CPU কোর</string>
     <string name="cpu_efficiency_cluster">দক্ষতা ক্লাস্টার</string>
     <string name="cpu_performance_cluster">কর্মক্ষমতা ক্লাস্টার</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">গেমিং (ভারী)</string>
     <string name="thermal_gaming_competitive">গেমিং (প্রতিযোগীতামূলক)</string>
     <string name="thermal_yuanshen">ইউয়ানশেন</string>
+    <string name="bypass_charge_title">বাইপাস চার্জিং</string>
+    <string name="bypass_charge_summary">চার্জার থেকে সরাসরি ডিভাইসটিকে পাওয়ার করুন</string>
+    <string name="bypass_charge_status_on">সক্রিয়: চার্জার থেকে সরাসরি চলমান</string>
+    <string name="bypass_charge_status_off">নিষ্ক্রিয়: স্বাভাবিকভাবে চার্জ হচ্ছে</string>
+    <string name="bypass_charge_status_on_short">চালু</string>
+    <string name="bypass_charge_status_off_short">বন্ধ</string>
+    <string name="bypass_charge_description">ব্যাটারি চার্জ করা বন্ধ করে এবং USB কেবল থেকে সরাসরি ডিভাইসটিকে পাওয়ার করে। এটি তাপ হ্রাস করে এবং গেমিং বা নেভিগেট করার সময় অতিরিক্ত চার্জ চক্র এড়ায়। প্রথমে একটি চার্জার প্লাগ ইন করুন, এবং যদি আপনি ব্যাটারি আবার চার্জ করতে চান তবে আনপ্লাগ করার আগে এটি বন্ধ করুন।</string>
+    <string name="bypass_charge_not_supported">এই কার্নেল smart_chg নোড প্রকাশ করে না, তাই বাইপাস চার্জিং উপলব্ধ নয়।</string>
+    <string name="bypass_charge_failed">বাইপাস চার্জিং প্রয়োগ করা যায়নি</string>
+    <string name="bypass_tile_not_supported">সমর্থিত নয়</string>
     <string name="touch_boost_title">টাচ বুস্ট</string>
     <string name="touch_boost_summary">দ্রুত স্পর্শ প্রতিক্রিয়া</string>
     <string name="touch_boost_description">টাচ কন্ট্রোলার পোলিং রেট বাড়ায়, ট্যাপ-টু-প্রতিক্রিয়া লেটেন্সি হ্রাস করে। সক্রিয় ব্যবহারের সময় পাওয়ার ড্র কিছুটা বাড়তে পারে।</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">স্পিকার ক্রমাঙ্কন</string>
     <string name="speaker_calibration_summary">সিআইটি স্পিকার স্ব-ক্রমণ পরীক্ষা</string>
     <string name="speaker_calibration_not_found">স্পিকার ক্রমাঙ্কন উপলব্ধ নয়</string>
+    <string name="gpu_profiles_category">GPU প্রোফাইল</string>
+    <string name="gpu_profile_standard">স্ট্যান্ডার্ড</string>
+    <string name="gpu_profile_game">খেলা</string>
+    <string name="cpu_minimum_label">সর্বনিম্ন</string>
+    <string name="cpu_maximum_label">সর্বোচ্চ</string>
+    <string name="gpu_thermal_title">তাপ সীমা উপেক্ষা করুন</string>
+    <string name="gpu_thermal_summary">আরও তাপ। 45 °C ব্যাটারিতে বা রিবুট করার পরে পুনরুদ্ধার করা হয়</string>
+    <string name="gpu_thermal_restored">ব্যাটারি গরম, GPU তাপ সীমা পুনরুদ্ধার করা হয়েছে</string>
 </resources>

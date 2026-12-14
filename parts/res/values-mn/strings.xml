@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Өндөр хүчин чадалтай</string>
     <string name="cpu_extreme_warning">Хэт их горим нь илүү их дулааныг бий болгож, батарейг зарцуулдаг. Дулаан тохируулагчийг хэзээ ч идэвхгүй болгодоггүй.</string>
     <string name="cpu_frequencies_category">Гар давтамжийн хязгаар</string>
+    <string name="cpu_governors_category">CPU захирагч</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU удирдлага</string>
+    <string name="gpu_control_summary">Давтамжийн хязгаар</string>
     <string name="cpu_cores_category">CPU-ийн цөм</string>
     <string name="cpu_efficiency_cluster">Үр ашгийн кластер</string>
     <string name="cpu_performance_cluster">Гүйцэтгэлийн кластер</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Тоглоом (хүнд)</string>
     <string name="thermal_gaming_competitive">Тоглоом (өрсөлдөөнтэй)</string>
     <string name="thermal_yuanshen">Юаньшэн</string>
+    <string name="bypass_charge_title">Цэнэглэхийг тойрч гарах</string>
+    <string name="bypass_charge_summary">Төхөөрөмжийг цэнэглэгчээс шууд тэжээнэ</string>
+    <string name="bypass_charge_status_on">Идэвхтэй: цэнэглэгчээс шууд ажилладаг</string>
+    <string name="bypass_charge_status_off">Идэвхгүй: хэвийн цэнэглэж байна</string>
+    <string name="bypass_charge_status_on_short">Асаалттай</string>
+    <string name="bypass_charge_status_off_short">Унтраах</string>
+    <string name="bypass_charge_description">Батерейг цэнэглэхээ зогсоож, төхөөрөмжийг USB кабелиар шууд тэжээнэ. Энэ нь дулааныг багасгаж, тоглоом тоглох эсвэл жолоодох үед нэмэлт цэнэглэх циклээс зайлсхийдэг. Эхлээд цэнэглэгчээ залгаад зайгаа дахин цэнэглэхийг хүсвэл салгахаасаа өмнө унтраа.</string>
+    <string name="bypass_charge_not_supported">Энэ цөм нь smart_chg зангилааг харуулахгүй тул тойрч цэнэглэх боломжгүй.</string>
+    <string name="bypass_charge_failed">Тойрох төлбөрийг ашиглаж чадсангүй</string>
+    <string name="bypass_tile_not_supported">Дэмжигдээгүй</string>
     <string name="touch_boost_title">Мэдрэгчийг нэмэгдүүлэх</string>
     <string name="touch_boost_summary">Хурдан мэдрэгчтэй хариу үйлдэл</string>
     <string name="touch_boost_description">мэдрэгчтэй хянагчийн санал хураалтын хурдыг нэмэгдүүлж, товшихоос хариу өгөх хоцролтыг бууруулдаг. Идэвхтэй ашиглах үед эрчим хүчний зарцуулалтыг бага зэрэг нэмэгдүүлж болно.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Чанга яригчийн тохируулга</string>
     <string name="speaker_calibration_summary">CIT чанга яригчийг өөрөө тохируулах туршилт</string>
     <string name="speaker_calibration_not_found">Чанга яригч тохируулга хийх боломжгүй</string>
+    <string name="gpu_profiles_category">GPU профайл</string>
+    <string name="gpu_profile_standard">Стандарт</string>
+    <string name="gpu_profile_game">Тоглоом</string>
+    <string name="cpu_minimum_label">Хамгийн бага</string>
+    <string name="cpu_maximum_label">Хамгийн их</string>
+    <string name="gpu_thermal_title">Дулааны хязгаарыг үл тоомсорло</string>
+    <string name="gpu_thermal_summary">Илүү их дулаан. Батарейг 45 ° C-д эсвэл дахин ачаалсны дараа сэргээнэ</string>
+    <string name="gpu_thermal_restored">Батерей халсан, GPU дулааны хязгаар сэргээгдсэн</string>
 </resources>

@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Utilizare de putere mare</string>
     <string name="cpu_extreme_warning">Modul Extrem generează mult mai multă căldură și consumul bateriei. Reglarea termică nu este niciodată dezactivată.</string>
     <string name="cpu_frequencies_category">Limite manuale de frecvență</string>
+    <string name="cpu_governors_category">guvernator CPU</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">Control GPU</string>
+    <string name="gpu_control_summary">Limite de frecvență</string>
     <string name="cpu_cores_category">nuclee CPU</string>
     <string name="cpu_efficiency_cluster">Cluster de eficiență</string>
     <string name="cpu_performance_cluster">Cluster de performanță</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Jocuri (grele)</string>
     <string name="thermal_gaming_competitive">Jocuri (competitiv)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Bypass de încărcare</string>
+    <string name="bypass_charge_summary">Alimentați dispozitivul direct de la încărcător</string>
+    <string name="bypass_charge_status_on">Activ: rulează direct de la încărcător</string>
+    <string name="bypass_charge_status_off">Inactiv: se încarcă normal</string>
+    <string name="bypass_charge_status_on_short">Pe</string>
+    <string name="bypass_charge_status_off_short">Oprit</string>
+    <string name="bypass_charge_description">Oprește încărcarea bateriei și alimentează dispozitivul direct de la cablul USB. Acest lucru reduce căldura și evită ciclurile suplimentare de încărcare în timpul jocului sau navigării. Conectați mai întâi un încărcător și opriți-l înainte de a-l deconecta dacă doriți ca bateria să se încarce din nou.</string>
+    <string name="bypass_charge_not_supported">Acest nucleu nu expune nodul smart_chg, așa că încărcarea bypass nu este disponibilă.</string>
+    <string name="bypass_charge_failed">Încărcarea bypass nu s-a aplicat</string>
+    <string name="bypass_tile_not_supported">Nu este acceptat</string>
     <string name="touch_boost_title">Amplificare la atingere</string>
     <string name="touch_boost_summary">Răspuns la atingere mai rapid</string>
     <string name="touch_boost_description">Mărește rata de interogare a controlerului tactil, reducând latența de la atingere la răspuns. Poate crește ușor consumul de energie în timpul utilizării active.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Calibrare difuzor</string>
     <string name="speaker_calibration_summary">Test de autocalibrare a difuzoarelor CIT</string>
     <string name="speaker_calibration_not_found">Calibrarea difuzorului nu este disponibilă</string>
+    <string name="gpu_profiles_category">Profil GPU</string>
+    <string name="gpu_profile_standard">Standard</string>
+    <string name="gpu_profile_game">Joc</string>
+    <string name="cpu_minimum_label">Minim</string>
+    <string name="cpu_maximum_label">Maxim</string>
+    <string name="gpu_thermal_title">Ignorați limita termică</string>
+    <string name="gpu_thermal_summary">Mai multă căldură. Restaurat la 45 °C baterie sau după repornire</string>
+    <string name="gpu_thermal_restored">Bateria fierbinte, limita termică GPU restabilită</string>
 </resources>

@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Penggunaan daya tinggi</string>
     <string name="cpu_extreme_warning">Mode ekstrim menghasilkan lebih banyak panas dan menguras baterai. Pelambatan termal tidak pernah dinonaktifkan.</string>
     <string name="cpu_frequencies_category">Batas frekuensi manual</string>
+    <string name="cpu_governors_category">Gubernur CPU</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">Kontrol GPU</string>
+    <string name="gpu_control_summary">Batas frekuensi</string>
     <string name="cpu_cores_category">inti CPU</string>
     <string name="cpu_efficiency_cluster">Kelompok efisiensi</string>
     <string name="cpu_performance_cluster">Kelompok kinerja</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Permainan (berat)</string>
     <string name="thermal_gaming_competitive">Permainan (kompetitif)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Lewati pengisian daya</string>
+    <string name="bypass_charge_summary">Nyalakan perangkat langsung dari pengisi daya</string>
+    <string name="bypass_charge_status_on">Aktif: dijalankan langsung dari pengisi daya</string>
+    <string name="bypass_charge_status_off">Tidak aktif: mengisi daya secara normal</string>
+    <string name="bypass_charge_status_on_short">Pada</string>
+    <string name="bypass_charge_status_off_short">Mati</string>
+    <string name="bypass_charge_description">Menghentikan pengisian daya baterai dan memberi daya pada perangkat langsung dari kabel USB. Hal ini mengurangi panas dan menghindari siklus pengisian daya tambahan saat bermain game atau bernavigasi. Colokkan pengisi daya terlebih dahulu, lalu matikan sebelum mencabutnya jika Anda ingin baterai terisi kembali.</string>
+    <string name="bypass_charge_not_supported">Kernel ini tidak mengekspos node smart_chg, sehingga pengisian daya bypass tidak tersedia.</string>
+    <string name="bypass_charge_failed">Pengisian daya bypass gagal diterapkan</string>
+    <string name="bypass_tile_not_supported">Tidak didukung</string>
     <string name="touch_boost_title">Peningkatan sentuhan</string>
     <string name="touch_boost_summary">Respon sentuhan lebih cepat</string>
     <string name="touch_boost_description">Meningkatkan tingkat polling pengontrol sentuh, mengurangi latensi ketuk untuk merespons. Mungkin sedikit meningkatkan penggunaan daya selama penggunaan aktif.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Kalibrasi pengeras suara</string>
     <string name="speaker_calibration_summary">Tes kalibrasi mandiri speaker CIT</string>
     <string name="speaker_calibration_not_found">Kalibrasi speaker tidak tersedia</string>
+    <string name="gpu_profiles_category">Profil GPU</string>
+    <string name="gpu_profile_standard">Standar</string>
+    <string name="gpu_profile_game">Permainan</string>
+    <string name="cpu_minimum_label">Minimum</string>
+    <string name="cpu_maximum_label">Maksimum</string>
+    <string name="gpu_thermal_title">Abaikan batas termal</string>
+    <string name="gpu_thermal_summary">Lebih banyak panas. Dipulihkan pada baterai 45 °C atau setelah reboot</string>
+    <string name="gpu_thermal_restored">Baterai panas, batas termal GPU dipulihkan</string>
 </resources>

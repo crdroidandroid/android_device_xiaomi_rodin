@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">ਉੱਚ ਸ਼ਕਤੀ ਦੀ ਵਰਤੋਂ</string>
     <string name="cpu_extreme_warning">ਐਕਸਟ੍ਰੀਮ ਮੋਡ ਕਾਫ਼ੀ ਜ਼ਿਆਦਾ ਗਰਮੀ ਅਤੇ ਬੈਟਰੀ ਡਰੇਨ ਪੈਦਾ ਕਰਦਾ ਹੈ। ਥਰਮਲ ਥ੍ਰੋਟਲਿੰਗ ਕਦੇ ਵੀ ਅਯੋਗ ਨਹੀਂ ਹੁੰਦੀ ਹੈ।</string>
     <string name="cpu_frequencies_category">ਮੈਨੁਅਲ ਬਾਰੰਬਾਰਤਾ ਸੀਮਾਵਾਂ</string>
+    <string name="cpu_governors_category">CPU ਗਵਰਨਰ</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU ਕੰਟਰੋਲ</string>
+    <string name="gpu_control_summary">ਬਾਰੰਬਾਰਤਾ ਸੀਮਾਵਾਂ</string>
     <string name="cpu_cores_category">CPU ਕੋਰ</string>
     <string name="cpu_efficiency_cluster">ਕੁਸ਼ਲਤਾ ਕਲੱਸਟਰ</string>
     <string name="cpu_performance_cluster">ਪ੍ਰਦਰਸ਼ਨ ਕਲੱਸਟਰ</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">ਗੇਮਿੰਗ (ਭਾਰੀ)</string>
     <string name="thermal_gaming_competitive">ਗੇਮਿੰਗ (ਪ੍ਰਤੀਯੋਗੀ)</string>
     <string name="thermal_yuanshen">ਯੂਆਨਸ਼ੇਨ</string>
+    <string name="bypass_charge_title">ਬਾਈਪਾਸ ਚਾਰਜਿੰਗ</string>
+    <string name="bypass_charge_summary">ਡਿਵਾਈਸ ਨੂੰ ਸਿੱਧਾ ਚਾਰਜਰ ਤੋਂ ਪਾਵਰ ਕਰੋ</string>
+    <string name="bypass_charge_status_on">ਕਿਰਿਆਸ਼ੀਲ: ਸਿੱਧਾ ਚਾਰਜਰ ਤੋਂ ਚੱਲ ਰਿਹਾ ਹੈ</string>
+    <string name="bypass_charge_status_off">ਅਕਿਰਿਆਸ਼ੀਲ: ਆਮ ਤੌਰ \'ਤੇ ਚਾਰਜ ਹੋ ਰਿਹਾ ਹੈ</string>
+    <string name="bypass_charge_status_on_short">\'ਤੇ</string>
+    <string name="bypass_charge_status_off_short">ਬੰਦ</string>
+    <string name="bypass_charge_description">ਬੈਟਰੀ ਨੂੰ ਚਾਰਜ ਕਰਨਾ ਬੰਦ ਕਰ ਦਿੰਦਾ ਹੈ ਅਤੇ ਡਿਵਾਈਸ ਨੂੰ ਸਿੱਧਾ USB ਕੇਬਲ ਤੋਂ ਪਾਵਰ ਦਿੰਦਾ ਹੈ। ਇਹ ਗਰਮੀ ਨੂੰ ਘਟਾਉਂਦਾ ਹੈ ਅਤੇ ਗੇਮਿੰਗ ਜਾਂ ਨੈਵੀਗੇਟ ਕਰਦੇ ਸਮੇਂ ਵਾਧੂ ਚਾਰਜ ਚੱਕਰ ਤੋਂ ਬਚਦਾ ਹੈ। ਪਹਿਲਾਂ ਇੱਕ ਚਾਰਜਰ ਪਲੱਗ ਇਨ ਕਰੋ, ਅਤੇ ਜੇਕਰ ਤੁਸੀਂ ਬੈਟਰੀ ਨੂੰ ਦੁਬਾਰਾ ਚਾਰਜ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ ਤਾਂ ਇਸਨੂੰ ਅਨਪਲੱਗ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਬੰਦ ਕਰੋ।</string>
+    <string name="bypass_charge_not_supported">ਇਹ ਕਰਨਲ smart_chg ਨੋਡ ਦਾ ਪਰਦਾਫਾਸ਼ ਨਹੀਂ ਕਰਦਾ, ਇਸਲਈ ਬਾਈਪਾਸ ਚਾਰਜਿੰਗ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।</string>
+    <string name="bypass_charge_failed">ਬਾਈਪਾਸ ਚਾਰਜਿੰਗ ਲਾਗੂ ਕਰਨਾ ਅਸਫਲ ਰਿਹਾ</string>
+    <string name="bypass_tile_not_supported">ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ</string>
     <string name="touch_boost_title">ਟੱਚ ਬੂਸਟ</string>
     <string name="touch_boost_summary">ਤੇਜ਼ ਟੱਚ ਜਵਾਬ</string>
     <string name="touch_boost_description">ਟੈਪ-ਟੂ-ਜਵਾਬ ਲੇਟੈਂਸੀ ਨੂੰ ਘਟਾਉਂਦੇ ਹੋਏ, ਟੱਚ ਕੰਟਰੋਲਰ ਪੋਲਿੰਗ ਦਰ ਨੂੰ ਵਧਾਉਂਦਾ ਹੈ। ਕਿਰਿਆਸ਼ੀਲ ਵਰਤੋਂ ਦੌਰਾਨ ਪਾਵਰ ਡਰਾਅ ਨੂੰ ਥੋੜ੍ਹਾ ਵਧਾ ਸਕਦਾ ਹੈ।</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">ਸਪੀਕਰ ਕੈਲੀਬ੍ਰੇਸ਼ਨ</string>
     <string name="speaker_calibration_summary">CIT ਸਪੀਕਰ ਸਵੈ-ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਟੈਸਟ</string>
     <string name="speaker_calibration_not_found">ਸਪੀਕਰ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਉਪਲਬਧ ਨਹੀਂ ਹੈ</string>
+    <string name="gpu_profiles_category">GPU ਪ੍ਰੋਫਾਈਲ</string>
+    <string name="gpu_profile_standard">ਮਿਆਰੀ</string>
+    <string name="gpu_profile_game">ਖੇਡ</string>
+    <string name="cpu_minimum_label">ਘੱਟੋ-ਘੱਟ</string>
+    <string name="cpu_maximum_label">ਅਧਿਕਤਮ</string>
+    <string name="gpu_thermal_title">ਥਰਮਲ ਸੀਮਾ ਨੂੰ ਅਣਡਿੱਠ ਕਰੋ</string>
+    <string name="gpu_thermal_summary">ਹੋਰ ਗਰਮੀ. 45 °C ਬੈਟਰੀ \'ਤੇ ਜਾਂ ਰੀਬੂਟ ਤੋਂ ਬਾਅਦ ਰੀਸਟੋਰ ਕੀਤਾ ਗਿਆ</string>
+    <string name="gpu_thermal_restored">ਬੈਟਰੀ ਗਰਮ, GPU ਥਰਮਲ ਸੀਮਾ ਨੂੰ ਬਹਾਲ ਕੀਤਾ ਗਿਆ</string>
 </resources>

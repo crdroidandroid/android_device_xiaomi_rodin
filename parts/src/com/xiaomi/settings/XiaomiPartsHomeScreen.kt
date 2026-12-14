@@ -14,6 +14,7 @@ import androidx.compose.material.icons.filled.BatterySaver
 import androidx.compose.material.icons.filled.Fingerprint
 import androidx.compose.material.icons.filled.Memory
 import androidx.compose.material.icons.filled.Speaker
+import androidx.compose.material.icons.filled.Speed
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -32,6 +33,7 @@ fun XiaomiPartsHomeScreen(
     onNavigateToDisplay: () -> Unit,
     onNavigateToResolution: () -> Unit,
     onNavigateToCpu: () -> Unit,
+    onNavigateToGpu: () -> Unit,
     onNavigateToBattery: () -> Unit,
     onNavigateToBypass: () -> Unit,
     onNavigateToMemory: () -> Unit,
@@ -72,6 +74,12 @@ fun XiaomiPartsHomeScreen(
                         title = stringResource(R.string.cpu_control_title),
                         summary = stringResource(R.string.cpu_control_summary),
                         onClick = onNavigateToCpu,
+                    )
+                    PartsPreference(
+                        icon = Icons.Filled.Speed,
+                        title = stringResource(R.string.gpu_control_title),
+                        summary = stringResource(R.string.gpu_control_summary),
+                        onClick = onNavigateToGpu,
                     )
                     PartsPreference(
                         icon = ImageVector.vectorResource(R.drawable.ic_thermal_settings),

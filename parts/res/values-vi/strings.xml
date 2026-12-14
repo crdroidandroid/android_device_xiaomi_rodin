@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Sử dụng năng lượng cao</string>
     <string name="cpu_extreme_warning">Chế độ Extreme tạo ra nhiều nhiệt hơn và hao pin hơn đáng kể. Điều tiết nhiệt không bao giờ bị vô hiệu hóa.</string>
     <string name="cpu_frequencies_category">Giới hạn tần số thủ công</string>
+    <string name="cpu_governors_category">Bộ điều tốc CPU</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">Điều khiển GPU</string>
+    <string name="gpu_control_summary">Giới hạn tần số</string>
     <string name="cpu_cores_category">lõi CPU</string>
     <string name="cpu_efficiency_cluster">Cụm hiệu quả</string>
     <string name="cpu_performance_cluster">Cụm hiệu suất</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Chơi game (nặng)</string>
     <string name="thermal_gaming_competitive">Chơi game (cạnh tranh)</string>
     <string name="thermal_yuanshen">Nguyên Thần</string>
+    <string name="bypass_charge_title">Sạc bỏ qua pin</string>
+    <string name="bypass_charge_summary">Cấp nguồn trực tiếp cho thiết bị từ bộ sạc</string>
+    <string name="bypass_charge_status_on">Đang bật: chạy trực tiếp từ bộ sạc</string>
+    <string name="bypass_charge_status_off">Đang tắt: sạc bình thường</string>
+    <string name="bypass_charge_status_on_short">Bật</string>
+    <string name="bypass_charge_status_off_short">Tắt</string>
+    <string name="bypass_charge_description">Ngừng sạc pin và cấp nguồn trực tiếp cho thiết bị qua cáp USB. Cách này giảm nhiệt và tránh thêm chu kỳ sạc khi chơi game hoặc dẫn đường. Hãy cắm bộ sạc trước, và tắt tùy chọn trước khi rút nếu bạn muốn pin được sạc lại.</string>
+    <string name="bypass_charge_not_supported">Kernel này không có nút smart_chg nên không dùng được sạc bỏ qua pin.</string>
+    <string name="bypass_charge_failed">Không thể bật sạc bỏ qua pin</string>
+    <string name="bypass_tile_not_supported">Không được hỗ trợ</string>
     <string name="touch_boost_title">Tăng cường cảm ứng</string>
     <string name="touch_boost_summary">Phản hồi cảm ứng nhanh hơn</string>
     <string name="touch_boost_description">Tăng tốc độ thăm dò của bộ điều khiển cảm ứng, giảm độ trễ khi chạm để phản hồi. Có thể tăng nhẹ mức tiêu thụ điện năng trong quá trình sử dụng tích cực.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Hiệu chỉnh loa</string>
     <string name="speaker_calibration_summary">Kiểm tra tự hiệu chỉnh loa CIT</string>
     <string name="speaker_calibration_not_found">Không có hiệu chỉnh loa</string>
+    <string name="gpu_profiles_category">Cấu hình GPU</string>
+    <string name="gpu_profile_standard">Tiêu chuẩn</string>
+    <string name="gpu_profile_game">Trò chơi</string>
+    <string name="cpu_minimum_label">Tối thiểu</string>
+    <string name="cpu_maximum_label">Tối đa</string>
+    <string name="gpu_thermal_title">Bỏ qua giới hạn nhiệt</string>
+    <string name="gpu_thermal_summary">Nóng hơn. Khôi phục khi pin đạt 45 °C hoặc khởi động lại</string>
+    <string name="gpu_thermal_restored">Pin nóng, đã khôi phục giới hạn nhiệt GPU</string>
 </resources>

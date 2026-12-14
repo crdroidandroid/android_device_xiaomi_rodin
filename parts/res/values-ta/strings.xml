@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">அதிக சக்தி பயன்பாடு</string>
     <string name="cpu_extreme_warning">எக்ஸ்ட்ரீம் பயன்முறை கணிசமாக அதிக வெப்பத்தையும் பேட்டரி வடிகையும் உருவாக்குகிறது. தெர்மல் த்ரோட்லிங் ஒருபோதும் முடக்கப்படவில்லை.</string>
     <string name="cpu_frequencies_category">கைமுறை அதிர்வெண் வரம்புகள்</string>
+    <string name="cpu_governors_category">CPU கவர்னர்</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU கட்டுப்பாடு</string>
+    <string name="gpu_control_summary">அதிர்வெண் வரம்புகள்</string>
     <string name="cpu_cores_category">CPU கோர்கள்</string>
     <string name="cpu_efficiency_cluster">செயல்திறன் கிளஸ்டர்</string>
     <string name="cpu_performance_cluster">செயல்திறன் கிளஸ்டர்</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">கேமிங் (கனமான)</string>
     <string name="thermal_gaming_competitive">கேமிங் (போட்டி)</string>
     <string name="thermal_yuanshen">யுவான்ஷென்</string>
+    <string name="bypass_charge_title">பைபாஸ் சார்ஜிங்</string>
+    <string name="bypass_charge_summary">சார்ஜரிலிருந்து நேரடியாக சாதனத்தை இயக்கவும்</string>
+    <string name="bypass_charge_status_on">செயலில்: சார்ஜரிலிருந்து நேரடியாக இயங்கும்</string>
+    <string name="bypass_charge_status_off">செயலற்றது: சாதாரணமாக சார்ஜ் செய்கிறது</string>
+    <string name="bypass_charge_status_on_short">அன்று</string>
+    <string name="bypass_charge_status_off_short">ஆஃப்</string>
+    <string name="bypass_charge_description">பேட்டரியை சார்ஜ் செய்வதை நிறுத்தி, USB கேபிளில் இருந்து நேரடியாக சாதனத்தை இயக்குகிறது. இது வெப்பத்தை குறைக்கிறது மற்றும் கேமிங் அல்லது வழிசெலுத்தும்போது கூடுதல் சார்ஜ் சுழற்சிகளைத் தவிர்க்கிறது. முதலில் சார்ஜரைச் செருகவும், பேட்டரியை மீண்டும் சார்ஜ் செய்ய விரும்பினால், அன்ப்ளக் செய்வதற்கு முன் அதை அணைக்கவும்.</string>
+    <string name="bypass_charge_not_supported">இந்த கர்னல் smart_chg முனையை வெளிப்படுத்தாது, எனவே பைபாஸ் சார்ஜிங் கிடைக்கவில்லை.</string>
+    <string name="bypass_charge_failed">பைபாஸ் சார்ஜிங் பயன்படுத்துவதில் தோல்வி</string>
+    <string name="bypass_tile_not_supported">ஆதரிக்கப்படவில்லை</string>
     <string name="touch_boost_title">டச் பூஸ்ட்</string>
     <string name="touch_boost_summary">வேகமான தொடுதல் பதில்</string>
     <string name="touch_boost_description">டச் கன்ட்ரோலர் வாக்குப்பதிவு விகிதத்தை உயர்த்தி, பதிலளிப்பதற்கான தாமதத்தை குறைக்கிறது. செயலில் பயன்படுத்தும் போது மின் இழுவை சற்று அதிகரிக்கலாம்.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">பேச்சாளர் அளவுத்திருத்தம்</string>
     <string name="speaker_calibration_summary">CIT ஸ்பீக்கர் சுய அளவுத்திருத்த சோதனை</string>
     <string name="speaker_calibration_not_found">ஸ்பீக்கர் அளவுத்திருத்தம் கிடைக்கவில்லை</string>
+    <string name="gpu_profiles_category">GPU சுயவிவரம்</string>
+    <string name="gpu_profile_standard">தரநிலை</string>
+    <string name="gpu_profile_game">விளையாட்டு</string>
+    <string name="cpu_minimum_label">குறைந்தபட்சம்</string>
+    <string name="cpu_maximum_label">அதிகபட்சம்</string>
+    <string name="gpu_thermal_title">வெப்ப வரம்பைப் புறக்கணிக்கவும்</string>
+    <string name="gpu_thermal_summary">அதிக வெப்பம். 45 °C பேட்டரியில் அல்லது மறுதொடக்கம் செய்த பிறகு மீட்டமைக்கப்பட்டது</string>
+    <string name="gpu_thermal_restored">பேட்டரி சூடாக உள்ளது, GPU வெப்ப வரம்பு மீட்டமைக்கப்பட்டது</string>
 </resources>

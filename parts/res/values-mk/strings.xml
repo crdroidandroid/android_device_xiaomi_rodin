@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Голема употреба на енергија</string>
     <string name="cpu_extreme_warning">Екстремниот режим генерира значително повеќе топлина и празнење на батеријата. Термичкото пригушување никогаш не е оневозможено.</string>
     <string name="cpu_frequencies_category">Рачни ограничувања на фреквенцијата</string>
+    <string name="cpu_governors_category">Гувернер на процесорот</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">Контрола на графичкиот процесор</string>
+    <string name="gpu_control_summary">Граници на фреквенција</string>
     <string name="cpu_cores_category">јадра на процесорот</string>
     <string name="cpu_efficiency_cluster">Кластер за ефикасност</string>
     <string name="cpu_performance_cluster">Кластер на перформанси</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Играње (тешко)</string>
     <string name="thermal_gaming_competitive">Игри на среќа (конкурентни)</string>
     <string name="thermal_yuanshen">Јуаншен</string>
+    <string name="bypass_charge_title">Бајпас полнење</string>
+    <string name="bypass_charge_summary">Напојувајте го уредот директно од полначот</string>
+    <string name="bypass_charge_status_on">Активно: работи директно од полначот</string>
+    <string name="bypass_charge_status_off">Неактивен: се полни нормално</string>
+    <string name="bypass_charge_status_on_short">Вклучено</string>
+    <string name="bypass_charge_status_off_short">Исклучено</string>
+    <string name="bypass_charge_description">Престанува да ја полни батеријата и го напојува уредот директно од USB-кабелот. Ова ја намалува топлината и ги избегнува дополнителните циклуси на полнење додека играте или се движите. Прво приклучете полнач и исклучете го пред да го исклучите ако сакате батеријата повторно да се полни.</string>
+    <string name="bypass_charge_not_supported">Ова јадро не го изложува јазолот smart_chg, така што бајпас полнењето не е достапно.</string>
+    <string name="bypass_charge_failed">Не успеа да се примени полнењето за бајпас</string>
+    <string name="bypass_tile_not_supported">Не е поддржано</string>
     <string name="touch_boost_title">Засилување на допир</string>
     <string name="touch_boost_summary">Побрз одговор на допир</string>
     <string name="touch_boost_description">Ја зголемува стапката на анкетирање на контролорот на допир, намалувајќи ја доцнењето од допир до одговор. Може малку да го зголеми искористувањето на енергијата при активно користење.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Калибрација на звучникот</string>
     <string name="speaker_calibration_summary">Тест за самокалибрација на звучникот CIT</string>
     <string name="speaker_calibration_not_found">Калибрацијата на звучникот не е достапна</string>
+    <string name="gpu_profiles_category">Профил на графичкиот процесор</string>
+    <string name="gpu_profile_standard">Стандарден</string>
+    <string name="gpu_profile_game">Игра</string>
+    <string name="cpu_minimum_label">Минимум</string>
+    <string name="cpu_maximum_label">Максимум</string>
+    <string name="gpu_thermal_title">Игнорирајте ја термичката граница</string>
+    <string name="gpu_thermal_summary">Повеќе топлина. Обновен на 45 °C батерија или по рестартирање</string>
+    <string name="gpu_thermal_restored">Батеријата е жешка, термичката граница на графичкиот процесор е вратена</string>
 </resources>

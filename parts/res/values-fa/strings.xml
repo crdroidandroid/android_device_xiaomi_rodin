@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">مصرف انرژی بالا</string>
     <string name="cpu_extreme_warning">حالت شدید گرما و تخلیه باتری به میزان قابل توجهی تولید می کند. دریچه گاز حرارتی هرگز غیرفعال نمی شود.</string>
     <string name="cpu_frequencies_category">محدودیت های فرکانس دستی</string>
+    <string name="cpu_governors_category">فرماندار CPU</string>
+    <string name="gpu_category">پردازنده گرافیکی</string>
+    <string name="gpu_control_title">کنترل GPU</string>
+    <string name="gpu_control_summary">محدودیت های فرکانس</string>
     <string name="cpu_cores_category">هسته های CPU</string>
     <string name="cpu_efficiency_cluster">خوشه کارایی</string>
     <string name="cpu_performance_cluster">خوشه عملکرد</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">بازی (سنگین)</string>
     <string name="thermal_gaming_competitive">بازی (رقابتی)</string>
     <string name="thermal_yuanshen">یوانشن</string>
+    <string name="bypass_charge_title">دور زدن شارژ</string>
+    <string name="bypass_charge_summary">دستگاه را مستقیماً از شارژر تغذیه کنید</string>
+    <string name="bypass_charge_status_on">فعال: مستقیماً از شارژر کار می کند</string>
+    <string name="bypass_charge_status_off">غیر فعال: به طور معمول شارژ می شود</string>
+    <string name="bypass_charge_status_on_short">روشن</string>
+    <string name="bypass_charge_status_off_short">خاموش</string>
+    <string name="bypass_charge_description">شارژ باتری را متوقف می کند و دستگاه را مستقیماً از کابل USB تغذیه می کند. این گرما را کاهش می دهد و از چرخه شارژ اضافی در حین بازی یا ناوبری جلوگیری می کند. ابتدا یک شارژر را به برق وصل کنید و اگر می‌خواهید باتری دوباره شارژ شود، آن را قبل از جدا کردن آن خاموش کنید.</string>
+    <string name="bypass_charge_not_supported">این هسته گره smart_chg را آشکار نمی کند، بنابراین شارژ بای پس در دسترس نیست.</string>
+    <string name="bypass_charge_failed">شارژ دور زدن اعمال نشد</string>
+    <string name="bypass_tile_not_supported">پشتیبانی نمی شود</string>
     <string name="touch_boost_title">تقویت لمسی</string>
     <string name="touch_boost_summary">پاسخ سریعتر لمسی</string>
     <string name="touch_boost_description">نرخ نظرسنجی کنترلر لمسی را افزایش می‌دهد و تأخیر ضربه به پاسخ را کاهش می‌دهد. ممکن است در حین استفاده فعال، مصرف برق را اندکی افزایش دهد.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">کالیبراسیون بلندگو</string>
     <string name="speaker_calibration_summary">تست خود کالیبراسیون بلندگو CIT</string>
     <string name="speaker_calibration_not_found">کالیبراسیون بلندگو در دسترس نیست</string>
+    <string name="gpu_profiles_category">مشخصات GPU</string>
+    <string name="gpu_profile_standard">استاندارد</string>
+    <string name="gpu_profile_game">بازی</string>
+    <string name="cpu_minimum_label">حداقل</string>
+    <string name="cpu_maximum_label">حداکثر</string>
+    <string name="gpu_thermal_title">محدودیت حرارتی را نادیده بگیرید</string>
+    <string name="gpu_thermal_summary">گرمای بیشتر در باتری 45 درجه سانتیگراد یا پس از راه اندازی مجدد بازیابی می شود</string>
+    <string name="gpu_thermal_restored">باتری داغ است، محدودیت حرارتی GPU بازیابی شد</string>
 </resources>

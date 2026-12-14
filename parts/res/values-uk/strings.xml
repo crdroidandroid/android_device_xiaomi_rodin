@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Використання високої потужності</string>
     <string name="cpu_extreme_warning">Екстремальний режим генерує значно більше тепла та розряджає акумулятор. Теплове регулювання ніколи не вимикається.</string>
     <string name="cpu_frequencies_category">Ручні обмеження частоти</string>
+    <string name="cpu_governors_category">губернатор ЦП</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">Управління GPU</string>
+    <string name="gpu_control_summary">Обмеження частоти</string>
     <string name="cpu_cores_category">ядер ЦП</string>
     <string name="cpu_efficiency_cluster">Кластер ефективності</string>
     <string name="cpu_performance_cluster">Кластер продуктивності</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Ігри (важкі)</string>
     <string name="thermal_gaming_competitive">Ігри (змагальні)</string>
     <string name="thermal_yuanshen">Юаньшень</string>
+    <string name="bypass_charge_title">Обхідне живлення</string>
+    <string name="bypass_charge_summary">Живити пристрій напряму від зарядного пристрою</string>
+    <string name="bypass_charge_status_on">Активно: живлення напряму від зарядного пристрою</string>
+    <string name="bypass_charge_status_off">Неактивно: звичайне заряджання</string>
+    <string name="bypass_charge_status_on_short">Увімк.</string>
+    <string name="bypass_charge_status_off_short">Вимк.</string>
+    <string name="bypass_charge_description">Припиняє заряджання акумулятора й живить пристрій напряму через USB-кабель. Це зменшує нагрівання та запобігає зайвим циклам заряджання під час ігор чи навігації. Спершу під’єднайте зарядний пристрій і вимкніть опцію перед від’єднанням, якщо хочете, щоб акумулятор знову заряджався.</string>
+    <string name="bypass_charge_not_supported">Це ядро не має вузла smart_chg, тому обхідне живлення недоступне.</string>
+    <string name="bypass_charge_failed">Не вдалося ввімкнути обхідне живлення</string>
+    <string name="bypass_tile_not_supported">Не підтримується</string>
     <string name="touch_boost_title">Посилення дотику</string>
     <string name="touch_boost_summary">Швидша реакція на дотик</string>
     <string name="touch_boost_description">Підвищує частоту опитування сенсорного контролера, зменшуючи затримку дотику до відповіді. Може дещо збільшити енергоспоживання під час активного використання.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Калібрування динаміків</string>
     <string name="speaker_calibration_summary">Тест самокалібрування динаміка CIT</string>
     <string name="speaker_calibration_not_found">Калібрування динаміка недоступне</string>
+    <string name="gpu_profiles_category">Профіль GPU</string>
+    <string name="gpu_profile_standard">Стандартний</string>
+    <string name="gpu_profile_game">Ігровий</string>
+    <string name="cpu_minimum_label">Мінімум</string>
+    <string name="cpu_maximum_label">Максимум</string>
+    <string name="gpu_thermal_title">Ігнорувати теплове обмеження</string>
+    <string name="gpu_thermal_summary">Більше тепла. Відновиться за 45 °C акумулятора або після перезапуску</string>
+    <string name="gpu_thermal_restored">Акумулятор гарячий, теплове обмеження GPU відновлено</string>
 </resources>

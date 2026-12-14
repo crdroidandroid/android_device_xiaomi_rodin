@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">استخدام الطاقة العالية</string>
     <string name="cpu_extreme_warning">يولد الوضع الشديد المزيد من الحرارة واستنزاف البطارية. لا يتم تعطيل الاختناق الحراري أبدًا.</string>
     <string name="cpu_frequencies_category">حدود التردد اليدوية</string>
+    <string name="cpu_governors_category">حاكم وحدة المعالجة المركزية</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">التحكم في وحدة معالجة الرسومات</string>
+    <string name="gpu_control_summary">حدود التردد</string>
     <string name="cpu_cores_category">نوى وحدة المعالجة المركزية</string>
     <string name="cpu_efficiency_cluster">مجموعة الكفاءة</string>
     <string name="cpu_performance_cluster">مجموعة الأداء</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">الألعاب (ثقيلة)</string>
     <string name="thermal_gaming_competitive">الألعاب (تنافسية)</string>
     <string name="thermal_yuanshen">يوانشن</string>
+    <string name="bypass_charge_title">تجاوز الشحن</string>
+    <string name="bypass_charge_summary">قم بتشغيل الجهاز مباشرة من الشاحن</string>
+    <string name="bypass_charge_status_on">نشط: يعمل مباشرة من الشاحن</string>
+    <string name="bypass_charge_status_off">غير نشط: الشحن بشكل طبيعي</string>
+    <string name="bypass_charge_status_on_short">على</string>
+    <string name="bypass_charge_status_off_short">عن</string>
+    <string name="bypass_charge_description">يتوقف عن شحن البطارية ويقوم بتشغيل الجهاز مباشرة من كابل USB. وهذا يقلل من الحرارة ويتجنب دورات الشحن الإضافية أثناء اللعب أو التنقل. قم بتوصيل الشاحن أولاً، ثم قم بإيقاف تشغيله قبل فصله إذا كنت تريد شحن البطارية مرة أخرى.</string>
+    <string name="bypass_charge_not_supported">لا تكشف هذه النواة عن عقدة Smart_chg، لذا لا يتوفر تجاوز الشحن.</string>
+    <string name="bypass_charge_failed">فشل تطبيق تجاوز الشحن</string>
+    <string name="bypass_tile_not_supported">غير معتمد</string>
     <string name="touch_boost_title">تعزيز اللمس</string>
     <string name="touch_boost_summary">استجابة لمس أسرع</string>
     <string name="touch_boost_description">يرفع معدل استقصاء وحدة التحكم باللمس، مما يقلل زمن استجابة النقر للاستجابة. قد يزيد قليلاً من استهلاك الطاقة أثناء الاستخدام النشط.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">معايرة مكبر الصوت</string>
     <string name="speaker_calibration_summary">اختبار المعايرة الذاتية لمكبر الصوت CIT</string>
     <string name="speaker_calibration_not_found">معايرة السماعة غير متوفرة</string>
+    <string name="gpu_profiles_category">ملف تعريف وحدة معالجة الرسومات</string>
+    <string name="gpu_profile_standard">معيار</string>
+    <string name="gpu_profile_game">لعبة</string>
+    <string name="cpu_minimum_label">الحد الأدنى</string>
+    <string name="cpu_maximum_label">الحد الأقصى</string>
+    <string name="gpu_thermal_title">تجاهل الحد الحراري</string>
+    <string name="gpu_thermal_summary">المزيد من الحرارة. تمت استعادته عند 45 درجة مئوية للبطارية أو بعد إعادة التشغيل</string>
+    <string name="gpu_thermal_restored">البطارية ساخنة، وتم استعادة الحد الحراري لوحدة معالجة الرسومات</string>
 </resources>

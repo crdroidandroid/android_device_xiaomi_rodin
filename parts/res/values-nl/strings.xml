@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Hoog stroomverbruik</string>
     <string name="cpu_extreme_warning">Extreme modus genereert aanzienlijk meer warmte en batterijverbruik. Thermische beperking wordt nooit uitgeschakeld.</string>
     <string name="cpu_frequencies_category">Handmatige frequentielimieten</string>
+    <string name="cpu_governors_category">CPU-regelaar</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU-besturing</string>
+    <string name="gpu_control_summary">Frequentielimieten</string>
     <string name="cpu_cores_category">CPU-kernen</string>
     <string name="cpu_efficiency_cluster">Efficiëntiecluster</string>
     <string name="cpu_performance_cluster">Prestatiecluster</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Gamen (zwaar)</string>
     <string name="thermal_gaming_competitive">Gamen (competitief)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Omzeil het opladen</string>
+    <string name="bypass_charge_summary">Voed het apparaat rechtstreeks vanaf de oplader</string>
+    <string name="bypass_charge_status_on">Actief: rechtstreeks vanaf de oplader</string>
+    <string name="bypass_charge_status_off">Inactief: normaal opladen</string>
+    <string name="bypass_charge_status_on_short">Op</string>
+    <string name="bypass_charge_status_off_short">Uit</string>
+    <string name="bypass_charge_description">Stopt met het opladen van de batterij en voedt het apparaat rechtstreeks via de USB-kabel. Dit vermindert de warmte en vermijdt extra oplaadcycli tijdens het gamen of navigeren. Sluit eerst een oplader aan en schakel deze uit voordat u de stekker uit het stopcontact haalt als u wilt dat de batterij weer wordt opgeladen.</string>
+    <string name="bypass_charge_not_supported">Deze kernel stelt het smart_chg-knooppunt niet bloot, dus bypass-laden is niet beschikbaar.</string>
+    <string name="bypass_charge_failed">Bypass-opladen is niet toegepast</string>
+    <string name="bypass_tile_not_supported">Niet ondersteund</string>
     <string name="touch_boost_title">Aanslagversterking</string>
     <string name="touch_boost_summary">Snellere aanrakingsreactie</string>
     <string name="touch_boost_description">Verhoogt de pollingsnelheid van de touchcontroller, waardoor de latentie tussen tikken en reageren wordt verminderd. Kan het stroomverbruik licht verhogen tijdens actief gebruik.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Luidsprekerkalibratie</string>
     <string name="speaker_calibration_summary">Zelfkalibratietest CIT-luidspreker</string>
     <string name="speaker_calibration_not_found">Luidsprekerkalibratie niet beschikbaar</string>
+    <string name="gpu_profiles_category">GPU-profiel</string>
+    <string name="gpu_profile_standard">Standaard</string>
+    <string name="gpu_profile_game">Spel</string>
+    <string name="cpu_minimum_label">Minimum</string>
+    <string name="cpu_maximum_label">Maximaal</string>
+    <string name="gpu_thermal_title">Negeer de thermische limiet</string>
+    <string name="gpu_thermal_summary">Meer warmte. Hersteld bij 45 °C batterij of na opnieuw opstarten</string>
+    <string name="gpu_thermal_restored">Batterij heet, thermische limiet van GPU hersteld</string>
 </resources>

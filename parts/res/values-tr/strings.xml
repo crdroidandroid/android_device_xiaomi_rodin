@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Yüksek güç kullanımı</string>
     <string name="cpu_extreme_warning">Ekstrem mod çok daha fazla ısı üretir ve pil tüketimine neden olur. Termal kısma hiçbir zaman devre dışı bırakılmaz.</string>
     <string name="cpu_frequencies_category">Manuel frekans sınırları</string>
+    <string name="cpu_governors_category">CPU yöneticisi</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU kontrolü</string>
+    <string name="gpu_control_summary">Frekans sınırları</string>
     <string name="cpu_cores_category">CPU çekirdekleri</string>
     <string name="cpu_efficiency_cluster">Verimlilik kümesi</string>
     <string name="cpu_performance_cluster">Performans kümesi</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Oyun (ağır)</string>
     <string name="thermal_gaming_competitive">Oyun (rekabetçi)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Şarjı atla</string>
+    <string name="bypass_charge_summary">Cihaza doğrudan şarj cihazından güç verin</string>
+    <string name="bypass_charge_status_on">Aktif: Doğrudan şarj cihazından çalışıyor</string>
+    <string name="bypass_charge_status_off">Aktif değil: normal şekilde şarj oluyor</string>
+    <string name="bypass_charge_status_on_short">Açık</string>
+    <string name="bypass_charge_status_off_short">Kapalı</string>
+    <string name="bypass_charge_description">Pili şarj etmeyi durdurur ve cihaza doğrudan USB kablosundan güç sağlar. Bu, ısıyı azaltır ve oyun oynarken veya gezinirken ekstra şarj döngülerini önler. Pilin tekrar şarj olmasını istiyorsanız önce şarj cihazını takın ve çıkarmadan önce kapatın.</string>
+    <string name="bypass_charge_not_supported">Bu çekirdek smart_chg düğümünü açığa çıkarmaz, dolayısıyla bypass şarjı kullanılamaz.</string>
+    <string name="bypass_charge_failed">Baypas ödemesi uygulanamadı</string>
+    <string name="bypass_tile_not_supported">Desteklenmiyor</string>
     <string name="touch_boost_title">Dokunma güçlendirme</string>
     <string name="touch_boost_summary">Daha hızlı dokunma tepkisi</string>
     <string name="touch_boost_description">Dokunma-yanıt gecikmesini azaltarak dokunmatik kontrol cihazının yoklama oranını artırır. Aktif kullanım sırasında güç tüketimini biraz artırabilir.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Hoparlör kalibrasyonu</string>
     <string name="speaker_calibration_summary">CIT hoparlör kendi kendine kalibrasyon testi</string>
     <string name="speaker_calibration_not_found">Hoparlör kalibrasyonu mevcut değil</string>
+    <string name="gpu_profiles_category">GPU profili</string>
+    <string name="gpu_profile_standard">Standart</string>
+    <string name="gpu_profile_game">Oyun</string>
+    <string name="cpu_minimum_label">Asgari</string>
+    <string name="cpu_maximum_label">Maksimum</string>
+    <string name="gpu_thermal_title">Termal sınırı göz ardı et</string>
+    <string name="gpu_thermal_summary">Daha fazla ısı. 45 °C pilde veya yeniden başlatmanın ardından geri yüklendi</string>
+    <string name="gpu_thermal_restored">Pil sıcak, GPU termal sınırı geri yüklendi</string>
 </resources>

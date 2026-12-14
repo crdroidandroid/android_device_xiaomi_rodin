@@ -7,6 +7,9 @@ package com.xiaomi.settings.cpu
 
 import android.content.Context
 import android.content.SharedPreferences
+import android.os.Handler
+import android.os.Looper
+import android.os.SystemProperties
 import android.util.Log
 import com.xiaomi.settings.thermal.ThermalUtils
 import java.io.File
@@ -32,6 +35,10 @@ data class CpuPolicyState(
     val frequencies: List<Long>,
     val minimumFrequency: Long,
     val maximumFrequency: Long,
+    val governor: String = "",
+    val governors: List<String> = emptyList(),
+    val configuredMinimum: Long = minimumFrequency,
+    val configuredMaximum: Long = maximumFrequency,
 )
 
 data class CpuCoreState(
@@ -59,7 +66,15 @@ class CpuControlManager(context: Context) {
 
     fun readState(): CpuControlState = CpuControlState(
         profile = selectedProfile,
-        policies = discoverPolicies(),
+        // minimumFrequency/maximumFrequency are the live values, thermal and
+        // power hints included. configured* is what the profile asks for.
+        policies = discoverPolicies().let { policies ->
+            policies.mapIndexed { index, policy ->
+                val range =
+                    desiredFrequencyRange(selectedProfile, policy, index, policies.size)
+                policy.copy(configuredMinimum = range.first, configuredMaximum = range.second)
+            }
+        },
         cores = discoverCores(),
         thermalThrottlingDisabled = thermalUtils.throttlingDisabled,
     )
@@ -110,6 +125,19 @@ class CpuControlManager(context: Context) {
         return applySavedConfiguration()
     }
 
+    fun setGovernor(policyId: Int, governor: String): Boolean {
+        preferences.edit().putString(governorKey(policyId), governor).apply()
+        return writeGovernor(policyId, governor)
+    }
+
+    private fun writeGovernor(policyId: Int, governor: String): Boolean = runCatching {
+        File(CPUFREQ_ROOT, "policy$policyId/scaling_governor").writeText(governor)
+        true
+    }.onFailure { Log.e(TAG, "Unable to set $governor on policy$policyId", it) }
+        .getOrDefault(false)
+
+    private fun governorKey(policyId: Int) = "governor_$policyId"
+
     fun setCoreOnline(cpuId: Int, online: Boolean): Boolean {
         if (cpuId == 0 && !online) return false
         val core = discoverCores().firstOrNull { it.id == cpuId } ?: return false
@@ -127,6 +155,9 @@ class CpuControlManager(context: Context) {
     /** Re-applies the persisted profile. Called from locked boot by [CpuControlService]. */
     fun applySavedConfiguration(): Boolean {
         val profile = selectedProfile
+        reapplyHandler.removeCallbacksAndMessages(null)
+        // Only Normal lets the Power HAL boost on top of the configured range.
+        setPowerHalCpuBoost(profile == CpuProfile.NORMAL)
         if (profile == CpuProfile.EXTREME && !thermalUtils.throttlingDisabled) {
             thermalUtils.throttlingDisabled = true
         }
@@ -147,6 +178,9 @@ class CpuControlManager(context: Context) {
         // Policies belonging to a fully offline cluster become visible again here.
         val policies = discoverPolicies()
         policies.forEachIndexed { index, policy ->
+            preferences.getString(governorKey(policy.id), null)?.let {
+                success = writeGovernor(policy.id, it) && success
+            }
             val range = desiredFrequencyRange(profile, policy, index, policies.size)
             success = writeFrequencyRange(policy.id, range.first, range.second) && success
         }
@@ -160,7 +194,28 @@ class CpuControlManager(context: Context) {
                 if (cpu != 0) success = writeCoreState(cpu, false) && success
             }
 
+        // Boosts requested before the switch reset the nodes when they expire.
+        if (profile != CpuProfile.NORMAL) {
+            reapplyHandler.postDelayed(::reapplyFrequencies, REAPPLY_DELAY_MS)
+        }
+
         return success
+    }
+
+    private fun reapplyFrequencies() {
+        val profile = selectedProfile
+        if (profile == CpuProfile.NORMAL) return
+        val policies = discoverPolicies()
+        policies.forEachIndexed { index, policy ->
+            val range =
+                desiredFrequencyRange(profile, policy, index, policies.size)
+            writeFrequencyRange(policy.id, range.first, range.second)
+        }
+    }
+
+    private fun setPowerHalCpuBoost(enabled: Boolean) {
+        runCatching { SystemProperties.set(PROP_CPU_BOOST, enabled.toString()) }
+            .onFailure { Log.e(TAG, "Unable to set $PROP_CPU_BOOST", it) }
     }
 
     private val selectedProfile: CpuProfile
@@ -198,6 +253,12 @@ class CpuControlManager(context: Context) {
             frequencies = frequencies,
             minimumFrequency = minimum,
             maximumFrequency = maximum,
+            governor = runCatching { File(directory, "scaling_governor").readText().trim() }
+                .getOrDefault(""),
+            governors = runCatching {
+                File(directory, "scaling_available_governors").readText().trim()
+                    .split(WHITESPACE_REGEX)
+            }.getOrDefault(emptyList()),
         )
     }
 
@@ -208,19 +269,13 @@ class CpuControlManager(context: Context) {
         hardwareMaximum: Long,
     ): List<Long> {
         val advertised = readNumbers(File(directory, "scaling_available_frequencies"))
-        val productTable = if (thermalUtils.throttlingDisabled) {
-            RODIN_UNRESTRICTED_POLICY_FREQUENCIES[policyId]
-        } else {
-            RODIN_THERMAL_POLICY_FREQUENCIES[policyId]
-        }
-
         // MTK exposes cpuinfo_max_freq, time_in_state and boost frequencies as
         // dynamic values on this device. Reading them made the selectable range
         // grow only after a cluster had reached an OPP, then shrink again after
         // reopening XiaomiParts. Rodin's power profile is the stable source of
-        // truth for the shipped CPU bin. The normal vendor thermal profile caps
-        // policy0/4/7 at 1.20/2.80/2.70 GHz; the no-limits profile exposes the
-        // full 2.10/3.00/3.25 GHz product table.
+        // truth for the shipped CPU bin. Thermal limits are enforced by
+        // mi_thermald, so the selectable range is not capped to them.
+        val productTable = RODIN_UNRESTRICTED_POLICY_FREQUENCIES[policyId]
         if (productTable != null) {
             val supportedProductTable = productTable.filter { it >= hardwareMinimum }
             if (supportedProductTable.isNotEmpty()) {
@@ -292,10 +347,18 @@ class CpuControlManager(context: Context) {
         val frequencies = policy.frequencies
         val hardwareMinimum = frequencies.first()
         val hardwareMaximum = frequencies.last()
+        // Economy and Boost keep scaling against the thermal table.
+        val thermalMaximum = RODIN_THERMAL_POLICY_FREQUENCIES[policy.id]?.last()
+        val profileSteps =
+            if (thermalMaximum == null || thermalUtils.throttlingDisabled) {
+                frequencies
+            } else {
+                frequencies.filter { it <= thermalMaximum }
+            }
         return when (profile) {
-            CpuProfile.ECONOMY -> hardwareMinimum to frequencyAt(frequencies, 0.50f)
+            CpuProfile.ECONOMY -> hardwareMinimum to frequencyAt(profileSteps, 0.50f)
             CpuProfile.NORMAL -> hardwareMinimum to hardwareMaximum
-            CpuProfile.BOOST -> frequencyAt(frequencies, 0.40f) to hardwareMaximum
+            CpuProfile.BOOST -> frequencyAt(profileSteps, 0.40f) to hardwareMaximum
             CpuProfile.EXTREME -> hardwareMaximum to hardwareMaximum
             CpuProfile.CUSTOM -> {
                 val savedMinimum = preferences.getLong(
@@ -322,9 +385,12 @@ class CpuControlManager(context: Context) {
 
     private fun snapshotManualConfiguration(editor: SharedPreferences.Editor) {
         if (selectedProfile == CpuProfile.CUSTOM) return
-        discoverPolicies().forEach { policy ->
-            editor.putLong(manualMinimumKey(policy.id), policy.minimumFrequency)
-            editor.putLong(manualMaximumKey(policy.id), policy.maximumFrequency)
+        // Save what the current profile configured, never the live values.
+        val policies = discoverPolicies()
+        policies.forEachIndexed { index, policy ->
+            val range = desiredFrequencyRange(selectedProfile, policy, index, policies.size)
+            editor.putLong(manualMinimumKey(policy.id), range.first)
+            editor.putLong(manualMaximumKey(policy.id), range.second)
         }
         discoverCores().forEach { core ->
             editor.putBoolean(manualCoreKey(core.id), core.online)
@@ -390,6 +456,10 @@ class CpuControlManager(context: Context) {
     companion object {
         private const val TAG = "CpuControlManager"
         private val DEBUG = Log.isLoggable(TAG, Log.DEBUG)
+
+        private const val PROP_CPU_BOOST = "sys.parts.cpu_boost"
+        private const val REAPPLY_DELAY_MS = 6_000L
+        private val reapplyHandler = Handler(Looper.getMainLooper())
 
         private const val PREFERENCES = "cpu_control"
         private const val KEY_PROFILE = "profile"

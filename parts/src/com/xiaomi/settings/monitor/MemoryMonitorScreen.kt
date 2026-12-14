@@ -181,15 +181,20 @@ fun MemoryMonitorScreen(onBack: () -> Unit) {
                                     {
                                         IconButton(
                                             onClick = {
-                                                runCatching {
-                                                    activityManager.killBackgroundProcesses(
-                                                        process.name.substringBefore(':'),
+                                                val stopped = runCatching {
+                                                    activityManager.forceStopPackageAsUser(
+                                                        process.packageName,
+                                                        android.os.UserHandle.getUserId(process.uid),
                                                     )
+                                                }.onFailure {
+                                                    android.util.Log.e("MemoryMonitor", "Unable to stop ${process.packageName}", it)
+                                                }.isSuccess
+                                                if (stopped) {
+                                                    processes = processes.filterNot {
+                                                        it.uid == process.uid && it.packageName == process.packageName
+                                                    }
+                                                    PartsToast.show(context, R.string.memory_process_stopped)
                                                 }
-                                                PartsToast.show(
-                                                    context,
-                                                    R.string.memory_process_stopped,
-                                                )
                                             },
                                         ) {
                                             Icon(

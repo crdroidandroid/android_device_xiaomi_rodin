@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Ukusetshenziswa kwamandla okuphezulu</string>
     <string name="cpu_extreme_warning">Imodi ebabazekayo idala ukushisa okwengeziwe kanye nokuphelelwa amandla kwebhethri. I-thermal throttling ayisoze yakhutshazwa.</string>
     <string name="cpu_frequencies_category">Imikhawulo yokwenziwa ngesandla</string>
+    <string name="cpu_governors_category">I-governor ye-CPU</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">Ukulawula i-GPU</string>
+    <string name="gpu_control_summary">Imikhawulo yemvamisa</string>
     <string name="cpu_cores_category">ama-CPU cores</string>
     <string name="cpu_efficiency_cluster">Iqoqo elisebenza kahle</string>
     <string name="cpu_performance_cluster">Iqoqo lokusebenza</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Amageyimu (asindayo)</string>
     <string name="thermal_gaming_competitive">Amageyimu (ukuncintisana)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Ukushaja okweqa ibhethri</string>
+    <string name="bypass_charge_summary">Nika idivayisi amandla ngqo eshajeni</string>
+    <string name="bypass_charge_status_on">Kuyasebenza: isebenza ngqo eshajeni</string>
+    <string name="bypass_charge_status_off">Akusebenzi: ishaja ngokujwayelekile</string>
+    <string name="bypass_charge_status_on_short">Vuliwe</string>
+    <string name="bypass_charge_status_off_short">Valiwe</string>
+    <string name="bypass_charge_description">Kumisa ukushaja ibhethri futhi kunike idivayisi amandla ngqo ngekhebuli le-USB. Lokhu kunciphisa ukushisa futhi kugwema imijikelezo yokushaja eyengeziwe ngenkathi udlala noma uzulazula. Xhuma ishaja kuqala, bese ukuvala ngaphambi kokukhipha uma ufuna ibhethri lishaje futhi.</string>
+    <string name="bypass_charge_not_supported">Le kernel ayinayo i-node ye-smart_chg, ngakho ukushaja okweqa ibhethri akutholakali.</string>
+    <string name="bypass_charge_failed">Yehlulekile ukusebenzisa ukushaja okweqa ibhethri</string>
+    <string name="bypass_tile_not_supported">Akusekelwa</string>
     <string name="touch_boost_title">I-Touch boost</string>
     <string name="touch_boost_summary">Impendulo yokuthinta esheshayo</string>
     <string name="touch_boost_description">Ikhuphula izinga lokuvota kwesilawuli sokuthinta, yehlisa ukubambezeleka kokuthepha kuya ekuphenduleni. Ingase inyuse kancane ukudonsa kwamandla ngesikhathi sokusebenza.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Ukulinganisa kwesipikha</string>
     <string name="speaker_calibration_summary">Ukuhlola ukuzilinganisa kwesipikha se-CIT</string>
     <string name="speaker_calibration_not_found">Ukulinganisa isipikha akutholakali</string>
+    <string name="gpu_profiles_category">Iphrofayela ye-GPU</string>
+    <string name="gpu_profile_standard">Okujwayelekile</string>
+    <string name="gpu_profile_game">Igeyimu</string>
+    <string name="cpu_minimum_label">Ubuncane</string>
+    <string name="cpu_maximum_label">Ubuningi</string>
+    <string name="gpu_thermal_title">Ziba umkhawulo wokushisa</string>
+    <string name="gpu_thermal_summary">Ukushisa okwengeziwe. Kubuyiselwa ku-45 °C webhethri noma ngemva kokuqalisa</string>
+    <string name="gpu_thermal_restored">Ibhethri liyashisa, umkhawulo wokushisa we-GPU ubuyisiwe</string>
 </resources>

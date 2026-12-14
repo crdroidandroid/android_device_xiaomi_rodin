@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Yuqori quvvat sarfi</string>
     <string name="cpu_extreme_warning">Ekstremal rejim issiqlikni sezilarli darajada oshiradi va batareya quvvati sarflanadi. Termal tejamkorlik hech qachon o\'chirilmaydi.</string>
     <string name="cpu_frequencies_category">Manuel chastota chegaralari</string>
+    <string name="cpu_governors_category">CPU boshqaruvchisi</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU boshqaruvi</string>
+    <string name="gpu_control_summary">Chastota chegaralari</string>
     <string name="cpu_cores_category">CPU yadrolari</string>
     <string name="cpu_efficiency_cluster">Samaradorlik klasteri</string>
     <string name="cpu_performance_cluster">Ishlash klasteri</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Oʻyin (ogʻir)</string>
     <string name="thermal_gaming_competitive">Oʻyin (raqobatbardosh)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Aylanma quvvatlash</string>
+    <string name="bypass_charge_summary">Qurilmani bevosita quvvatlagichdan taʼminlash</string>
+    <string name="bypass_charge_status_on">Faol: bevosita quvvatlagichdan ishlamoqda</string>
+    <string name="bypass_charge_status_off">Nofaol: odatdagidek quvvatlanmoqda</string>
+    <string name="bypass_charge_status_on_short">Yoniq</string>
+    <string name="bypass_charge_status_off_short">Oʻchiq</string>
+    <string name="bypass_charge_description">Batareyani quvvatlashni toʻxtatib, qurilmani bevosita USB kabelidan taʼminlaydi. Bu qizishni kamaytiradi va oʻyin yoki navigatsiya paytida ortiqcha quvvatlash sikllarining oldini oladi. Avval quvvatlagichni ulang; batareya yana quvvatlanishini istasangiz, uzishdan oldin buni oʻchiring.</string>
+    <string name="bypass_charge_not_supported">Bu yadroda smart_chg tuguni yoʻq, shuning uchun aylanma quvvatlash mavjud emas.</string>
+    <string name="bypass_charge_failed">Aylanma quvvatlashni yoqib boʻlmadi</string>
+    <string name="bypass_tile_not_supported">Qoʻllab-quvvatlanmaydi</string>
     <string name="touch_boost_title">Sensorni kuchaytirish</string>
     <string name="touch_boost_summary">Tezroq teginish javobi</string>
     <string name="touch_boost_description">Sensorli kontrollerning ovoz berish tezligini oshiradi, bu esa teginish uchun javob kutish vaqtini kamaytiradi. Faol foydalanish paytida quvvat sarfini biroz oshirishi mumkin.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Karnayni kalibrlash</string>
     <string name="speaker_calibration_summary">CIT karnayining o\'zini o\'zi kalibrlash testi</string>
     <string name="speaker_calibration_not_found">Karnay kalibrlash mavjud emas</string>
+    <string name="gpu_profiles_category">GPU profili</string>
+    <string name="gpu_profile_standard">Standart</string>
+    <string name="gpu_profile_game">Oʻyin</string>
+    <string name="cpu_minimum_label">Minimal</string>
+    <string name="cpu_maximum_label">Maksimal</string>
+    <string name="gpu_thermal_title">Issiqlik chegarasini eʼtiborsiz qoldirish</string>
+    <string name="gpu_thermal_summary">Koʻproq qiziydi. Batareya 45 °C boʻlganda yoki qayta yoqilganda tiklanadi</string>
+    <string name="gpu_thermal_restored">Batareya qizidi, GPU issiqlik chegarasi tiklandi</string>
 </resources>

@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Mataas na paggamit ng kuryente</string>
     <string name="cpu_extreme_warning">Ang Extreme mode ay bumubuo ng mas maraming init at pagkaubos ng baterya. Ang thermal throttling ay hindi kailanman naka-disable.</string>
     <string name="cpu_frequencies_category">Mga limitasyon ng manu-manong dalas</string>
+    <string name="cpu_governors_category">gobernador ng CPU</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">Kontrol ng GPU</string>
+    <string name="gpu_control_summary">Mga limitasyon sa dalas</string>
     <string name="cpu_cores_category">CPU core</string>
     <string name="cpu_efficiency_cluster">Kumpol ng kahusayan</string>
     <string name="cpu_performance_cluster">Kumpol ng pagganap</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Paglalaro (mabigat)</string>
     <string name="thermal_gaming_competitive">Paglalaro (mapagkumpitensya)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Bypass charging</string>
+    <string name="bypass_charge_summary">Direktang paganahin ang device mula sa charger</string>
+    <string name="bypass_charge_status_on">Aktibo: direktang tumatakbo mula sa charger</string>
+    <string name="bypass_charge_status_off">Hindi aktibo: normal na nagcha-charge</string>
+    <string name="bypass_charge_status_on_short">Naka-on</string>
+    <string name="bypass_charge_status_off_short">Naka-off</string>
+    <string name="bypass_charge_description">Ihihinto ang pag-charge ng baterya at direktang pinapagana ang device mula sa USB cable. Binabawasan nito ang init at iniiwasan ang mga dagdag na cycle ng charge habang naglalaro o nagna-navigate. Magsaksak muna ng charger, at i-off ito bago i-unplug kung gusto mong mag-charge muli ang baterya.</string>
+    <string name="bypass_charge_not_supported">Hindi inilalantad ng kernel na ito ang smart_chg node, kaya hindi available ang bypass charging.</string>
+    <string name="bypass_charge_failed">Nabigong mailapat ang bypass charging</string>
+    <string name="bypass_tile_not_supported">Hindi suportado</string>
     <string name="touch_boost_title">Touch boost</string>
     <string name="touch_boost_summary">Mas mabilis na pagtugon sa pagpindot</string>
     <string name="touch_boost_description">Tinataasan ang touch controller polling rate, binabawasan ang tap-to-response latency. Maaaring bahagyang tumaas ang power draw habang aktibong ginagamit.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Pag-calibrate ng speaker</string>
     <string name="speaker_calibration_summary">CIT speaker self-calibration test</string>
     <string name="speaker_calibration_not_found">Hindi available ang pagkakalibrate ng speaker</string>
+    <string name="gpu_profiles_category">Profile ng GPU</string>
+    <string name="gpu_profile_standard">Pamantayan</string>
+    <string name="gpu_profile_game">Laro</string>
+    <string name="cpu_minimum_label">pinakamababa</string>
+    <string name="cpu_maximum_label">Pinakamataas</string>
+    <string name="gpu_thermal_title">Huwag pansinin ang thermal limit</string>
+    <string name="gpu_thermal_summary">Mas init. Naibalik sa 45 °C na baterya o pagkatapos ng pag-reboot</string>
+    <string name="gpu_thermal_restored">Mainit ang baterya, naibalik ang thermal limit ng GPU</string>
 </resources>

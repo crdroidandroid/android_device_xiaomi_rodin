@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">අධි බල භාවිතය</string>
     <string name="cpu_extreme_warning">ආන්තික මාදිලිය සැලකිය යුතු ලෙස වැඩි තාපයක් සහ බැටරි බැසීමක් ජනනය කරයි. තාප තෙරපුම කිසිවිටෙක අක්රිය නොවේ.</string>
     <string name="cpu_frequencies_category">අතින් සංඛ්යාත සීමාවන්</string>
+    <string name="cpu_governors_category">CPU ආණ්ඩුකාරයා</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU පාලනය</string>
+    <string name="gpu_control_summary">සංඛ්යාත සීමාවන්</string>
     <string name="cpu_cores_category">CPU cores</string>
     <string name="cpu_efficiency_cluster">කාර්යක්ෂමතා පොකුර</string>
     <string name="cpu_performance_cluster">කාර්ය සාධන පොකුර</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">ක්‍රීඩා (බර)</string>
     <string name="thermal_gaming_competitive">ක්‍රීඩා (තරඟකාරී)</string>
     <string name="thermal_yuanshen">යුවාන්ෂෙන්</string>
+    <string name="bypass_charge_title">බයිපාස් ආරෝපණය කිරීම</string>
+    <string name="bypass_charge_summary">උපාංගය චාජරයෙන් සෘජුවම බලගන්වන්න</string>
+    <string name="bypass_charge_status_on">සක්‍රිය: චාජරයෙන් කෙලින්ම ධාවනය වේ</string>
+    <string name="bypass_charge_status_off">අක්රිය: සාමාන්යයෙන් ආරෝපණය වේ</string>
+    <string name="bypass_charge_status_on_short">ක්‍රියාත්මකයි</string>
+    <string name="bypass_charge_status_off_short">අක්රියයි</string>
+    <string name="bypass_charge_description">බැටරිය ආරෝපණය කිරීම නවත්වන අතර USB කේබලයෙන් සෘජුවම උපාංගය බලගන්වයි. මෙය තාපය අඩු කරන අතර ක්‍රීඩා කිරීමේදී හෝ සැරිසැරීමේදී අමතර ආරෝපණ චක්‍ර වළක්වයි. ඔබට බැටරිය නැවත ආරෝපණය කිරීමට අවශ්‍ය නම්, පළමුව චාජරයක් පේනුගත කර, විසන්ධි කිරීමට පෙර එය ක්‍රියා විරහිත කරන්න.</string>
+    <string name="bypass_charge_not_supported">මෙම කර්නලය smart_chg නෝඩය නිරාවරණය නොකරයි, එබැවින් බයිපාස් ආරෝපණය ලබා ගත නොහැක.</string>
+    <string name="bypass_charge_failed">බයිපාස් ආරෝපණය යෙදීම අසාර්ථක විය</string>
+    <string name="bypass_tile_not_supported">සහාය නොදක්වයි</string>
     <string name="touch_boost_title">ස්පර්ශ වැඩි කිරීම</string>
     <string name="touch_boost_summary">වේගවත් ස්පර්ශ ප්‍රතිචාරය</string>
     <string name="touch_boost_description">ස්පර්ශ පාලක ඡන්ද අනුපාතය ඉහළ නංවයි, ටැප්-ටු-ප්‍රතිචාර ප්‍රමාදය අඩු කරයි. සක්‍රීය භාවිතයේදී බලය ලබා ගැනීම තරමක් වැඩි කළ හැක.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">කථානායක ක්රමාංකනය</string>
     <string name="speaker_calibration_summary">CIT ස්පීකර් ස්වයං ක්‍රමාංකන පරීක්ෂණය</string>
     <string name="speaker_calibration_not_found">ස්පීකර් ක්‍රමාංකනය නොමැත</string>
+    <string name="gpu_profiles_category">GPU පැතිකඩ</string>
+    <string name="gpu_profile_standard">සම්මතය</string>
+    <string name="gpu_profile_game">ක්රීඩාව</string>
+    <string name="cpu_minimum_label">අවම</string>
+    <string name="cpu_maximum_label">උපරිම</string>
+    <string name="gpu_thermal_title">තාප සීමාව නොසලකා හරින්න</string>
+    <string name="gpu_thermal_summary">වැඩි උණුසුම. 45 °C බැටරියේ හෝ නැවත පණගැන්වීමෙන් පසු ප්‍රතිසාධනය කරන ලදී</string>
+    <string name="gpu_thermal_restored">බැටරි උණුසුම්, GPU තාප සීමාව ප්‍රතිසාධනය කරන ලදී</string>
 </resources>

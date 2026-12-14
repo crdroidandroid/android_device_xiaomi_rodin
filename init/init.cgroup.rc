@@ -77,6 +77,15 @@ on boot
     chown system system /sys/devices/system/cpu/cpufreq/policy7/scaling_governor
     chmod 0660 /sys/devices/system/cpu/cpufreq/policy7/scaling_governor
 
+    # XiaomiParts GPU limits
+    chown system system /sys/kernel/ged/hal/custom_boost_gpu_freq
+    chmod 0660 /sys/kernel/ged/hal/custom_boost_gpu_freq
+    chown system system /sys/kernel/ged/hal/custom_upbound_gpu_freq
+    chmod 0660 /sys/kernel/ged/hal/custom_upbound_gpu_freq
+    chmod 0444 /sys/kernel/ged/hal/current_freqency
+    chown system system /proc/gpufreqv2/limit_table
+    chmod 0660 /proc/gpufreqv2/limit_table
+
 on property:sys.boot_completed=1
     # restore boot perf. tune
     write /sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq 0

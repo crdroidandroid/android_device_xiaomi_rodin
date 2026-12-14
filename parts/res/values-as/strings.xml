@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">উচ্চ শক্তিৰ ব্যৱহাৰ</string>
     <string name="cpu_extreme_warning">চৰম অৱস্থাই যথেষ্ট বেছি তাপ আৰু বেটাৰীৰ নিষ্কাশন উৎপন্ন কৰে। থাৰ্মেল থ্ৰ’টলিং কেতিয়াও নিষ্ক্ৰিয় কৰা নহয়।</string>
     <string name="cpu_frequencies_category">মেনুৱেল কম্পাঙ্ক সীমা</string>
+    <string name="cpu_governors_category">চিপিইউ গৱৰ্ণৰ</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU নিয়ন্ত্ৰণ</string>
+    <string name="gpu_control_summary">কম্পাঙ্ক সীমা</string>
     <string name="cpu_cores_category">চিপিইউ কোৰসমূহ</string>
     <string name="cpu_efficiency_cluster">দক্ষতা ক্লাষ্টাৰ</string>
     <string name="cpu_performance_cluster">পৰিৱেশন থুপ</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">গেমিং (গধুৰ)</string>
     <string name="thermal_gaming_competitive">গেমিং (প্ৰতিযোগিতামূলক)</string>
     <string name="thermal_yuanshen">ইউয়ানশ্বেন</string>
+    <string name="bypass_charge_title">বাইপাছ চাৰ্জিং</string>
+    <string name="bypass_charge_summary">চাৰ্জাৰৰ পৰা পোনপটীয়াকৈ ডিভাইচটোক শক্তি প্ৰদান কৰক</string>
+    <string name="bypass_charge_status_on">সক্ৰিয়: চাৰ্জাৰৰ পৰা পোনপটীয়াকৈ চলি আছে</string>
+    <string name="bypass_charge_status_off">নিষ্ক্ৰিয়: সাধাৰণভাৱে চাৰ্জ কৰা</string>
+    <string name="bypass_charge_status_on_short">ওপৰত</string>
+    <string name="bypass_charge_status_off_short">বন্ধ কৰা</string>
+    <string name="bypass_charge_description">বেটাৰী চাৰ্জ কৰা বন্ধ কৰে আৰু ডিভাইচক পোনপটীয়াকৈ USB কেবুলৰ পৰা শক্তি প্ৰদান কৰে। ইয়াৰ ফলত তাপ হ্ৰাস পায় আৰু গেমিং বা নেভিগেটিঙৰ সময়ত অতিৰিক্ত চাৰ্জ চক্ৰ এৰাই চলা হয়। প্ৰথমে এটা চাৰ্জাৰ প্লাগ ইন কৰক, আৰু আনপ্লাগ কৰাৰ আগতে ইয়াক বন্ধ কৰক যদি আপুনি বেটাৰী পুনৰ চাৰ্জ কৰিব বিচাৰে।</string>
+    <string name="bypass_charge_not_supported">এই কাৰ্ণেলে smart_chg ন\'ড উন্মোচন নকৰে, গতিকে বাইপাছ চাৰ্জিং উপলব্ধ নহয় ।</string>
+    <string name="bypass_charge_failed">বাইপাছ চাৰ্জিং প্ৰযোজ্য নহ’ল</string>
+    <string name="bypass_tile_not_supported">সমৰ্থিত নহয়</string>
     <string name="touch_boost_title">টাচ বুষ্ট</string>
     <string name="touch_boost_summary">দ্ৰুত স্পৰ্শ সঁহাৰি</string>
     <string name="touch_boost_description">টাচ কন্ট্ৰ\'লাৰ পলিং হাৰ বৃদ্ধি কৰে, টেপ-টু-ৰেচপন্স লেটেন্সি হ্ৰাস কৰে। সক্ৰিয় ব্যৱহাৰৰ সময়ত শক্তি আহৰণ সামান্য বৃদ্ধি কৰিব পাৰে।</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">স্পীকাৰ মানাংকন</string>
     <string name="speaker_calibration_summary">CIT স্পীকাৰ স্ব-মানাংকন পৰীক্ষা</string>
     <string name="speaker_calibration_not_found">স্পীকাৰ মানাংকন উপলব্ধ নহয়</string>
+    <string name="gpu_profiles_category">GPU আলেখ্যন</string>
+    <string name="gpu_profile_standard">মানদণ্ড</string>
+    <string name="gpu_profile_game">খেল</string>
+    <string name="cpu_minimum_label">নূন্যতম</string>
+    <string name="cpu_maximum_label">সৰ্বোচ্চ</string>
+    <string name="gpu_thermal_title">তাপীয় সীমাক আওকাণ কৰক</string>
+    <string name="gpu_thermal_summary">অধিক গৰম। 45 °C বেটাৰীত বা পুনৰাৰম্ভ কৰাৰ পিছত পুনৰুদ্ধাৰ কৰা হৈছে</string>
+    <string name="gpu_thermal_restored">বেটাৰী গৰম, GPU তাপীয় সীমা পুনৰুদ্ধাৰ কৰা হৈছে</string>
 </resources>

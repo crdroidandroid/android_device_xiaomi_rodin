@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">ใช้พลังงานสูง</string>
     <string name="cpu_extreme_warning">โหมดเอ็กซ์ตรีมสร้างความร้อนและการระบายแบตเตอรี่มากขึ้นอย่างมาก การควบคุมปริมาณความร้อนไม่เคยถูกปิดใช้งาน</string>
     <string name="cpu_frequencies_category">การจำกัดความถี่ด้วยตนเอง</string>
+    <string name="cpu_governors_category">ผู้ว่าราชการซีพียู</string>
+    <string name="gpu_category">จีพียู</string>
+    <string name="gpu_control_title">การควบคุมจีพียู</string>
+    <string name="gpu_control_summary">ขีดจำกัดความถี่</string>
     <string name="cpu_cores_category">แกนซีพียู</string>
     <string name="cpu_efficiency_cluster">คลัสเตอร์ประสิทธิภาพ</string>
     <string name="cpu_performance_cluster">คลัสเตอร์ประสิทธิภาพ</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">เล่นเกม (หนัก)</string>
     <string name="thermal_gaming_competitive">การเล่นเกม (การแข่งขัน)</string>
     <string name="thermal_yuanshen">หยวนเสิน</string>
+    <string name="bypass_charge_title">บายพาสการชาร์จ</string>
+    <string name="bypass_charge_summary">จ่ายไฟให้กับอุปกรณ์โดยตรงจากเครื่องชาร์จ</string>
+    <string name="bypass_charge_status_on">ใช้งานอยู่: ทำงานโดยตรงจากเครื่องชาร์จ</string>
+    <string name="bypass_charge_status_off">ไม่ใช้งาน: กำลังชาร์จตามปกติ</string>
+    <string name="bypass_charge_status_on_short">บน</string>
+    <string name="bypass_charge_status_off_short">ปิด</string>
+    <string name="bypass_charge_description">หยุดชาร์จแบตเตอรี่และจ่ายไฟให้กับอุปกรณ์โดยตรงจากสาย USB ซึ่งจะช่วยลดความร้อนและหลีกเลี่ยงรอบการชาร์จเพิ่มเติมขณะเล่นเกมหรือนำทาง เสียบที่ชาร์จก่อน แล้วปิดก่อนถอดปลั๊กหากคุณต้องการให้แบตเตอรี่ชาร์จอีกครั้ง</string>
+    <string name="bypass_charge_not_supported">เคอร์เนลนี้ไม่เปิดเผยโหนด smart_chg ดังนั้นจึงไม่สามารถชาร์จบายพาสได้</string>
+    <string name="bypass_charge_failed">การชาร์จแบบบายพาสล้มเหลว</string>
+    <string name="bypass_tile_not_supported">ไม่รองรับ</string>
     <string name="touch_boost_title">เพิ่มการสัมผัส</string>
     <string name="touch_boost_summary">การตอบสนองการสัมผัสเร็วขึ้น</string>
     <string name="touch_boost_description">เพิ่มอัตราการโพลคอนโทรลเลอร์ระบบสัมผัส ช่วยลดเวลาแฝงในการแตะเพื่อตอบกลับ อาจเพิ่มการดึงพลังเล็กน้อยระหว่างการใช้งาน</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">การปรับเทียบลำโพง</string>
     <string name="speaker_calibration_summary">การทดสอบการปรับเทียบตัวเองของลำโพง CIT</string>
     <string name="speaker_calibration_not_found">ไม่มีการปรับเทียบลำโพง</string>
+    <string name="gpu_profiles_category">โปรไฟล์จีพียู</string>
+    <string name="gpu_profile_standard">มาตรฐาน</string>
+    <string name="gpu_profile_game">เกม</string>
+    <string name="cpu_minimum_label">ขั้นต่ำ</string>
+    <string name="cpu_maximum_label">สูงสุด</string>
+    <string name="gpu_thermal_title">ละเว้นขีดจำกัดความร้อน</string>
+    <string name="gpu_thermal_summary">ความร้อนมากขึ้น คืนสภาพที่อุณหภูมิแบตเตอรี่ 45 °C หรือหลังจากรีบูต</string>
+    <string name="gpu_thermal_restored">แบตเตอรี่ร้อน ขีดจำกัดความร้อนของ GPU ได้รับการกู้คืนแล้ว</string>
 </resources>

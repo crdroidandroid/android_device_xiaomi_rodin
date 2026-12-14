@@ -32,3 +32,6 @@ allow parts_app system_app_data_file:lnk_file create_file_perms;
 
 # Silence default_prop read spam from UI toolkit/RenderThread
 dontaudit parts_app default_prop:file read;
+
+# Toggle Power HAL CPU boosts for the Custom CPU profile
+set_prop(parts_app, parts_cpu_prop)

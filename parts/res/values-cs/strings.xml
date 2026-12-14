@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Vysoká spotřeba energie</string>
     <string name="cpu_extreme_warning">Extrémní režim generuje podstatně více tepla a vybíjí baterii. Tepelné škrcení není nikdy zakázáno.</string>
     <string name="cpu_frequencies_category">Manuální omezení frekvence</string>
+    <string name="cpu_governors_category">CPU guvernér</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">ovládání GPU</string>
+    <string name="gpu_control_summary">Frekvenční limity</string>
     <string name="cpu_cores_category">CPU jádra</string>
     <string name="cpu_efficiency_cluster">Klastr účinnosti</string>
     <string name="cpu_performance_cluster">Výkonnostní cluster</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Hraní (těžké)</string>
     <string name="thermal_gaming_competitive">Herní (soutěžní)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Obejít nabíjení</string>
+    <string name="bypass_charge_summary">Napájejte zařízení přímo z nabíječky</string>
+    <string name="bypass_charge_status_on">Aktivní: běží přímo z nabíječky</string>
+    <string name="bypass_charge_status_off">Neaktivní: nabíjí se normálně</string>
+    <string name="bypass_charge_status_on_short">Na</string>
+    <string name="bypass_charge_status_off_short">Vypnuto</string>
+    <string name="bypass_charge_description">Zastaví nabíjení baterie a napájí zařízení přímo z USB kabelu. To snižuje teplo a zabraňuje dalším cyklům nabíjení při hraní her nebo navigaci. Nejprve připojte nabíječku a před odpojením ji vypněte, pokud chcete baterii znovu nabít.</string>
+    <string name="bypass_charge_not_supported">Toto jádro neodhaluje uzel smart_chg, takže přemosťovací nabíjení není k dispozici.</string>
+    <string name="bypass_charge_failed">Nepodařilo se použít obtokové nabíjení</string>
+    <string name="bypass_tile_not_supported">Není podporováno</string>
     <string name="touch_boost_title">Zesílení dotyku</string>
     <string name="touch_boost_summary">Rychlejší odezva na dotyk</string>
     <string name="touch_boost_description">Zvyšuje rychlost dotazování dotykového ovladače a snižuje latenci odezvy klepnutím. Při aktivním používání může mírně zvýšit spotřebu energie.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Kalibrace reproduktorů</string>
     <string name="speaker_calibration_summary">Test autokalibrace reproduktorů CIT</string>
     <string name="speaker_calibration_not_found">Kalibrace reproduktoru není k dispozici</string>
+    <string name="gpu_profiles_category">Profil GPU</string>
+    <string name="gpu_profile_standard">Norma</string>
+    <string name="gpu_profile_game">Hra</string>
+    <string name="cpu_minimum_label">Minimální</string>
+    <string name="cpu_maximum_label">Maximum</string>
+    <string name="gpu_thermal_title">Ignorujte teplotní limit</string>
+    <string name="gpu_thermal_summary">Více tepla. Obnoveno při 45 °C baterie nebo po restartu</string>
+    <string name="gpu_thermal_restored">Baterie je horká, tepelný limit GPU obnoven</string>
 </resources>

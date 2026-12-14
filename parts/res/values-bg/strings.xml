@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Използване на висока мощност</string>
     <string name="cpu_extreme_warning">Екстремният режим генерира значително повече топлина и изтощава батерията. Термичното дроселиране никога не се изключва.</string>
     <string name="cpu_frequencies_category">Ръчни ограничения на честотата</string>
+    <string name="cpu_governors_category">Управител на процесора</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU контрол</string>
+    <string name="gpu_control_summary">Честотни ограничения</string>
     <string name="cpu_cores_category">процесорни ядра</string>
     <string name="cpu_efficiency_cluster">Клъстер за ефективност</string>
     <string name="cpu_performance_cluster">Клъстер за ефективност</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Игри (тежки)</string>
     <string name="thermal_gaming_competitive">Игри (състезателни)</string>
     <string name="thermal_yuanshen">Юеншен</string>
+    <string name="bypass_charge_title">Байпасно зареждане</string>
+    <string name="bypass_charge_summary">Захранвайте устройството директно от зарядното</string>
+    <string name="bypass_charge_status_on">Активен: работи директно от зарядното устройство</string>
+    <string name="bypass_charge_status_off">Неактивен: зарежда се нормално</string>
+    <string name="bypass_charge_status_on_short">включено</string>
+    <string name="bypass_charge_status_off_short">Изкл</string>
+    <string name="bypass_charge_description">Спира зареждането на батерията и захранва устройството директно от USB кабела. Това намалява топлината и избягва циклите на допълнително зареждане, докато играете или навигирате. Първо включете зарядно устройство и го изключете, преди да го изключите, ако искате батерията да се зареди отново.</string>
+    <string name="bypass_charge_not_supported">Това ядро ​​не излага възела smart_chg, така че заобикалящото зареждане не е налично.</string>
+    <string name="bypass_charge_failed">Байпасното зареждане не успя да се приложи</string>
+    <string name="bypass_tile_not_supported">Не се поддържа</string>
     <string name="touch_boost_title">Усилване на докосване</string>
     <string name="touch_boost_summary">По-бърза реакция при докосване</string>
     <string name="touch_boost_description">Повишава скоростта на запитване на сензорния контролер, намалявайки закъснението при докосване до отговор. Може леко да увеличи консумацията на енергия по време на активна употреба.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Калибриране на високоговорителя</string>
     <string name="speaker_calibration_summary">Тест за самокалибриране на високоговорителя CIT</string>
     <string name="speaker_calibration_not_found">Калибрирането на високоговорителя не е налично</string>
+    <string name="gpu_profiles_category">GPU профил</string>
+    <string name="gpu_profile_standard">Стандартен</string>
+    <string name="gpu_profile_game">Игра</string>
+    <string name="cpu_minimum_label">минимум</string>
+    <string name="cpu_maximum_label">Максимум</string>
+    <string name="gpu_thermal_title">Пренебрегвайте термичната граница</string>
+    <string name="gpu_thermal_summary">Повече топлина. Възстановява се при 45 °C батерия или след рестартиране</string>
+    <string name="gpu_thermal_restored">Батерията е гореща, топлинният лимит на GPU е възстановен</string>
 </resources>

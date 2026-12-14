@@ -18,7 +18,8 @@
         tools:ignore="ProtectedPermissions" />
     <uses-permission android:name="android.permission.BATTERY_STATS"
         tools:ignore="ProtectedPermissions" />
-    <uses-permission android:name="android.permission.KILL_BACKGROUND_PROCESSES" />
+    <uses-permission android:name="android.permission.FORCE_STOP_PACKAGES"
+        tools:ignore="ProtectedPermissions" />
     <uses-permission android:name="android.permission.WAKE_LOCK" />
 
     <application
@@ -62,6 +63,10 @@
 
         <service
             android:name=".cpu.CpuControlService"
+            android:exported="false" />
+
+        <service
+            android:name=".cpu.GpuThermalGuardService"
             android:exported="false" />
 
         <activity

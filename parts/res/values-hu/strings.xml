@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Nagy energiafogyasztás</string>
     <string name="cpu_extreme_warning">Az extrém mód lényegesen több hőt termel és lemeríti az akkumulátort. A hőszabályozás soha nincs letiltva.</string>
     <string name="cpu_frequencies_category">Manuális frekvenciakorlátok</string>
+    <string name="cpu_governors_category">CPU kormányzó</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU vezérlés</string>
+    <string name="gpu_control_summary">Frekvencia határok</string>
     <string name="cpu_cores_category">CPU magok</string>
     <string name="cpu_efficiency_cluster">Hatékonysági fürt</string>
     <string name="cpu_performance_cluster">Teljesítményfürt</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Játék (nehéz)</string>
     <string name="thermal_gaming_competitive">Játék (versenyképes)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Bypass töltés</string>
+    <string name="bypass_charge_summary">A készüléket közvetlenül a töltőről táplálja</string>
+    <string name="bypass_charge_status_on">Aktív: közvetlenül a töltőről működik</string>
+    <string name="bypass_charge_status_off">Inaktív: normál töltés</string>
+    <string name="bypass_charge_status_on_short">Be</string>
+    <string name="bypass_charge_status_off_short">Le</string>
+    <string name="bypass_charge_description">Leállítja az akkumulátor töltését, és közvetlenül az USB-kábelről táplálja az eszközt. Ez csökkenti a hőt, és elkerüli az extra töltési ciklusokat játék vagy navigáció közben. Először csatlakoztasson egy töltőt, majd kapcsolja ki, mielőtt kihúzná, ha újra szeretné tölteni az akkumulátort.</string>
+    <string name="bypass_charge_not_supported">Ez a kernel nem teszi közzé a smart_chg csomópontot, így a bypass töltés nem elérhető.</string>
+    <string name="bypass_charge_failed">A bypass töltés alkalmazása nem sikerült</string>
+    <string name="bypass_tile_not_supported">Nem támogatott</string>
     <string name="touch_boost_title">Touch boost</string>
     <string name="touch_boost_summary">Gyorsabb érintésre adott válasz</string>
     <string name="touch_boost_description">Növeli az érintésvezérlő lekérdezési gyakoriságát, csökkentve az érintéssel történő válaszadás késését. Aktív használat során kismértékben növelheti az áramfelvételt.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Hangszóró kalibrálása</string>
     <string name="speaker_calibration_summary">CIT hangszóró önkalibrációs teszt</string>
     <string name="speaker_calibration_not_found">A hangszóró kalibrálása nem érhető el</string>
+    <string name="gpu_profiles_category">GPU profil</string>
+    <string name="gpu_profile_standard">Normál</string>
+    <string name="gpu_profile_game">Játék</string>
+    <string name="cpu_minimum_label">Minimális</string>
+    <string name="cpu_maximum_label">Maximális</string>
+    <string name="gpu_thermal_title">A hőkorlát figyelmen kívül hagyása</string>
+    <string name="gpu_thermal_summary">Több hőt. 45 °C-os akkumulátoron vagy újraindítás után helyreállították</string>
+    <string name="gpu_thermal_restored">Az akkumulátor felmelegedett, a GPU hőkorlátja helyreállt</string>
 </resources>

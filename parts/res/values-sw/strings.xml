@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Matumizi ya nguvu ya juu</string>
     <string name="cpu_extreme_warning">Hali ya hali ya juu hutoa joto zaidi na kukimbia kwa betri. Upunguzaji wa joto haujazimwa kamwe.</string>
     <string name="cpu_frequencies_category">Vikomo vya masafa kwa mikono</string>
+    <string name="cpu_governors_category">Mkuu wa CPU</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">Udhibiti wa GPU</string>
+    <string name="gpu_control_summary">Vikomo vya masafa</string>
     <string name="cpu_cores_category">Cores za CPU</string>
     <string name="cpu_efficiency_cluster">Nguzo ya ufanisi</string>
     <string name="cpu_performance_cluster">Nguzo ya utendaji</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Michezo ya kubahatisha (nzito)</string>
     <string name="thermal_gaming_competitive">Michezo ya kubahatisha (ya ushindani)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Kuchaji bypass</string>
+    <string name="bypass_charge_summary">Washa kifaa moja kwa moja kutoka kwa chaja</string>
+    <string name="bypass_charge_status_on">Inatumika: inaendeshwa moja kwa moja kutoka kwa chaja</string>
+    <string name="bypass_charge_status_off">Isiyotumika: inachaji kawaida</string>
+    <string name="bypass_charge_status_on_short">Washa</string>
+    <string name="bypass_charge_status_off_short">Imezimwa</string>
+    <string name="bypass_charge_description">Huacha kuchaji betri na kuwasha kifaa moja kwa moja kutoka kwa kebo ya USB. Hii hupunguza joto na huepuka mizunguko ya malipo ya ziada wakati wa kucheza michezo au kusogeza. Chomeka chaja kwanza, na uizime kabla ya kuchomoa ikiwa ungependa betri ichaji tena.</string>
+    <string name="bypass_charge_not_supported">Kerneli hii haifichui nodi ya smart_chg, kwa hivyo malipo ya bypass haipatikani.</string>
+    <string name="bypass_charge_failed">Imeshindwa kutekeleza malipo ya bypass</string>
+    <string name="bypass_tile_not_supported">Haitumiki</string>
     <string name="touch_boost_title">Kuongeza mguso</string>
     <string name="touch_boost_summary">Jibu la mguso wa haraka</string>
     <string name="touch_boost_description">Huongeza kasi ya upigaji kura ya kidhibiti cha mguso, na hivyo kupunguza muda wa kugonga-kwa-majibu. Inaweza kuongeza nguvu kidogo wakati wa matumizi amilifu.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Urekebishaji wa kipaza sauti</string>
     <string name="speaker_calibration_summary">Jaribio la kujirekebisha kwa spika za CIT</string>
     <string name="speaker_calibration_not_found">Urekebishaji wa spika haupatikani</string>
+    <string name="gpu_profiles_category">Wasifu wa GPU</string>
+    <string name="gpu_profile_standard">Kawaida</string>
+    <string name="gpu_profile_game">Mchezo</string>
+    <string name="cpu_minimum_label">Kiwango cha chini</string>
+    <string name="cpu_maximum_label">Upeo wa juu</string>
+    <string name="gpu_thermal_title">Puuza kikomo cha joto</string>
+    <string name="gpu_thermal_summary">Joto zaidi. Imerejeshwa kwa betri ya 45 °C au baada ya kuwasha upya</string>
+    <string name="gpu_thermal_restored">Betri ina moto, kikomo cha joto cha GPU kimerejeshwa</string>
 </resources>

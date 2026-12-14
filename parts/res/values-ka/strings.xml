@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">ენერგიის მაღალი მოხმარება</string>
     <string name="cpu_extreme_warning">ექსტრემალური რეჟიმი წარმოქმნის მნიშვნელოვნად მეტ სითბოს და ბატარეის დაცლას. თერმული დაძაბვა არასოდეს არის გამორთული.</string>
     <string name="cpu_frequencies_category">ხელით სიხშირის ლიმიტები</string>
+    <string name="cpu_governors_category">CPU გუბერნატორი</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU კონტროლი</string>
+    <string name="gpu_control_summary">სიხშირის ლიმიტები</string>
     <string name="cpu_cores_category">CPU ბირთვები</string>
     <string name="cpu_efficiency_cluster">ეფექტურობის კლასტერი</string>
     <string name="cpu_performance_cluster">შესრულების კლასტერი</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">თამაში (მძიმე)</string>
     <string name="thermal_gaming_competitive">თამაში (კონკურენტული)</string>
     <string name="thermal_yuanshen">იუანშენი</string>
+    <string name="bypass_charge_title">შემოვლითი დამუხტვა</string>
+    <string name="bypass_charge_summary">ჩართეთ მოწყობილობა პირდაპირ დამტენიდან</string>
+    <string name="bypass_charge_status_on">აქტიური: მუშაობს პირდაპირ დამტენიდან</string>
+    <string name="bypass_charge_status_off">არააქტიური: იტენება ნორმალურად</string>
+    <string name="bypass_charge_status_on_short">ჩართულია</string>
+    <string name="bypass_charge_status_off_short">გამორთულია</string>
+    <string name="bypass_charge_description">წყვეტს ბატარეის დატენვას და მოწყობილობას პირდაპირ USB კაბელიდან კვებავს. ეს ამცირებს სითბოს და თავიდან აიცილებს დამატებით დატენვის ციკლებს თამაშის ან ნავიგაციის დროს. ჯერ შეაერთეთ დამტენი და გამორთეთ, სანამ გამორთავთ, თუ გსურთ ბატარეის ხელახლა დატენვა.</string>
+    <string name="bypass_charge_not_supported">ეს ბირთვი არ ავლენს smart_chg კვანძს, ამიტომ შემოვლითი დატენვა მიუწვდომელია.</string>
+    <string name="bypass_charge_failed">შემოვლითი დატენვა ვერ მოხერხდა</string>
+    <string name="bypass_tile_not_supported">არ არის მხარდაჭერილი</string>
     <string name="touch_boost_title">შეხების გაძლიერება</string>
     <string name="touch_boost_summary">უფრო სწრაფი შეხებით პასუხი</string>
     <string name="touch_boost_description">ზრდის სენსორული კონტროლერის გამოკითხვის სიხშირეს, ამცირებს შეხება-პასუხის შეყოვნებას. აქტიური გამოყენებისას შეიძლება ოდნავ გაზარდოს ენერგიის მოხმარება.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">დინამიკის კალიბრაცია</string>
     <string name="speaker_calibration_summary">CIT დინამიკის თვითკალიბრაციის ტესტი</string>
     <string name="speaker_calibration_not_found">დინამიკის კალიბრაცია მიუწვდომელია</string>
+    <string name="gpu_profiles_category">GPU პროფილი</string>
+    <string name="gpu_profile_standard">სტანდარტული</string>
+    <string name="gpu_profile_game">თამაში</string>
+    <string name="cpu_minimum_label">მინიმალური</string>
+    <string name="cpu_maximum_label">მაქსიმალური</string>
+    <string name="gpu_thermal_title">თერმული ლიმიტის იგნორირება</string>
+    <string name="gpu_thermal_summary">მეტი სითბო. აღდგენილია 45 °C ბატარეაზე ან გადატვირთვის შემდეგ</string>
+    <string name="gpu_thermal_restored">ბატარეა ცხელია, GPU თერმული ლიმიტი აღდგენილია</string>
 </resources>

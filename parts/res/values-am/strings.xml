@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">ከፍተኛ የኃይል አጠቃቀም</string>
     <string name="cpu_extreme_warning">ጽንፍ ሁነታ ብዙ ሙቀትን እና የባትሪ ፍሳሽን ይፈጥራል። የሙቀት ስሮትሊንግ በጭራሽ አይሰናከልም።</string>
     <string name="cpu_frequencies_category">በእጅ ድግግሞሽ ገደቦች</string>
+    <string name="cpu_governors_category">የሲፒዩ ገዥ</string>
+    <string name="gpu_category">ጂፒዩ</string>
+    <string name="gpu_control_title">የጂፒዩ ቁጥጥር</string>
+    <string name="gpu_control_summary">የድግግሞሽ ገደቦች</string>
     <string name="cpu_cores_category">ሲፒዩ ኮሮች</string>
     <string name="cpu_efficiency_cluster">የውጤታማነት ስብስብ</string>
     <string name="cpu_performance_cluster">የአፈጻጸም ስብስብ</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">ጨዋታ (ከባድ)</string>
     <string name="thermal_gaming_competitive">ጨዋታ (ተፎካካሪ)</string>
     <string name="thermal_yuanshen">ዩዋንሽን</string>
+    <string name="bypass_charge_title">ክፍያን ማለፍ</string>
+    <string name="bypass_charge_summary">መሣሪያውን ከኃይል መሙያው በቀጥታ ያብሩት።</string>
+    <string name="bypass_charge_status_on">ንቁ: በቀጥታ ከኃይል መሙያው እየሄደ ነው።</string>
+    <string name="bypass_charge_status_off">እንቅስቃሴ-አልባ፡ በመደበኛነት ኃይል መሙላት</string>
+    <string name="bypass_charge_status_on_short">በርቷል</string>
+    <string name="bypass_charge_status_off_short">ጠፍቷል</string>
+    <string name="bypass_charge_description">ባትሪውን መሙላት ያቆማል እና መሳሪያውን ከዩኤስቢ ገመድ በቀጥታ ያሰራዋል። ይህ ሙቀትን ይቀንሳል እና በጨዋታ ወይም በማሰስ ላይ ተጨማሪ የኃይል መሙያ ዑደቶችን ያስወግዳል። መጀመሪያ ቻርጅ መሙያ ይሰኩት፣ እና ባትሪው እንደገና እንዲሞላ ከፈለጉ ገመዱን ከመክፈትዎ በፊት ያጥፉት።</string>
+    <string name="bypass_charge_not_supported">ይህ ከርነል የስማርት_chg ኖድን አያጋልጥም፣ ስለዚህ ማለፊያ ባትሪ መሙላት የለም።</string>
+    <string name="bypass_charge_failed">የማለፊያ ክፍያ መተግበር አልቻለም</string>
+    <string name="bypass_tile_not_supported">አይደገፍም።</string>
     <string name="touch_boost_title">የንክኪ ጭማሪ</string>
     <string name="touch_boost_summary">ፈጣን የንክኪ ምላሽ</string>
     <string name="touch_boost_description">የንክኪ ተቆጣጣሪውን የድምጽ መስጫ መጠን ከፍ ያደርገዋል፣ ወደ ምላሽ የመንካት መዘግየትን ይቀንሳል። በንቃት ጥቅም ላይ በሚውልበት ጊዜ የኃይል መሳብን በትንሹ ሊጨምር ይችላል።</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">የድምጽ ማጉያ ማስተካከል</string>
     <string name="speaker_calibration_summary">የ CIT ድምጽ ማጉያ ራስን ማስተካከል ሙከራ</string>
     <string name="speaker_calibration_not_found">የድምጽ ማጉያ ማስተካከል የለም።</string>
+    <string name="gpu_profiles_category">የጂፒዩ መገለጫ</string>
+    <string name="gpu_profile_standard">መደበኛ</string>
+    <string name="gpu_profile_game">ጨዋታ</string>
+    <string name="cpu_minimum_label">ዝቅተኛ</string>
+    <string name="cpu_maximum_label">ከፍተኛ</string>
+    <string name="gpu_thermal_title">የሙቀት ገደብን ችላ በል</string>
+    <string name="gpu_thermal_summary">ተጨማሪ ሙቀት. በ 45 ዲግሪ ሴንቲ ግሬድ ባትሪ ወይም ዳግም ከተነሳ በኋላ ወደነበረበት ተመልሷል</string>
+    <string name="gpu_thermal_restored">የባትሪ ሙቀት፣ የጂፒዩ የሙቀት ገደብ ተመልሷል</string>
 </resources>

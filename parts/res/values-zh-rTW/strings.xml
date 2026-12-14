@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">高功率使用</string>
     <string name="cpu_extreme_warning">極端模式會產生更多的熱和電池消耗。熱節流永遠不會被停用。</string>
     <string name="cpu_frequencies_category">手動頻率限制</string>
+    <string name="cpu_governors_category">CPU 調速器</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU 控制</string>
+    <string name="gpu_control_summary">頻率限制</string>
     <string name="cpu_cores_category">CPU 核心</string>
     <string name="cpu_efficiency_cluster">效率集群</string>
     <string name="cpu_performance_cluster">效能集群</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">遊戲（重）</string>
     <string name="thermal_gaming_competitive">遊戲（競技）</string>
     <string name="thermal_yuanshen">元神</string>
+    <string name="bypass_charge_title">旁路充電</string>
+    <string name="bypass_charge_summary">由充電器直接為裝置供電</string>
+    <string name="bypass_charge_status_on">已啟用：由充電器直接供電</string>
+    <string name="bypass_charge_status_off">未啟用：正常充電</string>
+    <string name="bypass_charge_status_on_short">開</string>
+    <string name="bypass_charge_status_off_short">關</string>
+    <string name="bypass_charge_description">停止為電池充電，由 USB 傳輸線直接為裝置供電。這樣可減少發熱，並避免遊戲或導航時產生額外的充電循環。請先連接充電器；如要讓電池恢復充電，請在拔除前關閉此功能。</string>
+    <string name="bypass_charge_not_supported">此核心未提供 smart_chg 節點，因此無法使用旁路充電。</string>
+    <string name="bypass_charge_failed">無法啟用旁路充電</string>
+    <string name="bypass_tile_not_supported">不支援</string>
     <string name="touch_boost_title">觸控增強</string>
     <string name="touch_boost_summary">更快的觸控反應</string>
     <string name="touch_boost_description">提高觸控控制器輪詢率，減少點擊回應延遲。在活躍使用期間可能會稍微增加功耗。</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">揚聲器校準</string>
     <string name="speaker_calibration_summary">CIT揚聲器自我校準測試</string>
     <string name="speaker_calibration_not_found">揚聲器校準不可用</string>
+    <string name="gpu_profiles_category">GPU 設定檔</string>
+    <string name="gpu_profile_standard">標準</string>
+    <string name="gpu_profile_game">遊戲</string>
+    <string name="cpu_minimum_label">最低</string>
+    <string name="cpu_maximum_label">最高</string>
+    <string name="gpu_thermal_title">忽略溫控限制</string>
+    <string name="gpu_thermal_summary">發熱增加。電池達 45 °C 或重新啟動後恢復</string>
+    <string name="gpu_thermal_restored">電池過熱，已恢復 GPU 溫控限制</string>
 </resources>

@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Выкарыстанне высокай магутнасці</string>
     <string name="cpu_extreme_warning">Экстрэмальны рэжым вылучае значна больш цяпла і разраджае батарэю. Цеплавое рэгуляванне ніколі не адключаецца.</string>
     <string name="cpu_frequencies_category">Ручныя абмежаванні частоты</string>
+    <string name="cpu_governors_category">Губернатар ЦП</string>
+    <string name="gpu_category">графічны працэсар</string>
+    <string name="gpu_control_title">Кіраванне GPU</string>
+    <string name="gpu_control_summary">Абмежаванні частоты</string>
     <string name="cpu_cores_category">ядраў працэсара</string>
     <string name="cpu_efficiency_cluster">Кластар эфектыўнасці</string>
     <string name="cpu_performance_cluster">Кластар прадукцыйнасці</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Гульня (цяжкі)</string>
     <string name="thermal_gaming_competitive">Гульня (спаборніцкая)</string>
     <string name="thermal_yuanshen">Юаньшэнь</string>
+    <string name="bypass_charge_title">Абыходная зарадка</string>
+    <string name="bypass_charge_summary">Сілкуйце прыладу непасрэдна ад зараднай прылады</string>
+    <string name="bypass_charge_status_on">Актыўны: працуе непасрэдна ад зараднай прылады</string>
+    <string name="bypass_charge_status_off">Неактыўны: зараджаецца нармальна</string>
+    <string name="bypass_charge_status_on_short">Укл</string>
+    <string name="bypass_charge_status_off_short">Выкл</string>
+    <string name="bypass_charge_description">Спыняе зарадку акумулятара і забяспечвае харчаванне прылады непасрэдна ад кабеля USB. Гэта зніжае тэмпературу і дазваляе пазбегнуць дадатковых цыклаў зарадкі падчас гульні або навігацыі. Спачатку падключыце зарадная прылада і выключыце яе, перш чым адключаць, калі хочаце, каб акумулятар зноў зарадзіўся.</string>
+    <string name="bypass_charge_not_supported">Гэта ядро ​​не адкрывае вузел smart_chg, таму абыход зарадкі недаступны.</string>
+    <string name="bypass_charge_failed">Не ўдалося прымяніць абыходную плату</string>
+    <string name="bypass_tile_not_supported">Не падтрымліваецца</string>
     <string name="touch_boost_title">Сэнсарнае ўзмацненне</string>
     <string name="touch_boost_summary">Больш хуткая рэакцыя на дотык</string>
     <string name="touch_boost_description">Павялічвае хуткасць апытання сэнсарнага кантролера, памяншаючы затрымку ад націску да адказу. Можа крыху павялічыць энергаспажыванне падчас актыўнага выкарыстання.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Каліброўка дынамікаў</string>
     <string name="speaker_calibration_summary">Тэст самакаліброўкі дынаміка CIT</string>
     <string name="speaker_calibration_not_found">Каліброўка дынаміка недаступная</string>
+    <string name="gpu_profiles_category">Профіль GPU</string>
+    <string name="gpu_profile_standard">Стандартны</string>
+    <string name="gpu_profile_game">Гульня</string>
+    <string name="cpu_minimum_label">Мінімум</string>
+    <string name="cpu_maximum_label">Максімум</string>
+    <string name="gpu_thermal_title">Ігнараваць цеплавы ліміт</string>
+    <string name="gpu_thermal_summary">Больш цяпла. Аднаўляецца пры тэмпературы батарэі 45 °C або пасля перазагрузкі</string>
+    <string name="gpu_thermal_restored">Батарэя разагрэта, абмежаванне тэмпературы GPU адноўлена</string>
 </resources>

@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Hög energianvändning</string>
     <string name="cpu_extreme_warning">Extremt läge genererar betydligt mer värme och batteriförbrukning. Termisk strypning avaktiveras aldrig.</string>
     <string name="cpu_frequencies_category">Manuella frekvensgränser</string>
+    <string name="cpu_governors_category">CPU-regulator</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU-kontroll</string>
+    <string name="gpu_control_summary">Frekvensgränser</string>
     <string name="cpu_cores_category">CPU-kärnor</string>
     <string name="cpu_efficiency_cluster">Effektivitetskluster</string>
     <string name="cpu_performance_cluster">Prestandakluster</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Gaming (tungt)</string>
     <string name="thermal_gaming_competitive">Spel (konkurrenskraftigt)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Bypass laddning</string>
+    <string name="bypass_charge_summary">Driv enheten direkt från laddaren</string>
+    <string name="bypass_charge_status_on">Aktiv: körs direkt från laddaren</string>
+    <string name="bypass_charge_status_off">Inaktiv: laddar normalt</string>
+    <string name="bypass_charge_status_on_short">På</string>
+    <string name="bypass_charge_status_off_short">Av</string>
+    <string name="bypass_charge_description">Slutar ladda batteriet och driver enheten direkt från USB-kabeln. Detta minskar värmen och undviker extra laddningscykler när du spelar eller navigerar. Anslut först en laddare och stäng av den innan du kopplar ur om du vill att batteriet ska laddas igen.</string>
+    <string name="bypass_charge_not_supported">Den här kärnan exponerar inte smart_chg-noden, så bypass-laddning är inte tillgänglig.</string>
+    <string name="bypass_charge_failed">Bypass-laddningen kunde inte tillämpas</string>
+    <string name="bypass_tile_not_supported">Stöds inte</string>
     <string name="touch_boost_title">Touch boost</string>
     <string name="touch_boost_summary">Snabbare pekrespons</string>
     <string name="touch_boost_description">Höjer pekkontrollens avfrågningsfrekvens, vilket minskar fördröjningen av tryck-till-svar. Kan öka strömförbrukningen något under aktiv användning.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Högtalarkalibrering</string>
     <string name="speaker_calibration_summary">Självkalibreringstest för CIT-högtalare</string>
     <string name="speaker_calibration_not_found">Högtalarkalibrering inte tillgänglig</string>
+    <string name="gpu_profiles_category">GPU-profil</string>
+    <string name="gpu_profile_standard">Standard</string>
+    <string name="gpu_profile_game">Spel</string>
+    <string name="cpu_minimum_label">Minimum</string>
+    <string name="cpu_maximum_label">Maximal</string>
+    <string name="gpu_thermal_title">Ignorera termisk gräns</string>
+    <string name="gpu_thermal_summary">Mer värme. Återställs vid 45 °C batteri eller efter omstart</string>
+    <string name="gpu_thermal_restored">Batteri hett, GPU:s termiska gräns återställd</string>
 </resources>

@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Hoher Stromverbrauch</string>
     <string name="cpu_extreme_warning">Der Extremmodus erzeugt deutlich mehr Wärme und verbraucht mehr Batterie. Die thermische Drosselung wird niemals deaktiviert.</string>
     <string name="cpu_frequencies_category">Manuelle Frequenzgrenzen</string>
+    <string name="cpu_governors_category">CPU-Gouverneur</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU-Steuerung</string>
+    <string name="gpu_control_summary">Frequenzgrenzen</string>
     <string name="cpu_cores_category">CPU-Kerne</string>
     <string name="cpu_efficiency_cluster">Effizienzcluster</string>
     <string name="cpu_performance_cluster">Leistungscluster</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Gaming (schwer)</string>
     <string name="thermal_gaming_competitive">Gaming (kompetitiv)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Bypass-Ladung</string>
+    <string name="bypass_charge_summary">Versorgen Sie das Gerät direkt über das Ladegerät mit Strom</string>
+    <string name="bypass_charge_status_on">Aktiv: Betrieb direkt über das Ladegerät</string>
+    <string name="bypass_charge_status_off">Inaktiv: Normaler Ladevorgang</string>
+    <string name="bypass_charge_status_on_short">An</string>
+    <string name="bypass_charge_status_off_short">Aus</string>
+    <string name="bypass_charge_description">Stoppt den Ladevorgang des Akkus und versorgt das Gerät direkt über das USB-Kabel mit Strom. Dies reduziert die Hitze und vermeidet zusätzliche Ladezyklen beim Spielen oder Navigieren. Schließen Sie zuerst ein Ladegerät an und schalten Sie es aus, bevor Sie den Stecker ziehen, wenn der Akku erneut aufgeladen werden soll.</string>
+    <string name="bypass_charge_not_supported">Dieser Kernel macht den smart_chg-Knoten nicht verfügbar, daher ist die Bypass-Aufladung nicht verfügbar.</string>
+    <string name="bypass_charge_failed">Die Bypass-Ladung konnte nicht angewendet werden</string>
+    <string name="bypass_tile_not_supported">Nicht unterstützt</string>
     <string name="touch_boost_title">Touch-Boost</string>
     <string name="touch_boost_summary">Schnellere Berührungsreaktion</string>
     <string name="touch_boost_description">Erhöht die Abfragerate des Touch-Controllers und reduziert so die Latenz vom Tippen bis zur Antwort. Kann den Stromverbrauch bei aktiver Nutzung leicht erhöhen.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Lautsprecherkalibrierung</string>
     <string name="speaker_calibration_summary">CIT-Lautsprecher-Selbstkalibrierungstest</string>
     <string name="speaker_calibration_not_found">Lautsprecherkalibrierung nicht verfügbar</string>
+    <string name="gpu_profiles_category">GPU-Profil</string>
+    <string name="gpu_profile_standard">Standard</string>
+    <string name="gpu_profile_game">Spiel</string>
+    <string name="cpu_minimum_label">Minimum</string>
+    <string name="cpu_maximum_label">Maximal</string>
+    <string name="gpu_thermal_title">Ignorieren Sie die thermische Grenze</string>
+    <string name="gpu_thermal_summary">Mehr Hitze. Wird bei 45 °C Batterie oder nach einem Neustart wiederhergestellt</string>
+    <string name="gpu_thermal_restored">Akku heiß, GPU-Temperaturgrenze wiederhergestellt</string>
 </resources>

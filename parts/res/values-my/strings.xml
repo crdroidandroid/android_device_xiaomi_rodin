@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">မြင့်မားသောပါဝါအသုံးပြုမှု</string>
     <string name="cpu_extreme_warning">အလွန်အမင်းမုဒ်သည် အပူနှင့်ဘက်ထရီကို သိသိသာသာ ပိုမိုထုတ်ပေးသည်။ အပူထိန်းညှိခြင်းကို ဘယ်တော့မှ မပိတ်ထားပါ။</string>
     <string name="cpu_frequencies_category">လူကိုယ်တိုင် ကြိမ်နှုန်းကန့်သတ်ချက်များ</string>
+    <string name="cpu_governors_category">CPU အုပ်ချုပ်ရေးမှူး</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU ထိန်းချုပ်မှု</string>
+    <string name="gpu_control_summary">ကြိမ်နှုန်းကန့်သတ်ချက်များ</string>
     <string name="cpu_cores_category">CPU cores များ</string>
     <string name="cpu_efficiency_cluster">လုပ်ရည်ကိုင်ရည် အစုအဖွဲ့</string>
     <string name="cpu_performance_cluster">စွမ်းဆောင်ရည်အစုအဖွဲ့</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">ဂိမ်းကစားခြင်း (ပြင်းထန်သော)</string>
     <string name="thermal_gaming_competitive">ဂိမ်းကစားခြင်း (အပြိုင်အဆိုင်)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">အားသွင်းခြင်းကိုရှောင်ပါ။</string>
+    <string name="bypass_charge_summary">စက်ပစ္စည်းအား အားသွင်းကိရိယာမှ တိုက်ရိုက်ပါဝါ</string>
+    <string name="bypass_charge_status_on">အသက်ဝင်သည်- အားသွင်းကိရိယာမှ တိုက်ရိုက်လည်ပတ်နေသည်။</string>
+    <string name="bypass_charge_status_off">မလှုပ်ရှားပါ- ပုံမှန်အားသွင်းပါ။</string>
+    <string name="bypass_charge_status_on_short">ဂရန်</string>
+    <string name="bypass_charge_status_off_short">ပိတ်သည်။</string>
+    <string name="bypass_charge_description">ဘက်ထရီအား အားသွင်းခြင်းကို ရပ်လိုက်ပြီး စက်ပစ္စည်းကို USB ကြိုးမှ တိုက်ရိုက် ပါဝါပေးပါသည်။ ၎င်းက အပူချိန်ကို လျှော့ချပေးပြီး ဂိမ်းဆော့နေစဉ် သို့မဟုတ် သွားလာနေချိန်တွင် အပိုအားသွင်းမှု လည်ပတ်မှုများကို ရှောင်ရှားသည်။ ဘက်ထရီကို ထပ်မံအားသွင်းလိုပါက ပလပ်မဖြုတ်မီ အားသွင်းကိရိယာကို ဦးစွာတပ်ပြီး ပိတ်ပါ။</string>
+    <string name="bypass_charge_not_supported">ဤ kernel သည် smart_chg node ကို မဖော်ထုတ်နိုင်သောကြောင့် ရှောင်ကွင်းအားသွင်းခြင်းကို မရနိုင်ပါ။</string>
+    <string name="bypass_charge_failed">ရှောင်ကွင်းအားသွင်းခြင်းကို အသုံးပြု၍မရပါ။</string>
+    <string name="bypass_tile_not_supported">မထောက်ခံပါ။</string>
     <string name="touch_boost_title">တို့ထိပါ။</string>
     <string name="touch_boost_summary">ထိတွေ့တုံ့ပြန်မှု ပိုမြန်တယ်။</string>
     <string name="touch_boost_description">ထိတွေ့ထိန်းချုပ်သူ၏ မဲရုံနှုန်းကို မြှင့်တင်ပြီး နှိပ်ရန်-တုံ့ပြန်မှု latency ကို လျှော့ချပါ။ လက်ရှိအသုံးပြုနေစဉ်အတွင်း ပါဝါဆွဲအား အနည်းငယ်တိုးနိုင်သည်။</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">စပီကာ ချိန်ညှိခြင်း။</string>
     <string name="speaker_calibration_summary">CIT စပီကာ Self-calibration စမ်းသပ်မှု</string>
     <string name="speaker_calibration_not_found">စပီကာ ချိန်ညှိခြင်း မရရှိနိုင်ပါ။</string>
+    <string name="gpu_profiles_category">GPU ပရိုဖိုင်</string>
+    <string name="gpu_profile_standard">စံ</string>
+    <string name="gpu_profile_game">ဂိမ်း</string>
+    <string name="cpu_minimum_label">အနိမ့်ဆုံး</string>
+    <string name="cpu_maximum_label">အများဆုံး</string>
+    <string name="gpu_thermal_title">အပူကန့်သတ်ချက်ကို လျစ်လျူရှုပါ။</string>
+    <string name="gpu_thermal_summary">ပိုပူတယ်။ ဘက်ထရီ 45 ဒီဂရီစင်တီဂရိတ်တွင် သို့မဟုတ် ပြန်လည်စတင်ပြီးနောက် ပြန်လည်ရယူသည်။</string>
+    <string name="gpu_thermal_restored">ဘက်ထရီပူ၊ GPU အပူကန့်သတ်ချက်ကို ပြန်လည်ရယူသည်။</string>
 </resources>

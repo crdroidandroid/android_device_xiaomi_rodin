@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">ໃຊ້ພະລັງງານສູງ</string>
     <string name="cpu_extreme_warning">ໂໝດຮຸນແຮງສ້າງຄວາມຮ້ອນ ແລະ ການລະບາຍແບັດເຕີຣີຫຼາຍຂຶ້ນ. ການຄວບຄຸມຄວາມຮ້ອນບໍ່ເຄີຍຖືກປິດໃຊ້ງານ.</string>
     <string name="cpu_frequencies_category">ຂີດຈຳກັດຄວາມຖີ່ດ້ວຍມື</string>
+    <string name="cpu_governors_category">ຜູ້ປົກຄອງ CPU</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">ການຄວບຄຸມ GPU</string>
+    <string name="gpu_control_summary">ຂີດຈຳກັດຄວາມຖີ່</string>
     <string name="cpu_cores_category">ຫຼັກ CPU</string>
     <string name="cpu_efficiency_cluster">ກຸ່ມປະສິດທິພາບ</string>
     <string name="cpu_performance_cluster">ກຸ່ມປະສິດທິພາບ</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">ເກມ (ໜັກ)</string>
     <string name="thermal_gaming_competitive">ເກມ (ແຂ່ງຂັນ)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">ຂ້າມການສາກໄຟ</string>
+    <string name="bypass_charge_summary">ພະລັງງານອຸປະກອນໂດຍກົງຈາກເຄື່ອງສາກ</string>
+    <string name="bypass_charge_status_on">ເຄື່ອນໄຫວ: ແລ່ນໂດຍກົງຈາກເຄື່ອງສາກ</string>
+    <string name="bypass_charge_status_off">ບໍ່ເຄື່ອນໄຫວ: ການສາກໄຟຕາມປົກກະຕິ</string>
+    <string name="bypass_charge_status_on_short">ສຸດ</string>
+    <string name="bypass_charge_status_off_short">ປິດ</string>
+    <string name="bypass_charge_description">ຢຸດການສາກແບັດເຕີຣີ ແລະເປີດອຸປະກອນໂດຍກົງຈາກສາຍ USB. ອັນນີ້ຊ່ວຍຫຼຸດຄວາມຮ້ອນ ແລະຫຼີກເວັ້ນຮອບວຽນການສາກເພີ່ມເຕີມໃນຂະນະທີ່ຫຼິ້ນເກມ ຫຼືການນຳທາງ. ສຽບສາຍສາກກ່ອນ, ແລະປິດມັນກ່ອນທີ່ຈະຖອດສາຍໄຟ ຖ້າເຈົ້າຕ້ອງການໃຫ້ແບດເຕີຣີສາກອີກຄັ້ງ.</string>
+    <string name="bypass_charge_not_supported">kernel ນີ້ບໍ່ເປີດເຜີຍ node smart_chg, ສະນັ້ນ bypass charging ແມ່ນບໍ່ສາມາດໃຊ້ໄດ້.</string>
+    <string name="bypass_charge_failed">ນຳໃຊ້ການສາກຂ້າມຜ່ານບໍ່ສຳເລັດ</string>
+    <string name="bypass_tile_not_supported">ບໍ່ຮອງຮັບ</string>
     <string name="touch_boost_title">ແຕະ boost</string>
     <string name="touch_boost_summary">ການຕອບສະໜອງການສໍາພັດໄວຂຶ້ນ</string>
     <string name="touch_boost_description">ເພີ່ມອັດຕາການສໍາຜັດຂອງຕົວຄວບຄຸມການສໍາພັດ, ຫຼຸດຜ່ອນເວລາແອັກເພື່ອຕອບສະໜອງ. ອາດຈະເພີ່ມການດຶງພະລັງງານເລັກນ້ອຍໃນລະຫວ່າງການໃຊ້ງານ.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">ການປັບຕັ້ງລຳໂພງ</string>
     <string name="speaker_calibration_summary">ການ​ທົດ​ສອບ​ການ​ປັບ​ທຽບ​ລໍາ​ໂພງ CIT ຕົນ​ເອງ​</string>
     <string name="speaker_calibration_not_found">ການປັບຕັ້ງລຳໂພງບໍ່ສາມາດໃຊ້ໄດ້</string>
+    <string name="gpu_profiles_category">ໂປຣໄຟລ໌ GPU</string>
+    <string name="gpu_profile_standard">ມາດຕະຖານ</string>
+    <string name="gpu_profile_game">ເກມ</string>
+    <string name="cpu_minimum_label">ຕໍາ່ສຸດທີ່</string>
+    <string name="cpu_maximum_label">ສູງສຸດ</string>
+    <string name="gpu_thermal_title">ບໍ່ສົນໃຈຂີດຈຳກັດຄວາມຮ້ອນ</string>
+    <string name="gpu_thermal_summary">ຄວາມຮ້ອນຫຼາຍຂຶ້ນ. ຟື້ນຟູທີ່ 45 °C ຫມໍ້ໄຟຫຼືຫຼັງຈາກ reboot</string>
+    <string name="gpu_thermal_restored">ແບັດເຕີຣີຮ້ອນ, ການຈຳກັດຄວາມຮ້ອນຂອງ GPU ກັບຄືນມາ</string>
 </resources>

@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Uso di alte potence</string>
     <string name="cpu_extreme_warning">La modalitât estreme e gjenere une vore di plui calôr e drenaç de baterie. Il sflandôr termic nol è mai disabiltât.</string>
     <string name="cpu_frequencies_category">Limits di frecuence manuâi</string>
+    <string name="cpu_governors_category">Regjidôr CPU</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">Control GPU</string>
+    <string name="gpu_control_summary">Limits di frecuence</string>
     <string name="cpu_cores_category">Nuclis dal CPU</string>
     <string name="cpu_efficiency_cluster">Grup di eficience</string>
     <string name="cpu_performance_cluster">Grup di prestazions</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Zûc (pesant)</string>
     <string name="thermal_gaming_competitive">Zûcs (competitîfs)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Cjarie bypass</string>
+    <string name="bypass_charge_summary">Alimente il dispositîf diretementri dal cjariebateriis</string>
+    <string name="bypass_charge_status_on">Ative: al funzione diretementri dal cjariebateriis</string>
+    <string name="bypass_charge_status_off">No ative: cjarie normâl</string>
+    <string name="bypass_charge_status_on_short">Impiât</string>
+    <string name="bypass_charge_status_off_short">Distudât</string>
+    <string name="bypass_charge_description">Al ferme la cjarie de batarie e al alimente il dispositîf diretementri dal câf USB. Chest al ridûs il calôr e al evite cicli di cjarie in plui intant che si zuie o si navighe. Tache prin un cjariebateriis e distude cheste funzion prin di distacâlu se tu vuelis che la batarie e torni a cjariâsi.</string>
+    <string name="bypass_charge_not_supported">Chest kernel nol à il grop smart_chg, duncje la cjarie bypass no je disponibile.</string>
+    <string name="bypass_charge_failed">Impussibil ativâ la cjarie bypass</string>
+    <string name="bypass_tile_not_supported">No supuartât</string>
     <string name="touch_boost_title">Aument dal tocj</string>
     <string name="touch_boost_summary">Rispueste al tocj plui veloç</string>
     <string name="touch_boost_description">Aumente il tas di sondaç dal controladôr di tocj, ridusint la latence dal tocjâ a rispueste. Al pues aumentâ un tic la produzion di energjie vie pal ûs atîf.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Taradure dal altoparlant</string>
     <string name="speaker_calibration_summary">Prove di autotaradure dal altoparlant CIT</string>
     <string name="speaker_calibration_not_found">La taradure dal altoparlant no je disponibile</string>
+    <string name="gpu_profiles_category">Profîl GPU</string>
+    <string name="gpu_profile_standard">Standard</string>
+    <string name="gpu_profile_game">Zûc</string>
+    <string name="cpu_minimum_label">Minim</string>
+    <string name="cpu_maximum_label">Massim</string>
+    <string name="gpu_thermal_title">Ignore il limit termic</string>
+    <string name="gpu_thermal_summary">Plui calôr. Ripristinât a 45 °C di batarie o tornant a inviâ</string>
+    <string name="gpu_thermal_restored">Batarie cjalde, limit termic de GPU ripristinât</string>
 </resources>

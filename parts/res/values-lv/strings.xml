@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Liels enerģijas patēriņš</string>
     <string name="cpu_extreme_warning">Ekstrēmais režīms rada ievērojami vairāk siltuma un akumulatora iztukšo. Termiskā drosele nekad netiek atspējota.</string>
     <string name="cpu_frequencies_category">Manuālie frekvences ierobežojumi</string>
+    <string name="cpu_governors_category">CPU gubernators</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU vadība</string>
+    <string name="gpu_control_summary">Frekvences ierobežojumi</string>
     <string name="cpu_cores_category">CPU kodoli</string>
     <string name="cpu_efficiency_cluster">Efektivitātes klasteris</string>
     <string name="cpu_performance_cluster">Veiktspējas klasteris</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Spēles (smaga)</string>
     <string name="thermal_gaming_competitive">Spēles (konkurences)</string>
     <string name="thermal_yuanshen">Juaņšeņ</string>
+    <string name="bypass_charge_title">Apvada uzlāde</string>
+    <string name="bypass_charge_summary">Barojiet ierīci tieši no lādētāja</string>
+    <string name="bypass_charge_status_on">Aktīvs: darbojas tieši no lādētāja</string>
+    <string name="bypass_charge_status_off">Neaktīvs: notiek normāla uzlāde</string>
+    <string name="bypass_charge_status_on_short">Ieslēgts</string>
+    <string name="bypass_charge_status_off_short">Izslēgts</string>
+    <string name="bypass_charge_description">Pārtrauc akumulatora uzlādi un baro ierīci tieši no USB kabeļa. Tas samazina siltumu un ļauj izvairīties no papildu uzlādes cikliem spēļu vai navigācijas laikā. Vispirms pievienojiet lādētāju un pirms atvienošanas izslēdziet to, ja vēlaties, lai akumulators atkal tiktu uzlādēts.</string>
+    <string name="bypass_charge_not_supported">Šis kodols neatklāj smart_chg mezglu, tāpēc apiešanas uzlāde nav pieejama.</string>
+    <string name="bypass_charge_failed">Neizdevās piemērot apvedceļa uzlādi</string>
+    <string name="bypass_tile_not_supported">Nav atbalstīts</string>
     <string name="touch_boost_title">Pieskāriena pastiprināšana</string>
     <string name="touch_boost_summary">Ātrāka skāriena reakcija</string>
     <string name="touch_boost_description">Palielina skārienvadības pults aptaujas ātrumu, samazinot pieskaršanās, lai atbildētu latentumu. Aktīvās lietošanas laikā var nedaudz palielināt enerģijas patēriņu.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Skaļruņu kalibrēšana</string>
     <string name="speaker_calibration_summary">CIT skaļruņu paškalibrācijas tests</string>
     <string name="speaker_calibration_not_found">Skaļruņu kalibrēšana nav pieejama</string>
+    <string name="gpu_profiles_category">GPU profils</string>
+    <string name="gpu_profile_standard">Standarta</string>
+    <string name="gpu_profile_game">Spēle</string>
+    <string name="cpu_minimum_label">Minimums</string>
+    <string name="cpu_maximum_label">Maksimums</string>
+    <string name="gpu_thermal_title">Ignorēt termisko ierobežojumu</string>
+    <string name="gpu_thermal_summary">Vairāk siltuma. Atjaunots pie 45 °C akumulatora vai pēc pārstartēšanas</string>
+    <string name="gpu_thermal_restored">Akumulators ir karsts, GPU termiskais ierobežojums ir atjaunots</string>
 </resources>

@@ -37,3 +37,10 @@ allow parts_app hal_fingerprint_service:service_manager find;
 # Xiaomi fingerprint properties
 get_prop(parts_app, vendor_fingerprint_prop)
 
+# GPU limits (MediaTek GED)
+allow parts_app sysfs_ged:dir search;
+allow parts_app sysfs_ged:file rw_file_perms;
+
+# GPU thermal limiter switch
+allow parts_app proc_gpufreqv2:dir search;
+allow parts_app proc_gpufreqv2:file rw_file_perms;

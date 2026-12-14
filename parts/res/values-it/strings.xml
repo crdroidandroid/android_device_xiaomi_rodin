@@ -205,4 +205,26 @@
     <string name="speaker_calibration_title">Calibrazione altoparlanti</string>
     <string name="speaker_calibration_summary">Test CIT di autocalibrazione degli altoparlanti</string>
     <string name="speaker_calibration_not_found">Calibrazione altoparlanti non disponibile</string>
+    <string name="cpu_governors_category">Governor della CPU</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">Controllo GPU</string>
+    <string name="gpu_control_summary">Limiti di frequenza</string>
+    <string name="bypass_charge_title">Ricarica bypass</string>
+    <string name="bypass_charge_summary">Alimenta il dispositivo direttamente dal caricatore</string>
+    <string name="bypass_charge_status_on">Attiva: alimentazione diretta dal caricatore</string>
+    <string name="bypass_charge_status_off">Non attiva: ricarica normale</string>
+    <string name="bypass_charge_status_on_short">Attiva</string>
+    <string name="bypass_charge_status_off_short">Disattivata</string>
+    <string name="bypass_charge_description">Interrompe la ricarica della batteria e alimenta il dispositivo direttamente dal cavo USB. Riduce il calore ed evita cicli di ricarica aggiuntivi durante il gioco o la navigazione. Collega prima un caricatore e disattiva la funzione prima di scollegarlo se vuoi che la batteria riprenda a caricarsi.</string>
+    <string name="bypass_charge_not_supported">Questo kernel non espone il nodo smart_chg, quindi la ricarica bypass non è disponibile.</string>
+    <string name="bypass_charge_failed">Impossibile applicare la ricarica bypass</string>
+    <string name="bypass_tile_not_supported">Non supportata</string>
+    <string name="gpu_profiles_category">Profilo GPU</string>
+    <string name="gpu_profile_standard">Standard</string>
+    <string name="gpu_profile_game">Gioco</string>
+    <string name="cpu_minimum_label">Minimo</string>
+    <string name="cpu_maximum_label">Massimo</string>
+    <string name="gpu_thermal_title">Ignora limite termico</string>
+    <string name="gpu_thermal_summary">Più calore. Ripristinato a 45 °C della batteria o al riavvio</string>
+    <string name="gpu_thermal_restored">Batteria calda, limite termico della GPU ripristinato</string>
 </resources>

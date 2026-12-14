@@ -20,6 +20,7 @@ import androidx.navigation.compose.rememberNavController
 import com.xiaomi.settings.battery.BatteryStatusScreen
 import com.xiaomi.settings.battery.BypassChargeScreen
 import com.xiaomi.settings.cpu.CpuControlScreen
+import com.xiaomi.settings.cpu.GpuControlScreen
 import com.xiaomi.settings.display.DisplayColoursScreen
 import com.xiaomi.settings.display.ScreenResolutionScreen
 import com.xiaomi.settings.monitor.MemoryMonitorScreen
@@ -69,6 +70,7 @@ private fun PartsNavHost() {
                 onNavigateToDisplay     = { nav.navigate("displayColours") },
                 onNavigateToResolution  = { nav.navigate("screenResolution") },
                 onNavigateToCpu         = { nav.navigate("cpuControl") },
+                onNavigateToGpu         = { nav.navigate("gpuControl") },
                 onNavigateToBattery     = { nav.navigate("batteryStatus") },
                 onNavigateToBypass      = { nav.navigate("bypassCharge") },
                 onNavigateToMemory      = { nav.navigate("memory") },
@@ -79,6 +81,7 @@ private fun PartsNavHost() {
         composable("displayColours")    { DisplayColoursScreen { nav.popBackStack() } }
         composable("screenResolution")  { ScreenResolutionScreen { nav.popBackStack() } }
         composable("cpuControl")        { CpuControlScreen { nav.popBackStack() } }
+        composable("gpuControl")        { GpuControlScreen { nav.popBackStack() } }
         composable("batteryStatus")     { BatteryStatusScreen { nav.popBackStack() } }
         composable("bypassCharge")      { BypassChargeScreen { nav.popBackStack() } }
         composable("memory")            { MemoryMonitorScreen { nav.popBackStack() } }

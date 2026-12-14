@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Højt strømforbrug</string>
     <string name="cpu_extreme_warning">Ekstrem tilstand genererer betydeligt mere varme og batteridræning. Termisk drosling er aldrig deaktiveret.</string>
     <string name="cpu_frequencies_category">Manuelle frekvensgrænser</string>
+    <string name="cpu_governors_category">CPU regulator</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU kontrol</string>
+    <string name="gpu_control_summary">Frekvensgrænser</string>
     <string name="cpu_cores_category">CPU-kerner</string>
     <string name="cpu_efficiency_cluster">Effektivitetsklynge</string>
     <string name="cpu_performance_cluster">Ydelsesklynge</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Gaming (tungt)</string>
     <string name="thermal_gaming_competitive">Spil (konkurrencedygtig)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Bypass opladning</string>
+    <string name="bypass_charge_summary">Strøm til enheden direkte fra opladeren</string>
+    <string name="bypass_charge_status_on">Aktiv: kører direkte fra opladeren</string>
+    <string name="bypass_charge_status_off">Inaktiv: oplader normalt</string>
+    <string name="bypass_charge_status_on_short">På</string>
+    <string name="bypass_charge_status_off_short">Slukket</string>
+    <string name="bypass_charge_description">Stopper opladningen af ​​batteriet og forsyner enheden direkte fra USB-kablet. Dette reducerer varmen og undgår ekstra opladningscyklusser, mens du spiller eller navigerer. Tilslut først en oplader, og sluk den, før du tager stikket ud, hvis du vil have batteriet til at oplade igen.</string>
+    <string name="bypass_charge_not_supported">Denne kerne afslører ikke smart_chg-knuden, så bypass-opladning er ikke tilgængelig.</string>
+    <string name="bypass_charge_failed">Bypass-opladning kunne ikke anvendes</string>
+    <string name="bypass_tile_not_supported">Ikke understøttet</string>
     <string name="touch_boost_title">Touch boost</string>
     <string name="touch_boost_summary">Hurtigere berøringsrespons</string>
     <string name="touch_boost_description">Hæver berøringscontrollerens pollinghastighed, hvilket reducerer ventetiden for tryk-til-svar. Kan øge strømforbruget en smule under aktiv brug.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Højttalerkalibrering</string>
     <string name="speaker_calibration_summary">CIT højttaler selvkalibreringstest</string>
     <string name="speaker_calibration_not_found">Højttalerkalibrering ikke tilgængelig</string>
+    <string name="gpu_profiles_category">GPU profil</string>
+    <string name="gpu_profile_standard">Standard</string>
+    <string name="gpu_profile_game">Spil</string>
+    <string name="cpu_minimum_label">Minimum</string>
+    <string name="cpu_maximum_label">Maksimum</string>
+    <string name="gpu_thermal_title">Ignorer termisk grænse</string>
+    <string name="gpu_thermal_summary">Mere varme. Gendannet ved 45 °C batteri eller efter genstart</string>
+    <string name="gpu_thermal_restored">Varmt batteri, GPU\'s termiske grænse gendannet</string>
 </resources>

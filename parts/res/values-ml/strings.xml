@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">ഉയർന്ന പവർ ഉപയോഗം</string>
     <string name="cpu_extreme_warning">എക്‌സ്ട്രീം മോഡ് ഗണ്യമായി കൂടുതൽ ചൂടും ബാറ്ററി ചോർച്ചയും സൃഷ്ടിക്കുന്നു. തെർമൽ ത്രോട്ടിംഗ് ഒരിക്കലും പ്രവർത്തനരഹിതമാക്കിയിട്ടില്ല.</string>
     <string name="cpu_frequencies_category">മാനുവൽ ഫ്രീക്വൻസി പരിധികൾ</string>
+    <string name="cpu_governors_category">സിപിയു ഗവർണർ</string>
+    <string name="gpu_category">ജിപിയു</string>
+    <string name="gpu_control_title">ജിപിയു നിയന്ത്രണം</string>
+    <string name="gpu_control_summary">ആവൃത്തി പരിധികൾ</string>
     <string name="cpu_cores_category">സിപിയു കോറുകൾ</string>
     <string name="cpu_efficiency_cluster">കാര്യക്ഷമത ക്ലസ്റ്റർ</string>
     <string name="cpu_performance_cluster">പ്രകടന ക്ലസ്റ്റർ</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">ഗെയിമിംഗ് (ഹെവി)</string>
     <string name="thermal_gaming_competitive">ഗെയിമിംഗ് (മത്സരം)</string>
     <string name="thermal_yuanshen">യുവാൻഷെൻ</string>
+    <string name="bypass_charge_title">ബൈപാസ് ചാർജിംഗ്</string>
+    <string name="bypass_charge_summary">ചാർജറിൽ നിന്ന് നേരിട്ട് ഉപകരണം പവർ ചെയ്യുക</string>
+    <string name="bypass_charge_status_on">സജീവം: ചാർജറിൽ നിന്ന് നേരിട്ട് പ്രവർത്തിക്കുന്നു</string>
+    <string name="bypass_charge_status_off">നിഷ്ക്രിയം: സാധാരണ ചാർജ്ജുചെയ്യുന്നു</string>
+    <string name="bypass_charge_status_on_short">ഓൺ</string>
+    <string name="bypass_charge_status_off_short">ഓഫ്</string>
+    <string name="bypass_charge_description">ബാറ്ററി ചാർജ് ചെയ്യുന്നത് നിർത്തുകയും USB കേബിളിൽ നിന്ന് നേരിട്ട് ഉപകരണത്തെ പവർ ചെയ്യുകയും ചെയ്യുന്നു. ഇത് ചൂട് കുറയ്ക്കുകയും ഗെയിമിംഗ് അല്ലെങ്കിൽ നാവിഗേറ്റ് ചെയ്യുമ്പോൾ അധിക ചാർജ് സൈക്കിളുകൾ ഒഴിവാക്കുകയും ചെയ്യുന്നു. ആദ്യം ഒരു ചാർജർ പ്ലഗ് ഇൻ ചെയ്യുക, ബാറ്ററി വീണ്ടും ചാർജ് ചെയ്യണമെങ്കിൽ അൺപ്ലഗ് ചെയ്യുന്നതിന് മുമ്പ് അത് ഓഫ് ചെയ്യുക.</string>
+    <string name="bypass_charge_not_supported">ഈ കേർണൽ smart_chg നോഡ് വെളിപ്പെടുത്തുന്നില്ല, അതിനാൽ ബൈപാസ് ചാർജിംഗ് ലഭ്യമല്ല.</string>
+    <string name="bypass_charge_failed">ബൈപാസ് ചാർജിംഗ് പ്രയോഗിക്കുന്നതിൽ പരാജയപ്പെട്ടു</string>
+    <string name="bypass_tile_not_supported">പിന്തുണയ്ക്കുന്നില്ല</string>
     <string name="touch_boost_title">ടച്ച് ബൂസ്റ്റ്</string>
     <string name="touch_boost_summary">വേഗതയേറിയ സ്പർശന പ്രതികരണം</string>
     <string name="touch_boost_description">ടച്ച് കൺട്രോളർ പോളിംഗ് നിരക്ക് ഉയർത്തുന്നു, ടാപ്പ്-ടു-റെസ്‌പോൺസ് ലേറ്റൻസി കുറയ്ക്കുന്നു. സജീവമായ ഉപയോഗ സമയത്ത് പവർ ഡ്രോ ചെറുതായി വർദ്ധിപ്പിക്കാം.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">സ്പീക്കർ കാലിബ്രേഷൻ</string>
     <string name="speaker_calibration_summary">CIT സ്പീക്കർ സ്വയം കാലിബ്രേഷൻ ടെസ്റ്റ്</string>
     <string name="speaker_calibration_not_found">സ്പീക്കർ കാലിബ്രേഷൻ ലഭ്യമല്ല</string>
+    <string name="gpu_profiles_category">GPU പ്രൊഫൈൽ</string>
+    <string name="gpu_profile_standard">സ്റ്റാൻഡേർഡ്</string>
+    <string name="gpu_profile_game">ഗെയിം</string>
+    <string name="cpu_minimum_label">കുറഞ്ഞത്</string>
+    <string name="cpu_maximum_label">പരമാവധി</string>
+    <string name="gpu_thermal_title">താപ പരിധി അവഗണിക്കുക</string>
+    <string name="gpu_thermal_summary">കൂടുതൽ ചൂട്. 45 °C ബാറ്ററിയിലോ റീബൂട്ടിന് ശേഷമോ പുനഃസ്ഥാപിച്ചു</string>
+    <string name="gpu_thermal_restored">ബാറ്ററി ചൂട്, GPU താപ പരിധി പുനഃസ്ഥാപിച്ചു</string>
 </resources>

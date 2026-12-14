@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">زیادہ طاقت کا استعمال</string>
     <string name="cpu_extreme_warning">ایکسٹریم موڈ کافی زیادہ گرمی اور بیٹری کی نکاسی پیدا کرتا ہے۔ تھرمل تھروٹلنگ کبھی بھی غیر فعال نہیں ہوتی۔</string>
     <string name="cpu_frequencies_category">دستی فریکوئنسی کی حدود</string>
+    <string name="cpu_governors_category">CPU گورنر</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU کنٹرول</string>
+    <string name="gpu_control_summary">فریکوئنسی کی حدود</string>
     <string name="cpu_cores_category">CPU کور</string>
     <string name="cpu_efficiency_cluster">کارکردگی کا کلسٹر</string>
     <string name="cpu_performance_cluster">پرفارمنس کلسٹر</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">گیمنگ (بھاری)</string>
     <string name="thermal_gaming_competitive">گیمنگ (مسابقتی)</string>
     <string name="thermal_yuanshen">یوانشین</string>
+    <string name="bypass_charge_title">بائی پاس چارجنگ</string>
+    <string name="bypass_charge_summary">آلے کو براہ راست چارجر سے بجلی دیں</string>
+    <string name="bypass_charge_status_on">فعال: براہ راست چارجر سے چل رہا ہے</string>
+    <string name="bypass_charge_status_off">غیر فعال: معمول کی چارجنگ</string>
+    <string name="bypass_charge_status_on_short">آن</string>
+    <string name="bypass_charge_status_off_short">آف</string>
+    <string name="bypass_charge_description">بیٹری چارج کرنا روکتا ہے اور آلے کو براہ راست USB کیبل سے بجلی دیتا ہے۔ اس سے گرمی کم ہوتی ہے اور گیمنگ یا نیویگیشن کے دوران اضافی چارج سائیکل نہیں ہوتے۔ پہلے چارجر لگائیں، اور اگر دوبارہ بیٹری چارج کرنی ہو تو نکالنے سے پہلے اسے بند کریں۔</string>
+    <string name="bypass_charge_not_supported">یہ کرنل smart_chg نوڈ فراہم نہیں کرتا، اس لیے بائی پاس چارجنگ دستیاب نہیں۔</string>
+    <string name="bypass_charge_failed">بائی پاس چارجنگ لاگو نہ ہو سکی</string>
+    <string name="bypass_tile_not_supported">تعاون یافتہ نہیں</string>
     <string name="touch_boost_title">ٹچ بوسٹ</string>
     <string name="touch_boost_summary">تیز تر ٹچ رسپانس</string>
     <string name="touch_boost_description">ٹچ کنٹرولر پولنگ کی شرح کو بڑھاتا ہے، تھپتھپانے سے جواب میں تاخیر کو کم کرتا ہے۔ فعال استعمال کے دوران پاور ڈرا میں قدرے اضافہ ہو سکتا ہے۔</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">اسپیکر کیلیبریشن</string>
     <string name="speaker_calibration_summary">CIT اسپیکر سیلف انشانکن ٹیسٹ</string>
     <string name="speaker_calibration_not_found">اسپیکر کیلیبریشن دستیاب نہیں ہے۔</string>
+    <string name="gpu_profiles_category">GPU پروفائل</string>
+    <string name="gpu_profile_standard">معیاری</string>
+    <string name="gpu_profile_game">گیم</string>
+    <string name="cpu_minimum_label">کم از کم</string>
+    <string name="cpu_maximum_label">زیادہ سے زیادہ</string>
+    <string name="gpu_thermal_title">تھرمل حد نظر انداز کریں</string>
+    <string name="gpu_thermal_summary">زیادہ گرمی۔ بیٹری 45 °C پر یا ری بوٹ کے بعد بحال</string>
+    <string name="gpu_thermal_restored">بیٹری گرم ہے، GPU تھرمل حد بحال کر دی گئی</string>
 </resources>
