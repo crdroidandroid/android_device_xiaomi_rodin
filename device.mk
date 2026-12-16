@@ -237,7 +237,9 @@ PRODUCT_PACKAGES += \
     init.pstore_blk.sh
 
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/init/init.recovery.mt6899.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.mt6899.rc
+    $(LOCAL_PATH)/init/init.recovery.mt6899.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.mt6899.rc \
+    vendor/xiaomi/rodin/proprietary/odm/firmware/goodix_cfg_group_rodin.bin:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/vendor/firmware/goodix_cfg_group_rodin.bin \
+    vendor/xiaomi/rodin/proprietary/odm/firmware/goodix_firmware_rodin.bin:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/vendor/firmware/goodix_firmware_rodin.bin
 
 # Keymint
 PRODUCT_PACKAGES += \
