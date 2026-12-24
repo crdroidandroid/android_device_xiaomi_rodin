@@ -76,6 +76,7 @@ PRODUCT_PACKAGES += \
     libextensioneffect
 
 PRODUCT_PACKAGES += \
+    android.hardware.audio.parameter_parser.service.mediatek \
     MtkInCallService \
     LunarisDolby
 
@@ -101,8 +102,6 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.software.midi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.midi.xml
 
 $(call soong_config_set_bool,android_hardware_audio,skip_speaker_layout_channel_mask_field,true)
-# Legacy MediaTek audio parameter compatibility
-$(call soong_config_set_bool,libaudiohal_legacy_raw,mtk_legacy_raw_vendor_parameters,true)
 
 # Bluetooth
 PRODUCT_PACKAGES += \
