@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Defnydd pŵer uchel</string>
     <string name="cpu_extreme_warning">Mae modd eithafol yn cynhyrchu llawer mwy o wres a draen batri. Nid yw sbardun thermol byth yn anabl.</string>
     <string name="cpu_frequencies_category">Terfynau amlder â llaw</string>
+    <string name="cpu_governors_category">Llywodraethwr CPU</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">Rheoli GPU</string>
+    <string name="gpu_control_summary">Terfynau amledd</string>
     <string name="cpu_cores_category">creiddiau CPU</string>
     <string name="cpu_efficiency_cluster">Clwstwr effeithlonrwydd</string>
     <string name="cpu_performance_cluster">Clwstwr perfformiad</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Hapchwarae (trwm)</string>
     <string name="thermal_gaming_competitive">Hapchwarae (cystadleuol)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Gwefru osgoi</string>
+    <string name="bypass_charge_summary">Pweru’r ddyfais yn uniongyrchol o’r gwefrydd</string>
+    <string name="bypass_charge_status_on">Ymlaen: yn rhedeg yn uniongyrchol o’r gwefrydd</string>
+    <string name="bypass_charge_status_off">Wedi diffodd: yn gwefru fel arfer</string>
+    <string name="bypass_charge_status_on_short">Ymlaen</string>
+    <string name="bypass_charge_status_off_short">I ffwrdd</string>
+    <string name="bypass_charge_description">Yn atal gwefru’r batri ac yn pweru’r ddyfais yn uniongyrchol o’r cebl USB. Mae hyn yn lleihau gwres ac yn osgoi cylchoedd gwefru ychwanegol wrth chwarae gemau neu lywio. Plygiwch wefrydd i mewn yn gyntaf, a diffoddwch hyn cyn datgysylltu os ydych am i’r batri wefru eto.</string>
+    <string name="bypass_charge_not_supported">Nid yw’r cnewyllyn hwn yn darparu’r nod smart_chg, felly nid yw gwefru osgoi ar gael.</string>
+    <string name="bypass_charge_failed">Methwyd â gweithredu gwefru osgoi</string>
+    <string name="bypass_tile_not_supported">Heb ei gynnal</string>
     <string name="touch_boost_title">Hwb cyffwrdd</string>
     <string name="touch_boost_summary">Ymateb cyffwrdd cyflymach</string>
     <string name="touch_boost_description">Yn codi cyfradd pleidleisio\'r rheolydd cyffwrdd, gan leihau hwyrni tap-i-ymateb. Gall gynyddu tynnu pŵer ychydig yn ystod defnydd gweithredol.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Graddnodi siaradwr</string>
     <string name="speaker_calibration_summary">Prawf hunan-raddnodi siaradwr CIT</string>
     <string name="speaker_calibration_not_found">Nid yw graddnodi\'r siaradwr ar gael</string>
+    <string name="gpu_profiles_category">Proffil GPU</string>
+    <string name="gpu_profile_standard">Safonol</string>
+    <string name="gpu_profile_game">Gêm</string>
+    <string name="cpu_minimum_label">Isafswm</string>
+    <string name="cpu_maximum_label">Uchafswm</string>
+    <string name="gpu_thermal_title">Anwybyddu’r terfyn thermol</string>
+    <string name="gpu_thermal_summary">Mwy o wres. Adferir ar 45 °C y batri neu ar ôl ailgychwyn</string>
+    <string name="gpu_thermal_restored">Batri’n boeth, adferwyd terfyn thermol y GPU</string>
 </resources>

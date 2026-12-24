@@ -10,3 +10,6 @@ ro.product.marketname=Poco X7 Pro
 
 # Memtag
 persist.arm64.memtag.default=off
+
+# Power HAL CPU boosts, turned off by XiaomiParts in Custom CPU mode
+sys.parts.cpu_boost=true

@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">उच्च शक्ति प्रयोग</string>
     <string name="cpu_extreme_warning">चरम मोडले धेरै तातो र ब्याट्री निकास उत्पन्न गर्छ। थर्मल थ्रोटलिङ कहिल्यै असक्षम हुँदैन।</string>
     <string name="cpu_frequencies_category">म्यानुअल फ्रिक्वेन्सी सीमा</string>
+    <string name="cpu_governors_category">CPU गभर्नर</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU नियन्त्रण</string>
+    <string name="gpu_control_summary">आवृत्ति सीमा</string>
     <string name="cpu_cores_category">CPU कोर</string>
     <string name="cpu_efficiency_cluster">दक्षता क्लस्टर</string>
     <string name="cpu_performance_cluster">प्रदर्शन क्लस्टर</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">गेमिङ (भारी)</string>
     <string name="thermal_gaming_competitive">गेमिङ (प्रतिस्पर्धी)</string>
     <string name="thermal_yuanshen">युआनसेन</string>
+    <string name="bypass_charge_title">बाइपास चार्ज</string>
+    <string name="bypass_charge_summary">चार्जरबाट सिधै यन्त्रलाई पावर गर्नुहोस्</string>
+    <string name="bypass_charge_status_on">सक्रिय: चार्जरबाट सीधा चलिरहेको</string>
+    <string name="bypass_charge_status_off">निष्क्रिय: सामान्य रूपमा चार्ज गर्दै</string>
+    <string name="bypass_charge_status_on_short">अन</string>
+    <string name="bypass_charge_status_off_short">बन्द</string>
+    <string name="bypass_charge_description">ब्याट्री चार्ज गर्न रोक्छ र USB केबलबाट सिधै यन्त्रलाई शक्ति दिन्छ। यसले तातो कम गर्छ र गेमिङ वा नेभिगेट गर्दा अतिरिक्त चार्ज चक्रबाट बच्न सक्छ। पहिले चार्जर प्लग इन गर्नुहोस्, र यदि तपाइँ ब्याट्री फेरि चार्ज गर्न चाहनुहुन्छ भने अनप्लग गर्नु अघि यसलाई बन्द गर्नुहोस्।</string>
+    <string name="bypass_charge_not_supported">यो कर्नेलले smart_chg नोडलाई उजागर गर्दैन, त्यसैले बाइपास चार्जिङ उपलब्ध छैन।</string>
+    <string name="bypass_charge_failed">बाइपास चार्जिङ लागू हुन सकेन</string>
+    <string name="bypass_tile_not_supported">समर्थित छैन</string>
     <string name="touch_boost_title">टच बूस्ट</string>
     <string name="touch_boost_summary">छिटो स्पर्श प्रतिक्रिया</string>
     <string name="touch_boost_description">ट्याप-टु-प्रतिक्रिया विलम्बता घटाउँदै, टच कन्ट्रोलर मतदान दर बढाउँछ। सक्रिय प्रयोगको क्रममा पावर ड्रलाई थोरै बढाउन सक्छ।</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">स्पिकर क्यालिब्रेसन</string>
     <string name="speaker_calibration_summary">CIT स्पिकर आत्म-क्यालिब्रेसन परीक्षण</string>
     <string name="speaker_calibration_not_found">स्पिकर क्यालिब्रेसन उपलब्ध छैन</string>
+    <string name="gpu_profiles_category">GPU प्रोफाइल</string>
+    <string name="gpu_profile_standard">मानक</string>
+    <string name="gpu_profile_game">खेल</string>
+    <string name="cpu_minimum_label">न्यूनतम</string>
+    <string name="cpu_maximum_label">अधिकतम</string>
+    <string name="gpu_thermal_title">थर्मल सीमा बेवास्ता गर्नुहोस्</string>
+    <string name="gpu_thermal_summary">अधिक गर्मी। 45 डिग्री सेल्सियस ब्याट्रीमा वा रिबुट पछि पुनर्स्थापित</string>
+    <string name="gpu_thermal_restored">ब्याट्री तातो, GPU थर्मल सीमा पुनर्स्थापित</string>
 </resources>

@@ -1,0 +1,2 @@
+# XiaomiParts CPU control: written by parts_app, read by the Power HAL
+system_restricted_prop(parts_cpu_prop)

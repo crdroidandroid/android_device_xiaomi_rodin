@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Duże zużycie energii</string>
     <string name="cpu_extreme_warning">Tryb ekstremalny generuje znacznie więcej ciepła i zużywa baterię. Ograniczenie termiczne nigdy nie jest wyłączone.</string>
     <string name="cpu_frequencies_category">Ręczne limity częstotliwości</string>
+    <string name="cpu_governors_category">Gubernator procesora</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">Sterowanie GPU</string>
+    <string name="gpu_control_summary">Limity częstotliwości</string>
     <string name="cpu_cores_category">Rdzenie procesora</string>
     <string name="cpu_efficiency_cluster">Klaster efektywności</string>
     <string name="cpu_performance_cluster">Klaster wydajnościowy</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Gry (ciężkie)</string>
     <string name="thermal_gaming_competitive">Gry (konkurencyjne)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Obejście ładowania</string>
+    <string name="bypass_charge_summary">Zasilaj urządzenie bezpośrednio z ładowarki</string>
+    <string name="bypass_charge_status_on">Aktywny: działa bezpośrednio z ładowarki</string>
+    <string name="bypass_charge_status_off">Nieaktywny: ładowanie normalne</string>
+    <string name="bypass_charge_status_on_short">NA</string>
+    <string name="bypass_charge_status_off_short">Wyłączony</string>
+    <string name="bypass_charge_description">Przerywa ładowanie baterii i zasila urządzenie bezpośrednio z kabla USB. Zmniejsza to wydzielanie ciepła i pozwala uniknąć dodatkowych cykli ładowania podczas grania lub nawigacji. Najpierw podłącz ładowarkę i wyłącz ją przed odłączeniem, jeśli chcesz, aby akumulator ponownie się naładował.</string>
+    <string name="bypass_charge_not_supported">To jądro nie udostępnia węzła smart_chg, więc ładowanie obejściowe nie jest dostępne.</string>
+    <string name="bypass_charge_failed">Nie udało się zastosować ładowania obejściowego</string>
+    <string name="bypass_tile_not_supported">Nieobsługiwane</string>
     <string name="touch_boost_title">Wzmocnienie dotyku</string>
     <string name="touch_boost_summary">Szybsza reakcja na dotyk</string>
     <string name="touch_boost_description">Zwiększa częstotliwość odpytywania kontrolera dotykowego, zmniejszając opóźnienia w odpowiedzi na dotknięcie. Może nieznacznie zwiększyć pobór mocy podczas aktywnego użytkowania.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Kalibracja głośników</string>
     <string name="speaker_calibration_summary">Test samokalibracji głośników CIT</string>
     <string name="speaker_calibration_not_found">Kalibracja głośników nie jest dostępna</string>
+    <string name="gpu_profiles_category">Profil GPU</string>
+    <string name="gpu_profile_standard">Standard</string>
+    <string name="gpu_profile_game">Gra</string>
+    <string name="cpu_minimum_label">Minimum</string>
+    <string name="cpu_maximum_label">Maksymalny</string>
+    <string name="gpu_thermal_title">Zignoruj ​​ograniczenie termiczne</string>
+    <string name="gpu_thermal_summary">Więcej ciepła. Przywrócono przy 45 °C akumulatora lub po ponownym uruchomieniu</string>
+    <string name="gpu_thermal_restored">Bateria gorąca, przywrócono limit temperatury GPU</string>
 </resources>

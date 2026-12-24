@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Բարձր էներգիայի օգտագործում</string>
     <string name="cpu_extreme_warning">Էքստրեմալ ռեժիմը զգալիորեն ավելի շատ ջերմություն և մարտկոցի սպառում է առաջացնում: Ջերմային շնչափողը երբեք անջատված չէ:</string>
     <string name="cpu_frequencies_category">Ձեռքով հաճախականության սահմանափակումներ</string>
+    <string name="cpu_governors_category">CPU-ի կառավարիչ</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU կառավարում</string>
+    <string name="gpu_control_summary">Հաճախականության սահմանները</string>
     <string name="cpu_cores_category">CPU միջուկներ</string>
     <string name="cpu_efficiency_cluster">Արդյունավետության կլաստեր</string>
     <string name="cpu_performance_cluster">Կատարման կլաստեր</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Մոլեխաղեր (ծանր)</string>
     <string name="thermal_gaming_competitive">Մոլեխաղեր (մրցակցային)</string>
     <string name="thermal_yuanshen">Յուանշեն</string>
+    <string name="bypass_charge_title">Շրջանցել լիցքավորումը</string>
+    <string name="bypass_charge_summary">Սարքը միացրեք անմիջապես լիցքավորիչից</string>
+    <string name="bypass_charge_status_on">Ակտիվ. աշխատում է անմիջապես լիցքավորիչից</string>
+    <string name="bypass_charge_status_off">Ոչ ակտիվ. նորմալ լիցքավորում</string>
+    <string name="bypass_charge_status_on_short">Միացված է</string>
+    <string name="bypass_charge_status_off_short">Անջատված</string>
+    <string name="bypass_charge_description">Դադարեցնում է մարտկոցի լիցքավորումը և սարքը սնուցում անմիջապես USB մալուխից: Սա նվազեցնում է ջերմությունը և խուսափում է լրացուցիչ լիցքավորման ցիկլերից խաղերի կամ նավիգացիայի ժամանակ: Նախ միացրեք լիցքավորիչը և անջատեք այն, եթե ցանկանում եք, որ մարտկոցը նորից լիցքավորվի:</string>
+    <string name="bypass_charge_not_supported">Այս միջուկը չի բացահայտում smart_chg հանգույցը, ուստի շրջանցման լիցքավորումը հասանելի չէ:</string>
+    <string name="bypass_charge_failed">Չհաջողվեց կիրառել շրջանցման գանձում</string>
+    <string name="bypass_tile_not_supported">Չի աջակցվում</string>
     <string name="touch_boost_title">Հպման ուժեղացում</string>
     <string name="touch_boost_summary">Ավելի արագ հպման արձագանք</string>
     <string name="touch_boost_description">Բարձրացնում է սենսորային կարգավորիչի քվեարկության արագությունը՝ նվազեցնելով հպում-արձագանքման հետաձգումը: Ակտիվ օգտագործման ընթացքում կարող է մի փոքր մեծացնել էներգիայի սպառումը:</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Բարձրախոսի չափորոշում</string>
     <string name="speaker_calibration_summary">CIT բարձրախոսի ինքնորոշման ստուգում</string>
     <string name="speaker_calibration_not_found">Բարձրախոսի չափաբերումը հասանելի չէ</string>
+    <string name="gpu_profiles_category">GPU պրոֆիլ</string>
+    <string name="gpu_profile_standard">Ստանդարտ</string>
+    <string name="gpu_profile_game">Խաղ</string>
+    <string name="cpu_minimum_label">Նվազագույնը</string>
+    <string name="cpu_maximum_label">Առավելագույնը</string>
+    <string name="gpu_thermal_title">Անտեսեք ջերմային սահմանը</string>
+    <string name="gpu_thermal_summary">Ավելի շատ ջերմություն: Վերականգնվում է 45 °C մարտկոցով կամ վերագործարկումից հետո</string>
+    <string name="gpu_thermal_restored">Մարտկոցը տաք է, GPU-ի ջերմային սահմանը վերականգնված է</string>
 </resources>

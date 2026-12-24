@@ -447,18 +447,21 @@
     {
       "PowerHint": "LAUNCH",
       "Node": "CPUEfficiencyClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 0,
       "Value": "1600000"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "CPUSuperClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 0,
       "Value": "2200000"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "CPUUltraClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 0,
       "Value": "2200000"
     },
@@ -513,12 +516,14 @@
     {
       "PowerHint": "AUDIO_STREAMING_LOW_LATENCY",
       "Node": "CPUEfficiencyClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 0,
       "Value": "700000"
     },
     {
       "PowerHint": "AUDIO_STREAMING_LOW_LATENCY",
       "Node": "CPUSuperClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 0,
       "Value": "700000"
     },
@@ -543,18 +548,21 @@
     {
       "PowerHint": "GAME_LOADING",
       "Node": "CPUEfficiencyClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 0,
       "Value": "1800000"
     },
     {
       "PowerHint": "GAME_LOADING",
       "Node": "CPUSuperClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 0,
       "Value": "2400000"
     },
     {
       "PowerHint": "GAME_LOADING",
       "Node": "CPUUltraClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 0,
       "Value": "2600000"
     },
@@ -585,24 +593,28 @@
     {
       "PowerHint": "INTERACTION",
       "Node": "CPUSuperClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 0,
       "Value": "700000"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "CPUUltraClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 0,
       "Value": "1000000"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "CPUSuperClusterMaxFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 0,
       "Value": "2400000"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "CPUUltraClusterMaxFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 0,
       "Value": "2600000"
     },
@@ -627,20 +639,23 @@
     {
       "PowerHint": "EXPENSIVE_RENDERING",
       "Node": "CPUEfficiencyClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 0,
-      "Value": "1800000"
+      "Value": "1400000"
     },
     {
       "PowerHint": "EXPENSIVE_RENDERING",
       "Node": "CPUSuperClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 0,
-      "Value": "2000000"
+      "Value": "1800000"
     },
     {
       "PowerHint": "EXPENSIVE_RENDERING",
       "Node": "CPUUltraClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 0,
-      "Value": "1800000"
+      "Value": "1400000"
     },
     {
       "PowerHint": "EXPENSIVE_RENDERING",
@@ -673,18 +688,21 @@
     {
       "PowerHint": "GAME",
       "Node": "CPUEfficiencyClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 0,
       "Value": "1300000"
     },
     {
       "PowerHint": "GAME",
       "Node": "CPUSuperClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 0,
       "Value": "2100000"
     },
     {
       "PowerHint": "GAME",
       "Node": "CPUUltraClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 0,
       "Value": "2300000"
     },
@@ -781,12 +799,14 @@
     {
       "PowerHint": "CAMERA_LAUNCH",
       "Node": "CPUUltraClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 1000,
       "Value": "2200000"
     },
     {
       "PowerHint": "CAMERA_LAUNCH",
       "Node": "CPUSuperClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 1000,
       "Value": "1800000"
     },
@@ -817,18 +837,21 @@
     {
       "PowerHint": "DISPLAY_INACTIVE",
       "Node": "CPUEfficiencyClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 0,
       "Value": "500000"
     },
     {
       "PowerHint": "DISPLAY_INACTIVE",
       "Node": "CPUSuperClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 0,
       "Value": "400000"
     },
     {
       "PowerHint": "DISPLAY_INACTIVE",
       "Node": "CPUUltraClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 0,
       "Value": "1000000"
     },
@@ -841,18 +864,21 @@
     {
       "PowerHint": "DISPLAY_CHANGE",
       "Node": "CPUUltraClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 2000,
       "Value": "2400000"
     },
     {
       "PowerHint": "DISPLAY_CHANGE",
       "Node": "CPUSuperClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 2000,
       "Value": "2200000"
     },
     {
       "PowerHint": "DISPLAY_CHANGE",
       "Node": "CPUEfficiencyClusterMinFreq",
+      "EnableProperty": "sys.parts.cpu_boost",
       "Duration": 2000,
       "Value": "1500000"
     },

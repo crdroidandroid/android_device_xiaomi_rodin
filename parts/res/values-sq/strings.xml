@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Përdorim i lartë i energjisë</string>
     <string name="cpu_extreme_warning">Modaliteti ekstrem gjeneron shumë më shumë nxehtësi dhe shkarkim të baterisë. Mbyllja termike nuk çaktivizohet kurrë.</string>
     <string name="cpu_frequencies_category">Kufijtë manualë të frekuencës</string>
+    <string name="cpu_governors_category">Guvernatori i CPU-së</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">Kontrolli i GPU-së</string>
+    <string name="gpu_control_summary">Kufijtë e frekuencës</string>
     <string name="cpu_cores_category">bërthamat e procesorit</string>
     <string name="cpu_efficiency_cluster">Grupimi i efikasitetit</string>
     <string name="cpu_performance_cluster">Klasteri i performancës</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Lojëra (të rënda)</string>
     <string name="thermal_gaming_competitive">Lojëra (konkurruese)</string>
     <string name="thermal_yuanshen">Juanshen</string>
+    <string name="bypass_charge_title">Ngarkimi i anashkalimit</string>
+    <string name="bypass_charge_summary">Fuqia pajisjen direkt nga karikuesi</string>
+    <string name="bypass_charge_status_on">Aktiv: funksionon drejtpërdrejt nga karikuesi</string>
+    <string name="bypass_charge_status_off">Joaktiv: po karikohet normalisht</string>
+    <string name="bypass_charge_status_on_short">Aktiv</string>
+    <string name="bypass_charge_status_off_short">Joaktiv</string>
+    <string name="bypass_charge_description">Ndalon karikimin e baterisë dhe fuqizon pajisjen direkt nga kablloja USB. Kjo redukton nxehtësinë dhe shmang ciklet shtesë të karikimit gjatë lojës ose lundrimit. Futni fillimisht një karikues dhe fikeni përpara se ta shkëputni nëse dëshironi që bateria të karikohet përsëri.</string>
+    <string name="bypass_charge_not_supported">Ky kernel nuk ekspozon nyjen smart_chg, kështu që tarifimi i anashkalimit nuk është i disponueshëm.</string>
+    <string name="bypass_charge_failed">Nuk u zbatua tarifimi i anashkalimit</string>
+    <string name="bypass_tile_not_supported">Nuk mbështetet</string>
     <string name="touch_boost_title">Nxitja e prekjes</string>
     <string name="touch_boost_summary">Përgjigje më e shpejtë me prekje</string>
     <string name="touch_boost_description">Rrit shkallën e sondazhit të kontrolluesit me prekje, duke reduktuar vonesën nga prekja në përgjigje. Mund të rrisë pak fuqinë gjatë përdorimit aktiv.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Kalibrimi i altoparlantëve</string>
     <string name="speaker_calibration_summary">Testi i vetëkalibrimit të altoparlantëve CIT</string>
     <string name="speaker_calibration_not_found">Kalibrimi i altoparlantit nuk ofrohet</string>
+    <string name="gpu_profiles_category">Profili GPU</string>
+    <string name="gpu_profile_standard">Standard</string>
+    <string name="gpu_profile_game">Lojë</string>
+    <string name="cpu_minimum_label">Minimumi</string>
+    <string name="cpu_maximum_label">Maksimumi</string>
+    <string name="gpu_thermal_title">Injoroni kufirin termik</string>
+    <string name="gpu_thermal_summary">Më shumë nxehtësi. Rivendos në baterinë 45 °C ose pas rindezjes</string>
+    <string name="gpu_thermal_restored">Bateria është e nxehtë, kufiri termik i GPU-së është restauruar</string>
 </resources>

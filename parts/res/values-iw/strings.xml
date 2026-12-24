@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">צריכת חשמל גבוהה</string>
     <string name="cpu_extreme_warning">מצב אקסטרים מייצר הרבה יותר חום וריקון סוללה. מצערת תרמית לעולם אינה מושבתת.</string>
     <string name="cpu_frequencies_category">מגבלות תדר ידניות</string>
+    <string name="cpu_governors_category">מושל מעבד</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">בקרת GPU</string>
+    <string name="gpu_control_summary">מגבלות תדירות</string>
     <string name="cpu_cores_category">ליבות מעבד</string>
     <string name="cpu_efficiency_cluster">אשכול יעילות</string>
     <string name="cpu_performance_cluster">אשכול ביצועים</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">משחקים (כבדים)</string>
     <string name="thermal_gaming_competitive">משחקים (תחרותיים)</string>
     <string name="thermal_yuanshen">יואנשן</string>
+    <string name="bypass_charge_title">עוקף טעינה</string>
+    <string name="bypass_charge_summary">הפעל את המכשיר ישירות מהמטען</string>
+    <string name="bypass_charge_status_on">פעיל: פועל ישירות מהמטען</string>
+    <string name="bypass_charge_status_off">לא פעיל: טעינה רגילה</string>
+    <string name="bypass_charge_status_on_short">עַל</string>
+    <string name="bypass_charge_status_off_short">כבוי</string>
+    <string name="bypass_charge_description">מפסיק את טעינת הסוללה ומפעיל את המכשיר ישירות מכבל ה-USB. זה מפחית את החום ומונע מחזורי טעינה נוספים בזמן משחק או ניווט. חבר מטען תחילה, וכבה אותו לפני הניתוק אם אתה רוצה שהסוללה תיטען שוב.</string>
+    <string name="bypass_charge_not_supported">ליבה זו אינה חושפת את הצומת smart_chg, כך שטעינה עוקפת אינה זמינה.</string>
+    <string name="bypass_charge_failed">טעינה עוקפת נכשלה</string>
+    <string name="bypass_tile_not_supported">לא נתמך</string>
     <string name="touch_boost_title">הגברת מגע</string>
     <string name="touch_boost_summary">תגובה מהירה יותר למגע</string>
     <string name="touch_boost_description">מעלה את קצב התשאול של בקר המגע, ומפחית את זמן האחזור של הקשה לתגובה. עשוי להגביר מעט את צריכת החשמל במהלך שימוש פעיל.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">כיול רמקול</string>
     <string name="speaker_calibration_summary">בדיקת כיול עצמי של רמקולים CIT</string>
     <string name="speaker_calibration_not_found">כיול רמקול אינו זמין</string>
+    <string name="gpu_profiles_category">פרופיל GPU</string>
+    <string name="gpu_profile_standard">תֶקֶן</string>
+    <string name="gpu_profile_game">מִשְׂחָק</string>
+    <string name="cpu_minimum_label">מִינִימוּם</string>
+    <string name="cpu_maximum_label">מַקסִימוּם</string>
+    <string name="gpu_thermal_title">התעלם ממגבלה תרמית</string>
+    <string name="gpu_thermal_summary">עוד חום. שוחזר בסוללה של 45 מעלות צלזיוס או לאחר אתחול מחדש</string>
+    <string name="gpu_thermal_restored">סוללה חמה, מגבלה תרמית של GPU שוחזרה</string>
 </resources>

@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Velika poraba energije</string>
     <string name="cpu_extreme_warning">Ekstremni način ustvarja znatno več toplote in izprazni baterijo. Toplotno dušenje ni nikoli onemogočeno.</string>
     <string name="cpu_frequencies_category">Ročne omejitve frekvence</string>
+    <string name="cpu_governors_category">CPU guverner</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">Nadzor GPU</string>
+    <string name="gpu_control_summary">Frekvenčne omejitve</string>
     <string name="cpu_cores_category">CPU jeder</string>
     <string name="cpu_efficiency_cluster">Grozd učinkovitosti</string>
     <string name="cpu_performance_cluster">Grozd uspešnosti</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Igranje (težko)</string>
     <string name="thermal_gaming_competitive">Igranje (tekmovanje)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Obvodno polnjenje</string>
+    <string name="bypass_charge_summary">Napravo napajajte neposredno iz polnilnika</string>
+    <string name="bypass_charge_status_on">Aktivno: deluje neposredno iz polnilnika</string>
+    <string name="bypass_charge_status_off">Neaktivno: normalno polnjenje</string>
+    <string name="bypass_charge_status_on_short">Vklopljeno</string>
+    <string name="bypass_charge_status_off_short">Izključeno</string>
+    <string name="bypass_charge_description">Ustavi polnjenje baterije in napaja napravo neposredno iz kabla USB. To zmanjša toploto in prepreči dodatne cikle polnjenja med igranjem iger ali navigacijo. Če želite, da se baterija znova napolni, najprej priključite polnilnik in ga izklopite, preden ga odklopite.</string>
+    <string name="bypass_charge_not_supported">To jedro ne izpostavlja vozlišča smart_chg, zato obhodno polnjenje ni na voljo.</string>
+    <string name="bypass_charge_failed">Obvoznega polnjenja ni bilo mogoče uporabiti</string>
+    <string name="bypass_tile_not_supported">Ni podprto</string>
     <string name="touch_boost_title">Povečanje na dotik</string>
     <string name="touch_boost_summary">Hitrejši odziv na dotik</string>
     <string name="touch_boost_description">Zviša stopnjo anketiranja krmilnika na dotik, kar zmanjša zakasnitev odziva od dotika. Med aktivno uporabo lahko nekoliko poveča porabo energije.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Kalibracija zvočnikov</string>
     <string name="speaker_calibration_summary">Preizkus samokalibracije zvočnikov CIT</string>
     <string name="speaker_calibration_not_found">Kalibracija zvočnikov ni na voljo</string>
+    <string name="gpu_profiles_category">GPU profil</string>
+    <string name="gpu_profile_standard">Standardno</string>
+    <string name="gpu_profile_game">Igra</string>
+    <string name="cpu_minimum_label">Najmanjša</string>
+    <string name="cpu_maximum_label">Največ</string>
+    <string name="gpu_thermal_title">Ignorirajte toplotno mejo</string>
+    <string name="gpu_thermal_summary">Več toplote. Obnovljeno pri 45 °C bateriji ali po ponovnem zagonu</string>
+    <string name="gpu_thermal_restored">Baterija je vroča, toplotna omejitev GPE je obnovljena</string>
 </resources>

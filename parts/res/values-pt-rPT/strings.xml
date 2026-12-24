@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Uso de alta potência</string>
     <string name="cpu_extreme_warning">O modo extremo gera consideravelmente mais calor e consome bateria. A aceleração térmica nunca é desativada.</string>
     <string name="cpu_frequencies_category">Limites de frequência manuais</string>
+    <string name="cpu_governors_category">Governador de CPU</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">Controle de GPU</string>
+    <string name="gpu_control_summary">Limites de frequência</string>
     <string name="cpu_cores_category">núcleos de CPU</string>
     <string name="cpu_efficiency_cluster">Cluster de eficiência</string>
     <string name="cpu_performance_cluster">Cluster de desempenho</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Jogos (pesados)</string>
     <string name="thermal_gaming_competitive">Jogos (competitivo)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Ignorar carregamento</string>
+    <string name="bypass_charge_summary">Ligue o dispositivo diretamente do carregador</string>
+    <string name="bypass_charge_status_on">Ativo: funcionando diretamente do carregador</string>
+    <string name="bypass_charge_status_off">Inativo: carregando normalmente</string>
+    <string name="bypass_charge_status_on_short">Sobre</string>
+    <string name="bypass_charge_status_off_short">Desligado</string>
+    <string name="bypass_charge_description">Pára de carregar a bateria e alimenta o dispositivo diretamente do cabo USB. Isso reduz o calor e evita ciclos de carga extras durante jogos ou navegação. Conecte um carregador primeiro e desligue-o antes de desconectar se quiser que a bateria carregue novamente.</string>
+    <string name="bypass_charge_not_supported">Este kernel não expõe o nó smart_chg, portanto, o carregamento por bypass não está disponível.</string>
+    <string name="bypass_charge_failed">A cobrança de bypass não foi aplicada</string>
+    <string name="bypass_tile_not_supported">Não compatível</string>
     <string name="touch_boost_title">Aumento de toque</string>
     <string name="touch_boost_summary">Resposta de toque mais rápida</string>
     <string name="touch_boost_description">Aumenta a taxa de pesquisa do controlador de toque, reduzindo a latência do toque para resposta. Pode aumentar ligeiramente o consumo de energia durante o uso ativo.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Calibração do alto-falante</string>
     <string name="speaker_calibration_summary">Teste de autocalibração do alto-falante CIT</string>
     <string name="speaker_calibration_not_found">Calibração do alto-falante não disponível</string>
+    <string name="gpu_profiles_category">Perfil de GPU</string>
+    <string name="gpu_profile_standard">Padrão</string>
+    <string name="gpu_profile_game">Jogo</string>
+    <string name="cpu_minimum_label">Mínimo</string>
+    <string name="cpu_maximum_label">Máximo</string>
+    <string name="gpu_thermal_title">Ignorar limite térmico</string>
+    <string name="gpu_thermal_summary">Mais calor. Restaurado a 45 °C da bateria ou após reinicialização</string>
+    <string name="gpu_thermal_restored">Bateria quente, limite térmico da GPU restaurado</string>
 </resources>

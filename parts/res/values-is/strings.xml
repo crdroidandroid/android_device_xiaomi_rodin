@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Mikil orkunotkun</string>
     <string name="cpu_extreme_warning">Extreme mode framleiðir töluvert meiri hita og rafhlöðueyðslu. Hita inngjöf er aldrei óvirk.</string>
     <string name="cpu_frequencies_category">Handvirk tíðnimörk</string>
+    <string name="cpu_governors_category">CPU stjórnandi</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU stjórn</string>
+    <string name="gpu_control_summary">Tíðnimörk</string>
     <string name="cpu_cores_category">CPU kjarna</string>
     <string name="cpu_efficiency_cluster">Skilvirkniklasi</string>
     <string name="cpu_performance_cluster">Árangursklasi</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Leikir (þungir)</string>
     <string name="thermal_gaming_competitive">Leikir (samkeppnishæf)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Framhjá hleðslu</string>
+    <string name="bypass_charge_summary">Kveiktu á tækinu beint úr hleðslutækinu</string>
+    <string name="bypass_charge_status_on">Virkur: keyrir beint úr hleðslutækinu</string>
+    <string name="bypass_charge_status_off">Óvirkt: hleðst venjulega</string>
+    <string name="bypass_charge_status_on_short">Á</string>
+    <string name="bypass_charge_status_off_short">Slökkt</string>
+    <string name="bypass_charge_description">Hættir að hlaða rafhlöðuna og knýr tækið beint úr USB snúrunni. Þetta dregur úr hita og forðast auka hleðslulotur meðan á leikjum eða siglingum stendur. Stingdu fyrst hleðslutæki í samband og slökktu á því áður en þú tekur hana úr sambandi ef þú vilt að rafhlaðan hleðst aftur.</string>
+    <string name="bypass_charge_not_supported">Þessi kjarni afhjúpar ekki smart_chg hnútinn, þannig að framhjáhleðsla er ekki tiltæk.</string>
+    <string name="bypass_charge_failed">Hjáveituhleðsla tókst ekki</string>
+    <string name="bypass_tile_not_supported">Ekki stutt</string>
     <string name="touch_boost_title">Snertiaukning</string>
     <string name="touch_boost_summary">Hraðari snertiviðbrögð</string>
     <string name="touch_boost_description">Hækkar könnunarhraða snertistjórnandans, dregur úr töfum á svari. Getur örlítið aukið orkunotkun við virka notkun.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Kvörðun hátalara</string>
     <string name="speaker_calibration_summary">CIT hátalara sjálfkvörðunarpróf</string>
     <string name="speaker_calibration_not_found">Kvörðun hátalara ekki í boði</string>
+    <string name="gpu_profiles_category">GPU prófíl</string>
+    <string name="gpu_profile_standard">Staðlað</string>
+    <string name="gpu_profile_game">Leikur</string>
+    <string name="cpu_minimum_label">Lágmark</string>
+    <string name="cpu_maximum_label">Hámark</string>
+    <string name="gpu_thermal_title">Hunsa hitamörk</string>
+    <string name="gpu_thermal_summary">Meiri hiti. Endurheimt við 45 °C rafhlöðu eða eftir endurræsingu</string>
+    <string name="gpu_thermal_restored">Rafhlaða heit, GPU hitamörk endurheimt</string>
 </resources>

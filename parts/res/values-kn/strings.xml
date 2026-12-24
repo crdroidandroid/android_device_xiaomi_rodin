@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">ಹೆಚ್ಚಿನ ವಿದ್ಯುತ್ ಬಳಕೆ</string>
     <string name="cpu_extreme_warning">ಎಕ್ಸ್ಟ್ರೀಮ್ ಮೋಡ್ ಗಣನೀಯವಾಗಿ ಹೆಚ್ಚು ಶಾಖ ಮತ್ತು ಬ್ಯಾಟರಿ ಡ್ರೈನ್ ಅನ್ನು ಉತ್ಪಾದಿಸುತ್ತದೆ. ಥರ್ಮಲ್ ಥ್ರೊಟ್ಲಿಂಗ್ ಅನ್ನು ಎಂದಿಗೂ ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿಲ್ಲ.</string>
     <string name="cpu_frequencies_category">ಹಸ್ತಚಾಲಿತ ಆವರ್ತನ ಮಿತಿಗಳು</string>
+    <string name="cpu_governors_category">CPU ಗವರ್ನರ್</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU ನಿಯಂತ್ರಣ</string>
+    <string name="gpu_control_summary">ಆವರ್ತನ ಮಿತಿಗಳು</string>
     <string name="cpu_cores_category">CPU ಕೋರ್ಗಳು</string>
     <string name="cpu_efficiency_cluster">ದಕ್ಷತೆಯ ಕ್ಲಸ್ಟರ್</string>
     <string name="cpu_performance_cluster">ಕಾರ್ಯಕ್ಷಮತೆಯ ಕ್ಲಸ್ಟರ್</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">ಗೇಮಿಂಗ್ (ಭಾರೀ)</string>
     <string name="thermal_gaming_competitive">ಗೇಮಿಂಗ್ (ಸ್ಪರ್ಧಾತ್ಮಕ)</string>
     <string name="thermal_yuanshen">ಯುವಾನ್ಶೆನ್</string>
+    <string name="bypass_charge_title">ಬೈಪಾಸ್ ಚಾರ್ಜಿಂಗ್</string>
+    <string name="bypass_charge_summary">ಚಾರ್ಜರ್‌ನಿಂದ ನೇರವಾಗಿ ಸಾಧನವನ್ನು ಪವರ್ ಮಾಡಿ</string>
+    <string name="bypass_charge_status_on">ಸಕ್ರಿಯ: ಚಾರ್ಜರ್‌ನಿಂದ ನೇರವಾಗಿ ಚಾಲನೆಯಲ್ಲಿದೆ</string>
+    <string name="bypass_charge_status_off">ನಿಷ್ಕ್ರಿಯ: ಸಾಮಾನ್ಯವಾಗಿ ಚಾರ್ಜ್ ಆಗುತ್ತಿದೆ</string>
+    <string name="bypass_charge_status_on_short">ಆನ್</string>
+    <string name="bypass_charge_status_off_short">ಆಫ್</string>
+    <string name="bypass_charge_description">ಬ್ಯಾಟರಿಯನ್ನು ಚಾರ್ಜ್ ಮಾಡುವುದನ್ನು ನಿಲ್ಲಿಸುತ್ತದೆ ಮತ್ತು USB ಕೇಬಲ್‌ನಿಂದ ನೇರವಾಗಿ ಸಾಧನವನ್ನು ಪವರ್ ಮಾಡುತ್ತದೆ. ಇದು ಶಾಖವನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ ಮತ್ತು ಗೇಮಿಂಗ್ ಅಥವಾ ನ್ಯಾವಿಗೇಟ್ ಮಾಡುವಾಗ ಹೆಚ್ಚುವರಿ ಚಾರ್ಜ್ ಸೈಕಲ್‌ಗಳನ್ನು ತಪ್ಪಿಸುತ್ತದೆ. ಮೊದಲು ಚಾರ್ಜರ್ ಅನ್ನು ಪ್ಲಗ್ ಮಾಡಿ ಮತ್ತು ಬ್ಯಾಟರಿ ಮತ್ತೆ ಚಾರ್ಜ್ ಆಗಬೇಕೆಂದು ನೀವು ಬಯಸಿದರೆ ಅದನ್ನು ಅನ್‌ಪ್ಲಗ್ ಮಾಡುವ ಮೊದಲು ಅದನ್ನು ಆಫ್ ಮಾಡಿ.</string>
+    <string name="bypass_charge_not_supported">ಈ ಕರ್ನಲ್ smart_chg ನೋಡ್ ಅನ್ನು ಬಹಿರಂಗಪಡಿಸುವುದಿಲ್ಲ, ಆದ್ದರಿಂದ ಬೈಪಾಸ್ ಚಾರ್ಜಿಂಗ್ ಲಭ್ಯವಿಲ್ಲ.</string>
+    <string name="bypass_charge_failed">ಬೈಪಾಸ್ ಚಾರ್ಜಿಂಗ್ ಅನ್ವಯಿಸಲು ವಿಫಲವಾಗಿದೆ</string>
+    <string name="bypass_tile_not_supported">ಬೆಂಬಲಿತವಾಗಿಲ್ಲ</string>
     <string name="touch_boost_title">ಟಚ್ ಬೂಸ್ಟ್</string>
     <string name="touch_boost_summary">ವೇಗವಾದ ಸ್ಪರ್ಶ ಪ್ರತಿಕ್ರಿಯೆ</string>
     <string name="touch_boost_description">ಟಚ್ ಕಂಟ್ರೋಲರ್ ಪೋಲಿಂಗ್ ದರವನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ, ಟ್ಯಾಪ್-ಟು-ರೆಸ್ಪಾನ್ಸ್ ಲೇಟೆನ್ಸಿಯನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ. ಸಕ್ರಿಯ ಬಳಕೆಯ ಸಮಯದಲ್ಲಿ ವಿದ್ಯುತ್ ಡ್ರಾವನ್ನು ಸ್ವಲ್ಪ ಹೆಚ್ಚಿಸಬಹುದು.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">ಸ್ಪೀಕರ್ ಮಾಪನಾಂಕ ನಿರ್ಣಯ</string>
     <string name="speaker_calibration_summary">CIT ಸ್ಪೀಕರ್ ಸ್ವಯಂ-ಮಾಪನಾಂಕ ನಿರ್ಣಯ ಪರೀಕ್ಷೆ</string>
     <string name="speaker_calibration_not_found">ಸ್ಪೀಕರ್ ಮಾಪನಾಂಕ ನಿರ್ಣಯ ಲಭ್ಯವಿಲ್ಲ</string>
+    <string name="gpu_profiles_category">GPU ಪ್ರೊಫೈಲ್</string>
+    <string name="gpu_profile_standard">ಪ್ರಮಾಣಿತ</string>
+    <string name="gpu_profile_game">ಆಟ</string>
+    <string name="cpu_minimum_label">ಕನಿಷ್ಠ</string>
+    <string name="cpu_maximum_label">ಗರಿಷ್ಠ</string>
+    <string name="gpu_thermal_title">ಉಷ್ಣ ಮಿತಿಯನ್ನು ನಿರ್ಲಕ್ಷಿಸಿ</string>
+    <string name="gpu_thermal_summary">ಹೆಚ್ಚು ಶಾಖ. 45 °C ಬ್ಯಾಟರಿಯಲ್ಲಿ ಅಥವಾ ರೀಬೂಟ್ ಮಾಡಿದ ನಂತರ ಮರುಸ್ಥಾಪಿಸಲಾಗಿದೆ</string>
+    <string name="gpu_thermal_restored">ಬ್ಯಾಟರಿ ಬಿಸಿಯಾಗಿದೆ, GPU ಥರ್ಮಲ್ ಮಿತಿಯನ್ನು ಮರುಸ್ಥಾಪಿಸಲಾಗಿದೆ</string>
 </resources>

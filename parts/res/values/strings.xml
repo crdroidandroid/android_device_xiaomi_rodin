@@ -39,6 +39,10 @@
     <string name="cpu_extreme_warning_title">High power use</string>
     <string name="cpu_extreme_warning">Extreme mode generates considerably more heat and battery drain. Thermal throttling is never disabled.</string>
     <string name="cpu_frequencies_category">Manual frequency limits</string>
+    <string name="cpu_governors_category">CPU governor</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU control</string>
+    <string name="gpu_control_summary">Frequency limits</string>
     <string name="cpu_cores_category">CPU cores</string>
     <string name="cpu_efficiency_cluster">Efficiency cluster</string>
     <string name="cpu_performance_cluster">Performance cluster</string>
@@ -221,4 +225,12 @@
     <string name="speaker_calibration_title">Speaker calibration</string>
     <string name="speaker_calibration_summary">CIT speaker self-calibration test</string>
     <string name="speaker_calibration_not_found">Speaker calibration not available</string>
+    <string name="gpu_profiles_category">GPU profile</string>
+    <string name="gpu_profile_standard">Standard</string>
+    <string name="gpu_profile_game">Game</string>
+    <string name="cpu_minimum_label">Minimum</string>
+    <string name="cpu_maximum_label">Maximum</string>
+    <string name="gpu_thermal_title">Ignore thermal limit</string>
+    <string name="gpu_thermal_summary">More heat. Restored at 45 °C battery or after reboot</string>
+    <string name="gpu_thermal_restored">Battery hot, GPU thermal limit restored</string>
 </resources>

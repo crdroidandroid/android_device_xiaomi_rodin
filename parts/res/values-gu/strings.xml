@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">ઉચ્ચ શક્તિનો ઉપયોગ</string>
     <string name="cpu_extreme_warning">એક્સ્ટ્રીમ મોડ નોંધપાત્ર રીતે વધુ ગરમી અને બેટરી ડ્રેઇન જનરેટ કરે છે. થર્મલ થ્રોટલિંગ ક્યારેય અક્ષમ થતું નથી.</string>
     <string name="cpu_frequencies_category">મેન્યુઅલ ફ્રીક્વન્સી મર્યાદા</string>
+    <string name="cpu_governors_category">CPU ગવર્નર</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU નિયંત્રણ</string>
+    <string name="gpu_control_summary">આવર્તન મર્યાદા</string>
     <string name="cpu_cores_category">CPU કોરો</string>
     <string name="cpu_efficiency_cluster">કાર્યક્ષમતા ક્લસ્ટર</string>
     <string name="cpu_performance_cluster">પ્રદર્શન ક્લસ્ટર</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">ગેમિંગ (ભારે)</string>
     <string name="thermal_gaming_competitive">ગેમિંગ (સ્પર્ધાત્મક)</string>
     <string name="thermal_yuanshen">યુઆનશેન</string>
+    <string name="bypass_charge_title">બાયપાસ ચાર્જિંગ</string>
+    <string name="bypass_charge_summary">ચાર્જરથી સીધા જ ઉપકરણને પાવર કરો</string>
+    <string name="bypass_charge_status_on">સક્રિય: સીધા ચાર્જરથી ચાલી રહ્યું છે</string>
+    <string name="bypass_charge_status_off">નિષ્ક્રિય: સામાન્ય રીતે ચાર્જ થઈ રહ્યું છે</string>
+    <string name="bypass_charge_status_on_short">ચાલુ</string>
+    <string name="bypass_charge_status_off_short">બંધ</string>
+    <string name="bypass_charge_description">બેટરી ચાર્જ કરવાનું બંધ કરે છે અને USB કેબલથી સીધા ઉપકરણને પાવર કરે છે. આ ગરમી ઘટાડે છે અને ગેમિંગ અથવા નેવિગેટ કરતી વખતે વધારાના ચાર્જ ચક્રને ટાળે છે. પહેલા ચાર્જરને પ્લગ ઇન કરો અને જો તમે બેટરીને ફરીથી ચાર્જ કરવા માંગતા હોવ તો તેને અનપ્લગ કરતા પહેલા બંધ કરો.</string>
+    <string name="bypass_charge_not_supported">આ કર્નલ smart_chg નોડને ઉજાગર કરતું નથી, તેથી બાયપાસ ચાર્જિંગ ઉપલબ્ધ નથી.</string>
+    <string name="bypass_charge_failed">બાયપાસ ચાર્જિંગ લાગુ કરવામાં નિષ્ફળ થયું</string>
+    <string name="bypass_tile_not_supported">આધારભૂત નથી</string>
     <string name="touch_boost_title">ટચ બૂસ્ટ</string>
     <string name="touch_boost_summary">ઝડપી સ્પર્શ પ્રતિસાદ</string>
     <string name="touch_boost_description">ટચ કંટ્રોલર મતદાન દરમાં વધારો કરે છે, ટેપ-ટુ-રિસ્પોન્સ લેટન્સી ઘટાડે છે. સક્રિય ઉપયોગ દરમિયાન પાવર ડ્રોમાં થોડો વધારો થઈ શકે છે.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">સ્પીકર કેલિબ્રેશન</string>
     <string name="speaker_calibration_summary">CIT સ્પીકર સ્વ-કેલિબ્રેશન ટેસ્ટ</string>
     <string name="speaker_calibration_not_found">સ્પીકર કેલિબ્રેશન ઉપલબ્ધ નથી</string>
+    <string name="gpu_profiles_category">GPU પ્રોફાઇલ</string>
+    <string name="gpu_profile_standard">ધોરણ</string>
+    <string name="gpu_profile_game">રમત</string>
+    <string name="cpu_minimum_label">ન્યૂનતમ</string>
+    <string name="cpu_maximum_label">મહત્તમ</string>
+    <string name="gpu_thermal_title">થર્મલ મર્યાદાને અવગણો</string>
+    <string name="gpu_thermal_summary">વધુ ગરમી. 45 °C બેટરી પર અથવા રીબૂટ પછી પુનઃસ્થાપિત</string>
+    <string name="gpu_thermal_restored">બેટરી ગરમ, GPU થર્મલ મર્યાદા પુનઃસ્થાપિત</string>
 </resources>

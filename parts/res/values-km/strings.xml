@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">ការប្រើប្រាស់ថាមពលខ្ពស់។</string>
     <string name="cpu_extreme_warning">របៀបខ្លាំងបង្កើតកំដៅ និងអស់ថ្មច្រើន។ ការបិទកម្តៅមិនដែលត្រូវបានបិទឡើយ។</string>
     <string name="cpu_frequencies_category">ដែនកំណត់ប្រេកង់ដោយដៃ</string>
+    <string name="cpu_governors_category">អភិបាល CPU</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">ការគ្រប់គ្រង GPU</string>
+    <string name="gpu_control_summary">ដែនកំណត់ប្រេកង់</string>
     <string name="cpu_cores_category">ស្នូលស៊ីភីយូ</string>
     <string name="cpu_efficiency_cluster">ចង្កោមប្រសិទ្ធភាព</string>
     <string name="cpu_performance_cluster">ចង្កោមការអនុវត្ត</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">លេងហ្គេម (ធ្ងន់)</string>
     <string name="thermal_gaming_competitive">ហ្គេម (ប្រកួតប្រជែង)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">រំលងការសាកថ្ម</string>
+    <string name="bypass_charge_summary">ផ្តល់ថាមពលដល់ឧបករណ៍ដោយផ្ទាល់ពីឆ្នាំងសាក</string>
+    <string name="bypass_charge_status_on">សកម្ម៖ ដំណើរការដោយផ្ទាល់ពីឆ្នាំងសាក</string>
+    <string name="bypass_charge_status_off">អសកម្ម៖ សាកថ្មធម្មតា។</string>
+    <string name="bypass_charge_status_on_short">បើក</string>
+    <string name="bypass_charge_status_off_short">បិទ</string>
+    <string name="bypass_charge_description">បញ្ឈប់ការបញ្ចូលថ្ម និងផ្តល់ថាមពលដល់ឧបករណ៍ដោយផ្ទាល់ពីខ្សែ USB ។ វាជួយកាត់បន្ថយកំដៅ និងជៀសវាងវដ្តនៃការគិតថ្លៃបន្ថែម ខណៈពេលដែលលេងហ្គេម ឬរុករក។ ដោត​ឆ្នាំង​សាក​ជាមុន​សិន ហើយ​បិទ​វា​មុន​ពេល​ដក​ខ្សែ​ចេញ​ប្រសិន​បើ​អ្នក​ចង់​ឱ្យ​ថ្ម​សាក​ម្ដង​ទៀត។</string>
+    <string name="bypass_charge_not_supported">ខឺណែល​នេះ​មិន​បង្ហាញ​ថ្នាំង smart_chg ទេ ដូច្នេះ​មិន​អាច​ប្រើ​ការ​បញ្ចូល​ថ្ម​ដោយ​រំលង​បាន​ទេ។</string>
+    <string name="bypass_charge_failed">មិនអាចអនុវត្តការបញ្ចូលថ្មឆ្លងកាត់បានទេ។</string>
+    <string name="bypass_tile_not_supported">មិនគាំទ្រ</string>
     <string name="touch_boost_title">ប៉ះជំរុញ</string>
     <string name="touch_boost_summary">ការឆ្លើយតបការប៉ះលឿនជាងមុន</string>
     <string name="touch_boost_description">បង្កើនអត្រាស្ទង់មតិរបស់ឧបករណ៍បញ្ជាប៉ះ កាត់បន្ថយភាពយឺតយ៉ាវក្នុងការប៉ះ។ អាចបង្កើនការទាញថាមពលបន្តិច កំឡុងពេលប្រើប្រាស់សកម្ម។</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">ការក្រិតតាមខ្នាតឧបករណ៍បំពងសម្លេង</string>
     <string name="speaker_calibration_summary">ការធ្វើតេស្តការក្រិតតាមខ្នាតដោយខ្លួនឯងរបស់ឧបករណ៍បំពងសំឡេង CIT</string>
     <string name="speaker_calibration_not_found">ការក្រិតឧបករណ៍បំពងសំឡេងមិនមានទេ។</string>
+    <string name="gpu_profiles_category">ទម្រង់ GPU</string>
+    <string name="gpu_profile_standard">ស្តង់ដារ</string>
+    <string name="gpu_profile_game">ហ្គេម</string>
+    <string name="cpu_minimum_label">អប្បបរមា</string>
+    <string name="cpu_maximum_label">អតិបរមា</string>
+    <string name="gpu_thermal_title">មិនអើពើដែនកំណត់កម្ដៅ</string>
+    <string name="gpu_thermal_summary">កំដៅកាន់តែច្រើន។ បានស្ដារឡើងវិញនៅ 45 °C ថ្ម ឬបន្ទាប់ពីការចាប់ផ្ដើមឡើងវិញ</string>
+    <string name="gpu_thermal_restored">ថ្មក្តៅ ដែនកំណត់កម្ដៅ GPU ត្រូវបានស្ដារឡើងវិញ</string>
 </resources>

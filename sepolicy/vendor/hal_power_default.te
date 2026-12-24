@@ -7,3 +7,6 @@ binder_call(hal_power_default, hal_touchfeature_xiaomi_default)
 allow hal_power_default sysfs:file rw_file_perms;
 
 allow hal_power_default vendor_sysfs_cpu_control:file rw_file_perms;
+
+# XiaomiParts CPU control
+get_prop(hal_power_default, parts_cpu_prop)

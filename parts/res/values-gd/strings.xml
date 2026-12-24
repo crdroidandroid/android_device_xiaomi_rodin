@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Cleachdadh cumhachd àrd</string>
     <string name="cpu_extreme_warning">Bidh modh anabarrach a’ gineadh tòrr a bharrachd teas agus drèanadh bataraidh. Chan eil smeòrach teirmeach a-riamh à comas.</string>
     <string name="cpu_frequencies_category">Crìochan tricead làimhe</string>
+    <string name="cpu_governors_category">Riaghladair CPU</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">Smachd GPU</string>
+    <string name="gpu_control_summary">Crìochan tricid</string>
     <string name="cpu_cores_category">coraichean CPU</string>
     <string name="cpu_efficiency_cluster">Buidheann èifeachdais</string>
     <string name="cpu_performance_cluster">Buidheann coileanaidh</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Gaming (trom)</string>
     <string name="thermal_gaming_competitive">Gaming (farpaiseach)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Teàrrsaigeadh seach-rathaid</string>
+    <string name="bypass_charge_summary">Thoir cumhachd dhan uidheam gu dìreach on teàrrsair</string>
+    <string name="bypass_charge_status_on">Gnìomhach: a’ ruith gu dìreach on teàrrsair</string>
+    <string name="bypass_charge_status_off">Neo-ghnìomhach: a’ teàrrsaigeadh mar as àbhaist</string>
+    <string name="bypass_charge_status_on_short">Air</string>
+    <string name="bypass_charge_status_off_short">Dheth</string>
+    <string name="bypass_charge_description">Sguiridh seo de theàrrsaigeadh a’ bhataraidh is bheir e cumhachd dhan uidheam gu dìreach on chàball USB. Lughdaichidh seo an teas is seachnaidh e cuairtean teàrrsaigidh a bharrachd rè geamannan no seòladh. Cuir teàrrsair ann an toiseach, is cuir dheth seo mus toir thu às e ma tha thu airson gun teàrrsaig am bataraidh a-rithist.</string>
+    <string name="bypass_charge_not_supported">Chan eil an nòd smart_chg aig a’ chridhean seo, mar sin chan eil teàrrsaigeadh seach-rathaid ri fhaighinn.</string>
+    <string name="bypass_charge_failed">Cha b’ urrainn dhuinn an teàrrsaigeadh seach-rathaid a chur an sàs</string>
+    <string name="bypass_tile_not_supported">Chan eil taic ris</string>
     <string name="touch_boost_title">Brosnachadh suathaidh</string>
     <string name="touch_boost_summary">Freagairt suathaidh nas luaithe</string>
     <string name="touch_boost_description">Ag àrdachadh ìre bhòtaidh rianadair suathaidh, a’ lughdachadh latency tap-to-freagairt. Dh’ fhaodadh e tarraing cumhachd àrdachadh beagan rè cleachdadh gnìomhach.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Calibration neach-labhairt</string>
     <string name="speaker_calibration_summary">Deuchainn fèin-calibration neach-labhairt CIT</string>
     <string name="speaker_calibration_not_found">Chan eil calibration neach-labhairt ri fhaighinn</string>
+    <string name="gpu_profiles_category">Pròifil GPU</string>
+    <string name="gpu_profile_standard">Bun-tomhas</string>
+    <string name="gpu_profile_game">Geama</string>
+    <string name="cpu_minimum_label">As lugha</string>
+    <string name="cpu_maximum_label">As motha</string>
+    <string name="gpu_thermal_title">Leig seachad a’ chrìoch theirmeach</string>
+    <string name="gpu_thermal_summary">Barrachd teasa. Aisigear aig 45 °C a’ bhataraidh no an dèidh ath-thòiseachaidh</string>
+    <string name="gpu_thermal_restored">Tha am bataraidh teth, chaidh crìoch theirmeach a’ GPU aiseag</string>
 </resources>

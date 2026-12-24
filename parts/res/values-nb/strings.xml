@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Høyt strømforbruk</string>
     <string name="cpu_extreme_warning">Ekstremmodus genererer betydelig mer varme og batteritømming. Termisk struping er aldri deaktivert.</string>
     <string name="cpu_frequencies_category">Manuelle frekvensgrenser</string>
+    <string name="cpu_governors_category">CPU-regulator</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU-kontroll</string>
+    <string name="gpu_control_summary">Frekvensgrenser</string>
     <string name="cpu_cores_category">CPU-kjerner</string>
     <string name="cpu_efficiency_cluster">Effektivitetsklynge</string>
     <string name="cpu_performance_cluster">Ytelsesklynge</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Gaming (tungt)</string>
     <string name="thermal_gaming_competitive">Gaming (konkurransedyktig)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Bypass lading</string>
+    <string name="bypass_charge_summary">Strøm enheten direkte fra laderen</string>
+    <string name="bypass_charge_status_on">Aktiv: kjører direkte fra laderen</string>
+    <string name="bypass_charge_status_off">Inaktiv: lader normalt</string>
+    <string name="bypass_charge_status_on_short">På</string>
+    <string name="bypass_charge_status_off_short">Av</string>
+    <string name="bypass_charge_description">Slutter å lade batteriet og driver enheten direkte fra USB-kabelen. Dette reduserer varmen og unngår ekstra ladesykluser mens du spiller eller navigerer. Koble til en lader først, og slå den av før du kobler fra hvis du vil at batteriet skal lades igjen.</string>
+    <string name="bypass_charge_not_supported">Denne kjernen avslører ikke smart_chg-noden, så bypass-lading er ikke tilgjengelig.</string>
+    <string name="bypass_charge_failed">Bypass-lading ble ikke brukt</string>
+    <string name="bypass_tile_not_supported">Støttes ikke</string>
     <string name="touch_boost_title">Touch boost</string>
     <string name="touch_boost_summary">Raskere berøringsrespons</string>
     <string name="touch_boost_description">Øker pollingfrekvensen for berøringskontrolleren, og reduserer trykk-til-svar-forsinkelse. Kan øke strømforbruket noe under aktiv bruk.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Høyttalerkalibrering</string>
     <string name="speaker_calibration_summary">CIT høyttaler selvkalibreringstest</string>
     <string name="speaker_calibration_not_found">Høyttalerkalibrering ikke tilgjengelig</string>
+    <string name="gpu_profiles_category">GPU-profil</string>
+    <string name="gpu_profile_standard">Standard</string>
+    <string name="gpu_profile_game">Spill</string>
+    <string name="cpu_minimum_label">Minimum</string>
+    <string name="cpu_maximum_label">Maksimum</string>
+    <string name="gpu_thermal_title">Ignorer termisk grense</string>
+    <string name="gpu_thermal_summary">Mer varme. Gjenopprettet ved 45 °C batteri eller etter omstart</string>
+    <string name="gpu_thermal_restored">Batterivarmt, GPU-termisk grense gjenopprettet</string>
 </resources>

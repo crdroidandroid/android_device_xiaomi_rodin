@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Yüksək enerji istifadəsi</string>
     <string name="cpu_extreme_warning">Ekstremal rejim daha çox istilik və batareyanın boşaldılmasına səbəb olur. Termal tənzimləmə heç vaxt söndürülmür.</string>
     <string name="cpu_frequencies_category">Manual tezlik məhdudiyyətləri</string>
+    <string name="cpu_governors_category">CPU qubernatoru</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU nəzarəti</string>
+    <string name="gpu_control_summary">Tezlik məhdudiyyətləri</string>
     <string name="cpu_cores_category">CPU nüvələri</string>
     <string name="cpu_efficiency_cluster">Səmərəlilik klasteri</string>
     <string name="cpu_performance_cluster">Performans klasteri</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Oyun (ağır)</string>
     <string name="thermal_gaming_competitive">Oyun (rəqabətli)</string>
     <string name="thermal_yuanshen">Yuanşen</string>
+    <string name="bypass_charge_title">Doldurulmadan keçin</string>
+    <string name="bypass_charge_summary">Cihazı birbaşa şarj cihazından enerji ilə təmin edin</string>
+    <string name="bypass_charge_status_on">Aktiv: birbaşa şarj cihazından işləyir</string>
+    <string name="bypass_charge_status_off">Qeyri-aktiv: normal doldurulur</string>
+    <string name="bypass_charge_status_on_short">Aktiv</string>
+    <string name="bypass_charge_status_off_short">Söndür</string>
+    <string name="bypass_charge_description">Batareyanın doldurulmasını dayandırır və cihazı birbaşa USB kabeldən enerji ilə təmin edir. Bu, istiliyi azaldır və oyun oynayarkən və ya naviqasiya zamanı əlavə şarj dövriyyəsinin qarşısını alır. Əvvəlcə şarj cihazını qoşun və batareyanın yenidən doldurulmasını istəyirsinizsə, çıxarmazdan əvvəl onu söndürün.</string>
+    <string name="bypass_charge_not_supported">Bu nüvə smart_chg qovşağını ifşa etmir, ona görə də bypass doldurulması mövcud deyil.</string>
+    <string name="bypass_charge_failed">Bypass şarjını tətbiq etmək alınmadı</string>
+    <string name="bypass_tile_not_supported">Dəstəklənmir</string>
     <string name="touch_boost_title">Toxunma gücləndirilməsi</string>
     <string name="touch_boost_summary">Daha sürətli toxunma reaksiyası</string>
     <string name="touch_boost_description">Toxunma nəzarətçisinin səsvermə dərəcəsini yüksəldir, cavab üçün toxunma gecikməsini azaldır. Aktiv istifadə zamanı gücü bir qədər artıra bilər.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Dinamikin kalibrlənməsi</string>
     <string name="speaker_calibration_summary">CIT dinamikinin özünü kalibrləmə testi</string>
     <string name="speaker_calibration_not_found">Dinamik kalibrləmə mövcud deyil</string>
+    <string name="gpu_profiles_category">GPU profili</string>
+    <string name="gpu_profile_standard">Standart</string>
+    <string name="gpu_profile_game">Oyun</string>
+    <string name="cpu_minimum_label">Minimum</string>
+    <string name="cpu_maximum_label">Maksimum</string>
+    <string name="gpu_thermal_title">Termal limiti nəzərə alma</string>
+    <string name="gpu_thermal_summary">Daha çox istilik. 45 °C batareyada və ya yenidən başladıqdan sonra bərpa olunur</string>
+    <string name="gpu_thermal_restored">Batareya isti, GPU istilik limiti bərpa edildi</string>
 </resources>

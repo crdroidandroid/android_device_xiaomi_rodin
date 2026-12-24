@@ -183,4 +183,25 @@
     <string name="speaker_calibration_title">Speaker calibration</string>
     <string name="speaker_calibration_summary">CIT speaker self-calibration test</string>
     <string name="speaker_calibration_not_found">Speaker calibration not available</string>
+    <string name="cpu_governors_category">Gobernador de CPU</string>
+    <string name="gpu_control_title">Control de GPU</string>
+    <string name="gpu_control_summary">Llendes de frecuencia</string>
+    <string name="bypass_charge_title">Carga bypass</string>
+    <string name="bypass_charge_summary">Alimentar el preséu direutamente dende’l cargador</string>
+    <string name="bypass_charge_status_on">Activa: funcionando direutamente dende’l cargador</string>
+    <string name="bypass_charge_status_off">Inactiva: cargando con normalidá</string>
+    <string name="bypass_charge_status_on_short">Activáu</string>
+    <string name="bypass_charge_status_off_short">Desactiváu</string>
+    <string name="bypass_charge_description">Para la carga de la batería y alimenta’l preséu direutamente dende’l cable USB. Esto amenorga’l calor y evita ciclos de carga estra mientres xuegues o navegues. Conecta primero un cargador y desactívalo enantes de desenchufar si quies que la batería vuelva cargar.</string>
+    <string name="bypass_charge_not_supported">Esti kernel nun tien el nodu smart_chg, polo que la carga bypass nun ta disponible.</string>
+    <string name="bypass_charge_failed">Nun se pudo aplicar la carga bypass</string>
+    <string name="bypass_tile_not_supported">Nun ye compatible</string>
+    <string name="gpu_profiles_category">Perfil de GPU</string>
+    <string name="gpu_profile_standard">Estándar</string>
+    <string name="gpu_profile_game">Xuegu</string>
+    <string name="cpu_minimum_label">Mínimu</string>
+    <string name="cpu_maximum_label">Máximu</string>
+    <string name="gpu_thermal_title">Inorar la llende térmica</string>
+    <string name="gpu_thermal_summary">Más calor. Restáurase a 45 °C de batería o al reaniciar</string>
+    <string name="gpu_thermal_restored">Batería caliente, restauróse la llende térmica de la GPU</string>
 </resources>

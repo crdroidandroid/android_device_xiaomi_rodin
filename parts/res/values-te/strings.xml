@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">అధిక శక్తి వినియోగం</string>
     <string name="cpu_extreme_warning">ఎక్స్‌ట్రీమ్ మోడ్ గణనీయంగా ఎక్కువ వేడిని మరియు బ్యాటరీ డ్రెయిన్‌ను ఉత్పత్తి చేస్తుంది. థర్మల్ థ్రోట్లింగ్ ఎప్పుడూ నిలిపివేయబడదు.</string>
     <string name="cpu_frequencies_category">మాన్యువల్ ఫ్రీక్వెన్సీ పరిమితులు</string>
+    <string name="cpu_governors_category">CPU గవర్నర్</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU నియంత్రణ</string>
+    <string name="gpu_control_summary">ఫ్రీక్వెన్సీ పరిమితులు</string>
     <string name="cpu_cores_category">CPU కోర్లు</string>
     <string name="cpu_efficiency_cluster">సమర్థత క్లస్టర్</string>
     <string name="cpu_performance_cluster">పనితీరు క్లస్టర్</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">గేమింగ్ (భారీ)</string>
     <string name="thermal_gaming_competitive">గేమింగ్ (పోటీ)</string>
     <string name="thermal_yuanshen">యువాన్షెన్</string>
+    <string name="bypass_charge_title">బైపాస్ ఛార్జింగ్</string>
+    <string name="bypass_charge_summary">పరికరాన్ని ఛార్జర్ నుండి నేరుగా పవర్ చేయండి</string>
+    <string name="bypass_charge_status_on">సక్రియం: ఛార్జర్ నుండి నేరుగా నడుస్తుంది</string>
+    <string name="bypass_charge_status_off">నిష్క్రియం: సాధారణంగా ఛార్జింగ్ అవుతోంది</string>
+    <string name="bypass_charge_status_on_short">ఆన్</string>
+    <string name="bypass_charge_status_off_short">ఆఫ్</string>
+    <string name="bypass_charge_description">బ్యాటరీని ఛార్జ్ చేయడాన్ని ఆపివేస్తుంది మరియు USB కేబుల్ నుండి నేరుగా పరికరాన్ని పవర్ చేస్తుంది. ఇది వేడిని తగ్గిస్తుంది మరియు గేమింగ్ లేదా నావిగేట్ చేస్తున్నప్పుడు అదనపు ఛార్జ్ సైకిల్‌లను నివారిస్తుంది. ముందుగా ఛార్జర్‌ని ప్లగ్ చేసి, బ్యాటరీ మళ్లీ ఛార్జ్ కావాలంటే అన్‌ప్లగ్ చేసే ముందు దాన్ని ఆఫ్ చేయండి.</string>
+    <string name="bypass_charge_not_supported">ఈ కెర్నల్ smart_chg నోడ్‌ను బహిర్గతం చేయదు, కాబట్టి బైపాస్ ఛార్జింగ్ అందుబాటులో లేదు.</string>
+    <string name="bypass_charge_failed">బైపాస్ ఛార్జింగ్ దరఖాస్తు చేయడంలో విఫలమైంది</string>
+    <string name="bypass_tile_not_supported">మద్దతు లేదు</string>
     <string name="touch_boost_title">టచ్ బూస్ట్</string>
     <string name="touch_boost_summary">వేగవంతమైన స్పర్శ ప్రతిస్పందన</string>
     <string name="touch_boost_description">టచ్ కంట్రోలర్ పోలింగ్ రేటును పెంచుతుంది, ట్యాప్-టు-రెస్పాన్స్ లేటెన్సీని తగ్గిస్తుంది. క్రియాశీల ఉపయోగం సమయంలో పవర్ డ్రాను కొద్దిగా పెంచవచ్చు.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">స్పీకర్ క్రమాంకనం</string>
     <string name="speaker_calibration_summary">CIT స్పీకర్ స్వీయ-కాలిబ్రేషన్ పరీక్ష</string>
     <string name="speaker_calibration_not_found">స్పీకర్ క్రమాంకనం అందుబాటులో లేదు</string>
+    <string name="gpu_profiles_category">GPU ప్రొఫైల్</string>
+    <string name="gpu_profile_standard">ప్రామాణికం</string>
+    <string name="gpu_profile_game">గేమ్</string>
+    <string name="cpu_minimum_label">కనిష్ట</string>
+    <string name="cpu_maximum_label">గరిష్టం</string>
+    <string name="gpu_thermal_title">థర్మల్ పరిమితిని విస్మరించండి</string>
+    <string name="gpu_thermal_summary">మరింత వేడి. 45 °C బ్యాటరీ వద్ద లేదా రీబూట్ తర్వాత పునరుద్ధరించబడింది</string>
+    <string name="gpu_thermal_restored">బ్యాటరీ వేడి, GPU థర్మల్ పరిమితి పునరుద్ధరించబడింది</string>
 </resources>

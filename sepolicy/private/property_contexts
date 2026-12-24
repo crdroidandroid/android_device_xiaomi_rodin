@@ -55,3 +55,6 @@ persist.bluetooth.mtk.leaudio.tb.support            u:object_r:bluetooth_config_
 persist.mtk.leaudio.proprietary.supported           u:object_r:bluetooth_config_prop:s0
 ro.bluetooth.leaudio_offload.supported              u:object_r:bluetooth_a2dp_offload_prop:s0
 vendor.audio.usb_cctoggle                           u:object_r:audio_prop:s0
+
+# XiaomiParts CPU control
+sys.parts.cpu_boost                                 u:object_r:parts_cpu_prop:s0 exact bool

@@ -20,6 +20,9 @@ class CpuControlService : Service() {
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         executor.execute {
             val applied = CpuControlManager(applicationContext).applySavedConfiguration()
+            if (!GpuControlManager(applicationContext).apply()) {
+                Log.w(TAG, "Saved GPU limits were not applied")
+            }
             if (!applied) Log.w(TAG, "Saved CPU configuration was only partially applied")
             stopSelfResult(startId)
         }

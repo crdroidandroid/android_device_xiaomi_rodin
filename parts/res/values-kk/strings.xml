@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Жоғары қуатты пайдалану</string>
     <string name="cpu_extreme_warning">Экстремалды режим айтарлықтай көп жылу шығарады және батареяның заряды азаяды. Термиялық реттеу ешқашан өшірілмейді.</string>
     <string name="cpu_frequencies_category">Қолмен жиілік шектеулері</string>
+    <string name="cpu_governors_category">CPU басқарушысы</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU басқару</string>
+    <string name="gpu_control_summary">Жиілік шектеулері</string>
     <string name="cpu_cores_category">CPU ядролары</string>
     <string name="cpu_efficiency_cluster">Тиімділік кластері</string>
     <string name="cpu_performance_cluster">Өнімділік кластері</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Ойын (ауыр)</string>
     <string name="thermal_gaming_competitive">Ойын (бәсекелестік)</string>
     <string name="thermal_yuanshen">Юаньшен</string>
+    <string name="bypass_charge_title">Зарядтауды айналып өту</string>
+    <string name="bypass_charge_summary">Құрылғыны зарядтағыштан тікелей қуаттандырыңыз</string>
+    <string name="bypass_charge_status_on">Белсенді: зарядтағыштан тікелей жұмыс істейді</string>
+    <string name="bypass_charge_status_off">Белсенді емес: қалыпты зарядтау</string>
+    <string name="bypass_charge_status_on_short">Қосулы</string>
+    <string name="bypass_charge_status_off_short">Өшірулі</string>
+    <string name="bypass_charge_description">Батареяны зарядтауды тоқтатады және құрылғыны USB кабелінен тікелей қуаттандырады. Бұл қызуды азайтады және ойын ойнау немесе шарлау кезінде қосымша зарядтау циклдарын болдырмайды. Алдымен зарядтағышты қосыңыз және батареяның қайта зарядталуын қаласаңыз, ажыратпас бұрын оны өшіріңіз.</string>
+    <string name="bypass_charge_not_supported">Бұл ядро ​​smart_chg түйінін ашпайды, сондықтан айналып зарядтау мүмкін емес.</string>
+    <string name="bypass_charge_failed">Айналып зарядтау қолданылмады</string>
+    <string name="bypass_tile_not_supported">Қолдау көрсетілмейді</string>
     <string name="touch_boost_title">Сенсорды күшейту</string>
     <string name="touch_boost_summary">Түртуге жылдамырақ жауап</string>
     <string name="touch_boost_description">түртуден жауап беру кідірісін азайта отырып, сенсорлық контроллердің сұрау жылдамдығын арттырады. Белсенді пайдалану кезінде қуатты аздап арттыруы мүмкін.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Динамикті калибрлеу</string>
     <string name="speaker_calibration_summary">CIT динамикінің өзін-өзі калибрлеу сынағы</string>
     <string name="speaker_calibration_not_found">Динамикті калибрлеу қол жетімді емес</string>
+    <string name="gpu_profiles_category">GPU профилі</string>
+    <string name="gpu_profile_standard">Стандартты</string>
+    <string name="gpu_profile_game">Ойын</string>
+    <string name="cpu_minimum_label">Ең аз</string>
+    <string name="cpu_maximum_label">Максимум</string>
+    <string name="gpu_thermal_title">Термиялық шектеуді елемеңіз</string>
+    <string name="gpu_thermal_summary">Көбірек жылу. 45 °C батареяда немесе қайта жүктегеннен кейін қалпына келтірілді</string>
+    <string name="gpu_thermal_restored">Батарея ыстық, GPU термиялық шегі қалпына келтірілді</string>
 </resources>

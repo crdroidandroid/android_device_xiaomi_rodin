@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Suur energiatarbimine</string>
     <string name="cpu_extreme_warning">Ekstreemrežiim tekitab tunduvalt rohkem soojust ja tühjendab akut. Termiline drossel ei ole kunagi keelatud.</string>
     <string name="cpu_frequencies_category">Käsitsi sageduspiirangud</string>
+    <string name="cpu_governors_category">CPU kuberner</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU juhtimine</string>
+    <string name="gpu_control_summary">Sageduspiirangud</string>
     <string name="cpu_cores_category">CPU tuumad</string>
     <string name="cpu_efficiency_cluster">Tõhususe klaster</string>
     <string name="cpu_performance_cluster">Toimivusklaster</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Mängimine (raske)</string>
     <string name="thermal_gaming_competitive">Mängimine (konkurentsipõhine)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Laadimisest möödasõit</string>
+    <string name="bypass_charge_summary">Toite seade otse laadijast</string>
+    <string name="bypass_charge_status_on">Aktiivne: töötab otse laadijast</string>
+    <string name="bypass_charge_status_off">Mitteaktiivne: laadib normaalselt</string>
+    <string name="bypass_charge_status_on_short">Sees</string>
+    <string name="bypass_charge_status_off_short">Väljas</string>
+    <string name="bypass_charge_description">Peatab aku laadimise ja annab seadmele toite otse USB-kaabli kaudu. See vähendab kuumust ja väldib lisalaadimistsükleid mängimise või navigeerimise ajal. Ühendage laadija esmalt ja lülitage see enne vooluvõrgust lahti ühendamist välja, kui soovite, et aku uuesti laadiks.</string>
+    <string name="bypass_charge_not_supported">See tuum ei paljasta smart_chg sõlme, seega pole laadimise möödaviimine saadaval.</string>
+    <string name="bypass_charge_failed">Möödavoolu laadimist ei õnnestunud rakendada</string>
+    <string name="bypass_tile_not_supported">Ei toetata</string>
     <string name="touch_boost_title">Puutevõimendus</string>
     <string name="touch_boost_summary">Kiirem puutele reageerimine</string>
     <string name="touch_boost_description">Suurendab puutekontrolleri küsitlussagedust, vähendades vastamise puudutuse latentsust. Aktiivse kasutamise ajal võib see veidi suurendada võimsust.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Kõlari kalibreerimine</string>
     <string name="speaker_calibration_summary">CIT-kõlarite enesekalibreerimise test</string>
     <string name="speaker_calibration_not_found">Kõlari kalibreerimine pole saadaval</string>
+    <string name="gpu_profiles_category">GPU profiil</string>
+    <string name="gpu_profile_standard">Standardne</string>
+    <string name="gpu_profile_game">Mäng</string>
+    <string name="cpu_minimum_label">Minimaalne</string>
+    <string name="cpu_maximum_label">Maksimaalne</string>
+    <string name="gpu_thermal_title">Ignoreeri soojuspiirangut</string>
+    <string name="gpu_thermal_summary">Rohkem soojust. Taastatud 45 °C aku juures või pärast taaskäivitamist</string>
+    <string name="gpu_thermal_restored">Aku kuum, GPU termiline piirang taastatud</string>
 </resources>

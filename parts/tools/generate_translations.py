@@ -1,27 +1,40 @@
 #!/usr/bin/env python3
-"""Generate XiaomiParts Android resources for every rodin product language."""
+"""Generate XiaomiParts Android resources for every rodin product language.
+
+Usage:
+  generate_translations.py [locale...]   regenerate whole catalogs (overwrites them)
+  generate_translations.py --missing [locale...]
+                                         translate only strings a catalog lacks
+  generate_translations.py --untranslated [locale...]
+                                         retry strings that are still identical to English
+  generate_translations.py --validate    check every catalog against values/strings.xml
+"""
 
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from html import unescape
 from pathlib import Path
 import re
 import sys
 import time
-import urllib.parse
-import urllib.request
 import xml.etree.ElementTree as ET
+
+from googletrans import SyncTranslator
 
 
 ROOT = Path(__file__).resolve().parents[1]
 ANDROID_ROOT = ROOT.parents[3]
 SOURCE = ROOT / "res" / "values" / "strings.xml"
-ENDPOINT = "https://translate.google.com/m"
-RESULT_RE = re.compile(r'<div class="result-container">(.*?)</div>', re.DOTALL)
-ENTRY_RE = re.compile(r"__(\d{3})__\s*(.*?)(?=\n__\d{3}__|\Z)", re.DOTALL)
 PLACEHOLDER_RE = re.compile(r"%(\d+)\$([a-zA-Z])")
 
-# Resource qualifier, translation-service language code. English variants and
-# Android pseudo-locales intentionally use the default resources.
+MISSING_BATCH_PAUSE = 1.0
+MISSING_LOCALE_PAUSE = 2.0
+RETRY_PAUSE = 0.5
+RATE_LIMIT_WAIT = 30.0
+RATE_LIMIT_RETRIES = 3
+
+_TRANSLATOR = SyncTranslator(raise_exception=True)
+
+
+# Resource qualifier, translation-service language code.
 LOCALES = [
     ("af", "af"), ("am", "am"), ("ar", "ar"), ("as", "as"),
     ("az", "az"), ("be", "be"), ("bg", "bg"), ("bn", "bn"),
@@ -43,7 +56,7 @@ LOCALES = [
     ("th", "th"), ("tl", "tl"), ("tr", "tr"), ("uk", "uk"),
     ("ur", "ur"), ("uz", "uz"), ("vi", "vi"),
     ("zh-rCN", "zh-CN"), ("zh-rHK", "zh-TW"), ("zh-rTW", "zh-TW"),
-    ("zu", "zu"), ("ast-rES", "ast"), ("ckb", "ckb"),
+    ("zu", "zu"), ("ast-rES", "es"), ("ckb", "ckb"),
     ("gd", "gd"), ("cy", "cy"), ("fur-rIT", "fur"),
     ("nn-rNO", "no"),
 ]
@@ -69,15 +82,12 @@ def normalize_placeholders(text: str, source: str) -> str:
     expected = PLACEHOLDER_RE.findall(source)
     normalized = text
     for number, kind in expected:
-        # Some languages cause the service to drop the type suffix or closing
-        # underscores from the protected token. Recover it from the source.
         normalized = re.sub(
             rf"__ARG{number}(?:{kind})?_*",
             f"%{number}${kind}",
             normalized,
             flags=re.IGNORECASE,
         )
-        # Serbian Cyrillic transliterates the protection token itself.
         cyrillic_kind = {"s": "с", "d": "д"}.get(kind.lower(), kind)
         normalized = re.sub(
             rf"__АРГ{number}(?:{cyrillic_kind})?_*",
@@ -92,68 +102,43 @@ def normalize_placeholders(text: str, source: str) -> str:
     return normalized
 
 
-def make_batches(entries: list[tuple[str, str]]) -> list[list[tuple[int, str, str]]]:
-    batches: list[list[tuple[int, str, str]]] = []
-    current: list[tuple[int, str, str]] = []
-    size = 0
-    for index, (name, value) in enumerate(entries):
-        line = f"__{index:03d}__ {protect_placeholders(value)}"
-        if current and size + len(line) + 1 > 1750:
-            batches.append(current)
-            current = []
-            size = 0
-        current.append((index, name, line))
-        size += len(line) + 1
-    if current:
-        batches.append(current)
-    return batches
+def is_retryable(error: Exception) -> bool:
+    message = str(error)
+    return "429" in message or "500" in message
 
 
-def translate_batch(language: str, batch: list[tuple[int, str, str]]) -> dict[int, str]:
-    query = "\n".join(line for _, _, line in batch)
-    url = ENDPOINT + "?" + urllib.parse.urlencode({"sl": "en", "tl": language, "q": query})
-    request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    last_error: Exception | None = None
-    for attempt in range(4):
+def translate_one(language: str, text: str) -> str:
+    protected = protect_placeholders(text)
+    for attempt in range(RATE_LIMIT_RETRIES + 1):
         try:
-            with urllib.request.urlopen(request, timeout=30) as response:
-                page = response.read().decode("utf-8")
-            match = RESULT_RE.search(page)
-            if not match:
-                raise RuntimeError("translation result missing")
-            translated = unescape(match.group(1)).replace("<br>", "\n")
-            results = {
-                int(index): restore_placeholders(value.strip())
-                for index, value in ENTRY_RE.findall(translated)
-            }
-            expected = {index for index, _, _ in batch}
-            if results.keys() != expected:
-                raise RuntimeError(f"marker mismatch: expected {expected}, got {results.keys()}")
-            return results
-        except Exception as error:  # Network services may transiently throttle.
-            last_error = error
-            time.sleep(1.5 * (attempt + 1))
-    raise RuntimeError(f"translation failed for {language}: {last_error}")
-
-
-def translate_text(language: str, text: str) -> str:
-    url = ENDPOINT + "?" + urllib.parse.urlencode(
-        {"sl": "en", "tl": language, "q": protect_placeholders(text)},
-    )
-    request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    last_error: Exception | None = None
-    for attempt in range(4):
-        try:
-            with urllib.request.urlopen(request, timeout=30) as response:
-                page = response.read().decode("utf-8")
-            match = RESULT_RE.search(page)
-            if not match:
-                raise RuntimeError("translation result missing")
-            return restore_placeholders(unescape(match.group(1)).strip())
+            result = _TRANSLATOR.translate(protected, src="en", dest=language)
+            return restore_placeholders(result.text.strip())
         except Exception as error:
-            last_error = error
-            time.sleep(1.5 * (attempt + 1))
-    raise RuntimeError(f"single translation failed for {language}: {last_error}")
+            if is_retryable(error) and attempt < RATE_LIMIT_RETRIES:
+                wait = RATE_LIMIT_WAIT * (attempt + 1)
+                code = "429" if "429" in str(error) else "500"
+                print(f"{code} em {language}, aguardando {wait:.0f}s...", flush=True)
+                time.sleep(wait)
+            else:
+                raise
+    raise RuntimeError(f"tradução falhou para {language}")
+
+
+def translate_many(language: str, texts: list[str]) -> list[str]:
+    protected = [protect_placeholders(t) for t in texts]
+    for attempt in range(RATE_LIMIT_RETRIES + 1):
+        try:
+            results = _TRANSLATOR.translate(protected, src="en", dest=language)
+            return [restore_placeholders(r.text.strip()) for r in results]
+        except Exception as error:
+            if is_retryable(error) and attempt < RATE_LIMIT_RETRIES:
+                wait = RATE_LIMIT_WAIT * (attempt + 1)
+                code = "429" if "429" in str(error) else "500"
+                print(f"{code} em {language}, aguardando {wait:.0f}s...", flush=True)
+                time.sleep(wait)
+            else:
+                raise
+    raise RuntimeError(f"tradução em lote falhou para {language}")
 
 
 def xml_escape(value: str) -> str:
@@ -207,14 +192,12 @@ def translate_locale(
     single: bool = False,
 ) -> str:
     if single:
-        translated = {
-            index: translate_text(language, value)
-            for index, (_, value) in enumerate(entries)
-        }
+        translated = {index: translate_one(language, value)
+                      for index, (_, value) in enumerate(entries)}
     else:
-        translated: dict[int, str] = {}
-        for batch in make_batches(entries):
-            translated.update(translate_batch(language, batch))
+        translated = {index: value
+                      for index, value in enumerate(translate_many(
+                          language, [v for _, v in entries]))}
 
     output_dir = ROOT / "res" / f"values-{qualifier}"
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -234,6 +217,102 @@ def translate_locale(
     if old_output.exists():
         old_output.unlink()
     return qualifier
+
+
+STRING_LINE_RE = re.compile(r'^\s*<string name="([^"]+)"[^>]*>.*</string>\s*$')
+
+
+def fill_missing_locale(
+    qualifier: str,
+    language: str,
+    entries: list[tuple[str, str]],
+) -> str | None:
+    output = ROOT / "res" / f"values-{qualifier}" / "strings.xml"
+    if not output.exists():
+        return None
+    lines = output.read_text(encoding="utf-8").splitlines()
+    existing: dict[str, str] = {}
+    for line in lines:
+        match = STRING_LINE_RE.match(line)
+        if match:
+            existing[match.group(1)] = line
+    source_names = {name for name, _ in entries}
+    extra = existing.keys() - source_names
+    if extra:
+        print(f"WARN {qualifier}: ignorando {len(extra)} strings extras: {sorted(extra)}", flush=True)
+    missing = [(name, value) for name, value in entries if name not in existing]
+    if not missing:
+        return None
+
+    translated_list = translate_many(language, [v for _, v in missing])
+    translated = {index: value for index, value in enumerate(translated_list)}
+
+    new_lines: dict[str, str] = {}
+    for index, (name, source) in enumerate(missing):
+        value = official_settings_string(qualifier, name) or translated[index]
+        value = normalize_placeholders(value, source)
+        new_lines[name] = f'    <string name="{name}">{xml_escape(value)}</string>'
+
+    result = list(lines)
+    position = {
+        name: i
+        for i, line in enumerate(result)
+        if (m := STRING_LINE_RE.match(line)) and (name := m.group(1))
+    }
+    first_string = min(position.values())
+    anchor_line = first_string - 1
+    for name, _ in entries:
+        if name in position:
+            anchor_line = position[name]
+            continue
+        anchor_line += 1
+        result.insert(anchor_line, new_lines[name])
+        position = {k: (v + 1 if v >= anchor_line else v) for k, v in position.items()}
+        position[name] = anchor_line
+    output.write_text("\n".join(result) + "\n", encoding="utf-8")
+    return f"{qualifier} (+{len(missing)})"
+
+
+def retry_untranslated(entries: list[tuple[str, str]], requested: set[str]) -> None:
+    """Translate again, one by one, the strings that are still identical to English."""
+    for qualifier, language in LOCALES:
+        output = ROOT / "res" / f"values-{qualifier}" / "strings.xml"
+        if (requested and qualifier not in requested) or not output.exists():
+            continue
+        lines = output.read_text(encoding="utf-8").splitlines()
+        sources = dict(entries)
+        changed = remaining = 0
+        for i, line in enumerate(lines):
+            match = STRING_LINE_RE.match(line)
+            if not match or match.group(1) not in sources:
+                continue
+            name = match.group(1)
+            source = sources[name]
+            value = "".join(ET.fromstring(line.strip()).itertext()).replace("\\", "")
+            # Se a tradução for idêntica ao original, provavelmente não foi traduzida
+            if value == source.replace("\\", ""):
+                pass  # continua para tentar traduzir
+            else:
+                continue  # já foi traduzida, pula
+            # Se não houver palavras traduzíveis (só números, símbolos, unidades), pula
+            if not re.search(r"[A-Za-z]{2,}", PLACEHOLDER_RE.sub("", source)):
+                continue
+            try:
+                new = normalize_placeholders(translate_one(language, source), source)
+            except Exception as error:
+                print(f"FAILED {qualifier} {name}: {error}", flush=True)
+                remaining += 1
+                continue
+            if new == source:
+                remaining += 1
+            else:
+                lines[i] = f'    <string name="{name}">{xml_escape(new)}</string>'
+                changed += 1
+            time.sleep(RETRY_PAUSE)
+        if changed:
+            output.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        if changed or remaining:
+            print(f"{qualifier}: {changed} translated, {remaining} still in English", flush=True)
 
 
 def validate_catalogs() -> None:
@@ -269,11 +348,39 @@ def validate_catalogs() -> None:
     )
 
 
+def fill_missing(entries: list[tuple[str, str]], requested: set[str]) -> None:
+    locales = [
+        (qualifier, language)
+        for qualifier, language in LOCALES
+        if not requested or qualifier in requested
+    ]
+    failures: list[str] = []
+    for position, (qualifier, language) in enumerate(locales):
+        try:
+            result = fill_missing_locale(qualifier, language, entries)
+        except Exception as error:
+            failures.append(f"{qualifier}: {error}")
+            print(f"FAILED {qualifier}: {error}", flush=True)
+            continue
+        if result:
+            print(f"filled {result}", flush=True)
+            if position < len(locales) - 1:
+                time.sleep(MISSING_LOCALE_PAUSE)
+    if failures:
+        raise SystemExit("\n".join(failures))
+
+
 def main() -> None:
     if sys.argv[1:] == ["--validate"]:
         validate_catalogs()
         return
     entries = source_strings()
+    if sys.argv[1:2] == ["--missing"]:
+        fill_missing(entries, set(sys.argv[2:]))
+        return
+    if sys.argv[1:2] == ["--untranslated"]:
+        retry_untranslated(entries, set(sys.argv[2:]))
+        return
     requested = set(sys.argv[1:])
     locales = [
         (qualifier, language)

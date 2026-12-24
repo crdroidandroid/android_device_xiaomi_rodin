@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Suuri virrankulutus</string>
     <string name="cpu_extreme_warning">Extreme-tila tuottaa huomattavasti enemmän lämpöä ja kuluttaa akkua. Lämpökuristusta ei koskaan poisteta käytöstä.</string>
     <string name="cpu_frequencies_category">Manuaaliset taajuusrajoitukset</string>
+    <string name="cpu_governors_category">CPU:n ohjain</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU ohjaus</string>
+    <string name="gpu_control_summary">Taajuusrajat</string>
     <string name="cpu_cores_category">CPU-ytimiä</string>
     <string name="cpu_efficiency_cluster">Tehokkuusklusteri</string>
     <string name="cpu_performance_cluster">Suorituskykyklusteri</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Pelaaminen (raskas)</string>
     <string name="thermal_gaming_competitive">Pelaaminen (kilpaileva)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Ohituslataus</string>
+    <string name="bypass_charge_summary">Virta laitteeseen suoraan laturista</string>
+    <string name="bypass_charge_status_on">Aktiivinen: toimii suoraan laturista</string>
+    <string name="bypass_charge_status_off">Ei käytössä: latautuu normaalisti</string>
+    <string name="bypass_charge_status_on_short">Päällä</string>
+    <string name="bypass_charge_status_off_short">Pois</string>
+    <string name="bypass_charge_description">Lopettaa akun lataamisen ja antaa virran suoraan USB-kaapelista. Tämä vähentää lämpöä ja välttää ylimääräiset latausjaksot pelaamisen tai navigoinnin aikana. Liitä ensin laturi ja sammuta se ennen kuin irrotat, jos haluat akun latautuvan uudelleen.</string>
+    <string name="bypass_charge_not_supported">Tämä ydin ei paljasta smart_chg-solmua, joten ohituslataus ei ole käytettävissä.</string>
+    <string name="bypass_charge_failed">Ohituslatauksen käyttöönotto epäonnistui</string>
+    <string name="bypass_tile_not_supported">Ei tuettu</string>
     <string name="touch_boost_title">Kosketustehostin</string>
     <string name="touch_boost_summary">Nopeampi kosketusvaste</string>
     <string name="touch_boost_description">Nostaa kosketusohjaimen kyselytaajuutta, mikä vähentää napauttamalla vastaamisen viivettä. Voi hieman lisätä virrankulutusta aktiivisen käytön aikana.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Kaiuttimen kalibrointi</string>
     <string name="speaker_calibration_summary">CIT-kaiuttimen itsekalibrointitesti</string>
     <string name="speaker_calibration_not_found">Kaiuttimen kalibrointi ei ole käytettävissä</string>
+    <string name="gpu_profiles_category">GPU-profiili</string>
+    <string name="gpu_profile_standard">Vakio</string>
+    <string name="gpu_profile_game">Peli</string>
+    <string name="cpu_minimum_label">Minimi</string>
+    <string name="cpu_maximum_label">Maksimi</string>
+    <string name="gpu_thermal_title">Ohita lämpöraja</string>
+    <string name="gpu_thermal_summary">Lisää lämpöä. Palautettu 45 °C akun lämpötilassa tai uudelleenkäynnistyksen jälkeen</string>
+    <string name="gpu_thermal_restored">Akku kuuma, GPU:n lämpöraja palautettu</string>
 </resources>

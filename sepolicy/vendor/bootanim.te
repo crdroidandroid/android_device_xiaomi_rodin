@@ -1,2 +1,0 @@
-# Mali compression service
-allow bootanim mtk_hal_mali_platform_default_service:service_manager find;

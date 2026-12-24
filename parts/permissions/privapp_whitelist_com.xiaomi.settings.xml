@@ -26,7 +26,7 @@
         <permission name="android.permission.BATTERY_STATS"/>
 
         <!-- Used by the memory screen to stop a user-selected background app. -->
-        <permission name="android.permission.KILL_BACKGROUND_PROCESSES"/>
+        <permission name="android.permission.FORCE_STOP_PACKAGES"/>
 
         <!-- ── Thermal ─────────────────────────────────────────────────── -->
         <!--

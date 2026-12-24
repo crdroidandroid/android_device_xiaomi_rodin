@@ -10,6 +10,7 @@ rw_dir_file(vendor_mi_thermald, sysfs_power_supply)
 rw_dir_file(vendor_mi_thermald, sysfs_therm)
 r_dir_file(vendor_mi_thermald, sysfs_thermal_sram)
 r_dir_file(vendor_mi_thermald, vendor_sysfs_displayfeature)
+allow vendor_mi_thermald vendor_sysfs_cpu_control:file r_file_perms;
 
 set_prop(vendor_mi_thermald, vendor_thermal_prop)
 

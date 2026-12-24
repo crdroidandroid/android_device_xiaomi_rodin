@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Hoë kraggebruik</string>
     <string name="cpu_extreme_warning">Ekstreme modus genereer aansienlik meer hitte en batteryafvoer. Termiese versnelling word nooit gedeaktiveer nie.</string>
     <string name="cpu_frequencies_category">Handmatige frekwensielimiete</string>
+    <string name="cpu_governors_category">SVE goewerneur</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU beheer</string>
+    <string name="gpu_control_summary">Frekwensie limiete</string>
     <string name="cpu_cores_category">SVE-kerne</string>
     <string name="cpu_efficiency_cluster">Doeltreffendheidsgroepering</string>
     <string name="cpu_performance_cluster">Prestasiekluster</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Speletjies (swaar)</string>
     <string name="thermal_gaming_competitive">Speletjies (mededingend)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Omseil laai</string>
+    <string name="bypass_charge_summary">Krag die toestel direk vanaf die laaier</string>
+    <string name="bypass_charge_status_on">Aktief: hardloop direk vanaf die laaier</string>
+    <string name="bypass_charge_status_off">Onaktief: laai normaalweg</string>
+    <string name="bypass_charge_status_on_short">Aan</string>
+    <string name="bypass_charge_status_off_short">Af</string>
+    <string name="bypass_charge_description">Hou op om die battery te laai en dryf die toestel direk vanaf die USB-kabel van krag. Dit verminder hitte en vermy ekstra ladingsiklusse terwyl jy speel of navigeer. Prop eers \'n laaier in, en skakel dit af voordat jy uitprop as jy wil hê die battery moet weer laai.</string>
+    <string name="bypass_charge_not_supported">Hierdie kern stel nie die smart_chg-nodus bloot nie, so omseillaai is nie beskikbaar nie.</string>
+    <string name="bypass_charge_failed">Omseil-laai kon nie van toepassing wees nie</string>
+    <string name="bypass_tile_not_supported">Nie ondersteun nie</string>
     <string name="touch_boost_title">Raakversterking</string>
     <string name="touch_boost_summary">Vinniger raakreaksie</string>
     <string name="touch_boost_description">Verhoog die aanraakbeheerder-peilingstempo, wat tik-tot-reaksie-vertraging verminder. Mag kragverbruik effens verhoog tydens aktiewe gebruik.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Luidsprekerkalibrasie</string>
     <string name="speaker_calibration_summary">CIT-luidspreker selfkalibrasietoets</string>
     <string name="speaker_calibration_not_found">Luidsprekerkalibrasie nie beskikbaar nie</string>
+    <string name="gpu_profiles_category">GPU profiel</string>
+    <string name="gpu_profile_standard">Standaard</string>
+    <string name="gpu_profile_game">Spel</string>
+    <string name="cpu_minimum_label">Minimum</string>
+    <string name="cpu_maximum_label">Maksimum</string>
+    <string name="gpu_thermal_title">Ignoreer termiese limiet</string>
+    <string name="gpu_thermal_summary">Meer hitte. Herstel by 45 °C battery of na herselflaai</string>
+    <string name="gpu_thermal_restored">Battery warm, GPU termiese limiet herstel</string>
 </resources>

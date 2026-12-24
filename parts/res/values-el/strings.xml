@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Υψηλή χρήση ισχύος</string>
     <string name="cpu_extreme_warning">Η ακραία λειτουργία παράγει πολύ περισσότερη θερμότητα και αποστράγγιση μπαταρίας. Ο θερμικός στραγγαλισμός δεν απενεργοποιείται ποτέ.</string>
     <string name="cpu_frequencies_category">Χειροκίνητα όρια συχνότητας</string>
+    <string name="cpu_governors_category">Κυβερνήτης CPU</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">Έλεγχος GPU</string>
+    <string name="gpu_control_summary">Όρια συχνότητας</string>
     <string name="cpu_cores_category">πυρήνες CPU</string>
     <string name="cpu_efficiency_cluster">Σύμπλεγμα αποδοτικότητας</string>
     <string name="cpu_performance_cluster">Σύμπλεγμα επιδόσεων</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Παιχνίδια (βαρύ)</string>
     <string name="thermal_gaming_competitive">Παιχνίδια (ανταγωνιστικό)</string>
     <string name="thermal_yuanshen">Γιουάνσεν</string>
+    <string name="bypass_charge_title">Παράκαμψη φόρτισης</string>
+    <string name="bypass_charge_summary">Τροφοδοτήστε τη συσκευή απευθείας από τον φορτιστή</string>
+    <string name="bypass_charge_status_on">Ενεργό: λειτουργεί απευθείας από τον φορτιστή</string>
+    <string name="bypass_charge_status_off">Ανενεργό: φόρτιση κανονικά</string>
+    <string name="bypass_charge_status_on_short">Επί</string>
+    <string name="bypass_charge_status_off_short">Μακριά από</string>
+    <string name="bypass_charge_description">Σταματά τη φόρτιση της μπαταρίας και τροφοδοτεί τη συσκευή απευθείας από το καλώδιο USB. Αυτό μειώνει τη θερμότητα και αποφεύγει τους επιπλέον κύκλους φόρτισης κατά το παιχνίδι ή την πλοήγηση. Συνδέστε πρώτα έναν φορτιστή και απενεργοποιήστε τον προτού αποσυνδέσετε εάν θέλετε να φορτιστεί ξανά η μπαταρία.</string>
+    <string name="bypass_charge_not_supported">Αυτός ο πυρήνας δεν εκθέτει τον κόμβο smart_chg, επομένως η χρέωση παράκαμψης δεν είναι διαθέσιμη.</string>
+    <string name="bypass_charge_failed">Η χρέωση παράκαμψης απέτυχε</string>
+    <string name="bypass_tile_not_supported">Δεν υποστηρίζεται</string>
     <string name="touch_boost_title">Ενίσχυση αφής</string>
     <string name="touch_boost_summary">Ταχύτερη απόκριση αφής</string>
     <string name="touch_boost_description">Αυξάνει τον ρυθμό ψηφοφορίας του ελεγκτή αφής, μειώνοντας τον λανθάνοντα χρόνο απόκρισης. Μπορεί να αυξήσει ελαφρώς την κατανάλωση ισχύος κατά την ενεργή χρήση.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Βαθμονόμηση ηχείων</string>
     <string name="speaker_calibration_summary">Δοκιμή αυτοβαθμονόμησης ηχείων CIT</string>
     <string name="speaker_calibration_not_found">Η βαθμονόμηση ηχείων δεν είναι διαθέσιμη</string>
+    <string name="gpu_profiles_category">Προφίλ GPU</string>
+    <string name="gpu_profile_standard">Πρότυπο</string>
+    <string name="gpu_profile_game">Παιχνίδι</string>
+    <string name="cpu_minimum_label">Ελάχιστο</string>
+    <string name="cpu_maximum_label">Ανώτατο όριο</string>
+    <string name="gpu_thermal_title">Αγνοήστε το θερμικό όριο</string>
+    <string name="gpu_thermal_summary">Περισσότερη ζέστη. Αποκαταστάθηκε στους 45 °C μπαταρία ή μετά την επανεκκίνηση</string>
+    <string name="gpu_thermal_restored">Ζεστή μπαταρία, αποκαταστάθηκε το θερμικό όριο GPU</string>
 </resources>

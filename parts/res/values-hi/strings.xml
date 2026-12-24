@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">उच्च शक्ति का उपयोग</string>
     <string name="cpu_extreme_warning">एक्सट्रीम मोड काफी अधिक गर्मी उत्पन्न करता है और बैटरी खत्म हो जाती है। थर्मल थ्रॉटलिंग कभी भी अक्षम नहीं होती है।</string>
     <string name="cpu_frequencies_category">मैनुअल आवृत्ति सीमाएँ</string>
+    <string name="cpu_governors_category">सीपीयू गवर्नर</string>
+    <string name="gpu_category">जीपीयू</string>
+    <string name="gpu_control_title">जीपीयू नियंत्रण</string>
+    <string name="gpu_control_summary">आवृत्ति सीमा</string>
     <string name="cpu_cores_category">सीपीयू कोर</string>
     <string name="cpu_efficiency_cluster">दक्षता क्लस्टर</string>
     <string name="cpu_performance_cluster">प्रदर्शन क्लस्टर</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">गेमिंग (भारी)</string>
     <string name="thermal_gaming_competitive">गेमिंग (प्रतिस्पर्धी)</string>
     <string name="thermal_yuanshen">युआनशेन</string>
+    <string name="bypass_charge_title">बायपास चार्जिंग</string>
+    <string name="bypass_charge_summary">डिवाइस को सीधे चार्जर से पावर दें</string>
+    <string name="bypass_charge_status_on">सक्रिय: सीधे चार्जर से चल रहा है</string>
+    <string name="bypass_charge_status_off">निष्क्रिय: सामान्य रूप से चार्ज करना</string>
+    <string name="bypass_charge_status_on_short">पर</string>
+    <string name="bypass_charge_status_off_short">बंद</string>
+    <string name="bypass_charge_description">बैटरी चार्ज करना बंद कर देता है और डिवाइस को सीधे यूएसबी केबल से पावर देता है। इससे गर्मी कम हो जाती है और गेमिंग या नेविगेट करते समय अतिरिक्त चार्ज चक्र से बचा जा सकता है। पहले चार्जर प्लग इन करें और यदि आप चाहते हैं कि बैटरी दोबारा चार्ज हो तो प्लग निकालने से पहले इसे बंद कर दें।</string>
+    <string name="bypass_charge_not_supported">यह कर्नेल स्मार्ट_सीएचजी नोड को उजागर नहीं करता है, इसलिए बायपास चार्जिंग उपलब्ध नहीं है।</string>
+    <string name="bypass_charge_failed">बायपास चार्जिंग लागू करने में विफल</string>
+    <string name="bypass_tile_not_supported">समर्थित नहीं</string>
     <string name="touch_boost_title">टच बूस्ट</string>
     <string name="touch_boost_summary">तेज़ स्पर्श प्रतिक्रिया</string>
     <string name="touch_boost_description">स्पर्श नियंत्रक मतदान दर को बढ़ाता है, टैप-टू-रिस्पॉन्स विलंबता को कम करता है। सक्रिय उपयोग के दौरान पावर ड्रॉ थोड़ा बढ़ सकता है।</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">स्पीकर अंशांकन</string>
     <string name="speaker_calibration_summary">सीआईटी स्पीकर स्व-अंशांकन परीक्षण</string>
     <string name="speaker_calibration_not_found">स्पीकर कैलिब्रेशन उपलब्ध नहीं है</string>
+    <string name="gpu_profiles_category">जीपीयू प्रोफाइल</string>
+    <string name="gpu_profile_standard">मानक</string>
+    <string name="gpu_profile_game">खेल</string>
+    <string name="cpu_minimum_label">न्यूनतम</string>
+    <string name="cpu_maximum_label">अधिकतम</string>
+    <string name="gpu_thermal_title">थर्मल सीमा पर ध्यान न दें</string>
+    <string name="gpu_thermal_summary">अधिक गर्मी. 45 डिग्री सेल्सियस बैटरी पर या रिबूट के बाद बहाल किया गया</string>
+    <string name="gpu_thermal_restored">बैटरी गर्म हो गई, GPU थर्मल सीमा बहाल हो गई</string>
 </resources>

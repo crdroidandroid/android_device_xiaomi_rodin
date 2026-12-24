@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Sunaudojama daug energijos</string>
     <string name="cpu_extreme_warning">Ekstremalus režimas sukuria daug daugiau šilumos ir išeikvoja akumuliatorių. Terminis droselis niekada nėra išjungtas.</string>
     <string name="cpu_frequencies_category">Rankiniai dažnio apribojimai</string>
+    <string name="cpu_governors_category">CPU valdytojas</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU valdymas</string>
+    <string name="gpu_control_summary">Dažnio ribos</string>
     <string name="cpu_cores_category">CPU branduoliai</string>
     <string name="cpu_efficiency_cluster">Efektyvumo klasteris</string>
     <string name="cpu_performance_cluster">Našumo klasteris</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Žaidimai (sunkūs)</string>
     <string name="thermal_gaming_competitive">Žaidimai (konkurencinis)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Aplinkinis įkrovimas</string>
+    <string name="bypass_charge_summary">Maitinkite įrenginį tiesiai iš įkroviklio</string>
+    <string name="bypass_charge_status_on">Aktyvus: veikia tiesiai iš įkroviklio</string>
+    <string name="bypass_charge_status_off">Neaktyvus: įkraunama įprastai</string>
+    <string name="bypass_charge_status_on_short">Įjungta</string>
+    <string name="bypass_charge_status_off_short">Išjungta</string>
+    <string name="bypass_charge_description">Nustoja krauti bateriją ir maitina įrenginį tiesiai iš USB kabelio. Tai sumažina šilumą ir išvengia papildomų įkrovimo ciklų žaidžiant ar naršant. Pirmiausia prijunkite įkroviklį ir prieš atjungdami jį išjunkite, jei norite, kad akumuliatorius vėl įsikrautų.</string>
+    <string name="bypass_charge_not_supported">Šis branduolys neatskleidžia smart_chg mazgo, todėl apėjimo įkrovimas negalimas.</string>
+    <string name="bypass_charge_failed">Nepavyko pritaikyti apmokestinimo aplinkkeliu</string>
+    <string name="bypass_tile_not_supported">Nepalaikoma</string>
     <string name="touch_boost_title">Padidinimas palietus</string>
     <string name="touch_boost_summary">Greitesnis prisilietimo atsakas</string>
     <string name="touch_boost_description">Padidina jutiklinio valdiklio apklausos dažnį, sumažindama atsakymo palietimo delsą. Aktyvaus naudojimo metu gali šiek tiek padidėti energijos suvartojimas.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Garsiakalbio kalibravimas</string>
     <string name="speaker_calibration_summary">CIT garsiakalbių savaiminio kalibravimo testas</string>
     <string name="speaker_calibration_not_found">Garsiakalbio kalibravimas nepasiekiamas</string>
+    <string name="gpu_profiles_category">GPU profilis</string>
+    <string name="gpu_profile_standard">Standartinis</string>
+    <string name="gpu_profile_game">Žaidimas</string>
+    <string name="cpu_minimum_label">Minimalus</string>
+    <string name="cpu_maximum_label">Maksimalus</string>
+    <string name="gpu_thermal_title">Nepaisykite šiluminės ribos</string>
+    <string name="gpu_thermal_summary">Daugiau šilumos. Atkurta esant 45 °C akumuliatoriui arba po perkrovimo</string>
+    <string name="gpu_thermal_restored">Baterija įkaitusi, GPU šiluminė riba atkurta</string>
 </resources>

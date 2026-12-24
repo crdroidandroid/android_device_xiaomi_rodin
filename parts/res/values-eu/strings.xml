@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Potentzia handia erabiltzea</string>
     <string name="cpu_extreme_warning">Muturreko moduak dezente bero eta bateria hustutzen ditu. Mugimendu termikoa ez da inoiz desgaitzen.</string>
     <string name="cpu_frequencies_category">Eskuzko maiztasun-mugak</string>
+    <string name="cpu_governors_category">CPU gobernadorea</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU kontrola</string>
+    <string name="gpu_control_summary">Maiztasun-mugak</string>
     <string name="cpu_cores_category">CPU nukleoak</string>
     <string name="cpu_efficiency_cluster">Eraginkortasun klusterra</string>
     <string name="cpu_performance_cluster">Errendimendu multzoa</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Jokoa (astua)</string>
     <string name="thermal_gaming_competitive">Jokoa (lehiaketa)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Saihestu kargatzea</string>
+    <string name="bypass_charge_summary">Elikatu gailua kargagailutik zuzenean</string>
+    <string name="bypass_charge_status_on">Aktiboa: kargagailutik zuzenean martxan</string>
+    <string name="bypass_charge_status_off">Inaktibo: normal kargatzen</string>
+    <string name="bypass_charge_status_on_short">Piztuta</string>
+    <string name="bypass_charge_status_off_short">Desaktibatuta</string>
+    <string name="bypass_charge_description">Bateria kargatzeari uzten dio eta gailua zuzenean USB kabletik elikatzen du. Horrek beroa murrizten du eta karga-ziklo gehigarriak saihesten ditu jolasean edo nabigatzen duzun bitartean. Lehenik kargagailua konektatu eta deskonektatu aurretik itzali bateria berriro kargatzea nahi baduzu.</string>
+    <string name="bypass_charge_not_supported">Nukleo honek ez du smart_chg nodoa erakusten, beraz, saihesbide kargatzea ez dago erabilgarri.</string>
+    <string name="bypass_charge_failed">Ezin izan da aplikatu saihesbidearen karga</string>
+    <string name="bypass_tile_not_supported">Ez da onartzen</string>
     <string name="touch_boost_title">Ukipenaren bultzada</string>
     <string name="touch_boost_summary">Ukipen-erantzun azkarragoa</string>
     <string name="touch_boost_description">Ukipen-kontrolagailuaren galdeketa-tasa igotzen du, sakatze-erantzunaren latentzia murriztuz. Erabilera aktiboan potentziaren kontsumoa apur bat handitu daiteke.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Bozgorailuaren kalibrazioa</string>
     <string name="speaker_calibration_summary">CIT bozgorailuaren autokalibrazio proba</string>
     <string name="speaker_calibration_not_found">Bozgorailuaren kalibrazioa ez dago erabilgarri</string>
+    <string name="gpu_profiles_category">GPU profila</string>
+    <string name="gpu_profile_standard">Estandarra</string>
+    <string name="gpu_profile_game">Jolasa</string>
+    <string name="cpu_minimum_label">Gutxienekoa</string>
+    <string name="cpu_maximum_label">Gehienezkoa</string>
+    <string name="gpu_thermal_title">Ez ikusi muga termikoa</string>
+    <string name="gpu_thermal_summary">Bero gehiago. 45 °C-ko baterian berrezarri edo berrabiarazi ondoren</string>
+    <string name="gpu_thermal_restored">Bateria beroa, GPUaren muga termikoa leheneratu da</string>
 </resources>

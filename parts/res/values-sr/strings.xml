@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Употреба велике снаге</string>
     <string name="cpu_extreme_warning">Екстремни режим генерише знатно више топлоте и пражњења батерије. Термичко пригушивање никада није онемогућено.</string>
     <string name="cpu_frequencies_category">Ручна ограничења фреквенције</string>
+    <string name="cpu_governors_category">ЦПУ гувернер</string>
+    <string name="gpu_category">ГПУ</string>
+    <string name="gpu_control_title">ГПУ контрола</string>
+    <string name="gpu_control_summary">Границе фреквенције</string>
     <string name="cpu_cores_category">ЦПУ језгра</string>
     <string name="cpu_efficiency_cluster">Кластер ефикасности</string>
     <string name="cpu_performance_cluster">Група перформанси</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Играње (тешко)</string>
     <string name="thermal_gaming_competitive">Коцкање (такмичарско)</string>
     <string name="thermal_yuanshen">Иуансхен</string>
+    <string name="bypass_charge_title">Бајпас пуњење</string>
+    <string name="bypass_charge_summary">Напајајте уређај директно са пуњача</string>
+    <string name="bypass_charge_status_on">Активан: ради директно са пуњача</string>
+    <string name="bypass_charge_status_off">Неактивно: нормално се пуни</string>
+    <string name="bypass_charge_status_on_short">Он</string>
+    <string name="bypass_charge_status_off_short">Офф</string>
+    <string name="bypass_charge_description">Зауставља пуњење батерије и напаја уређај директно са УСБ кабла. Ово смањује топлоту и избегава додатне циклусе пуњења током играња игара или навигације. Прво укључите пуњач и искључите га пре него што га искључите ако желите да се батерија поново пуни.</string>
+    <string name="bypass_charge_not_supported">Ово језгро не открива смарт_цхг чвор, тако да заобилазно пуњење није доступно.</string>
+    <string name="bypass_charge_failed">Заобилазно пуњење није успело</string>
+    <string name="bypass_tile_not_supported">Није подржано</string>
     <string name="touch_boost_title">Појачавање додира</string>
     <string name="touch_boost_summary">Бржи одговор на додир</string>
     <string name="touch_boost_description">Повећава стопу прозивања додирног контролера, смањујући кашњење при додиру до одговора. Може мало повећати потрошњу енергије током активне употребе.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Калибрација звучника</string>
     <string name="speaker_calibration_summary">ЦИТ тест самокалибрације звучника</string>
     <string name="speaker_calibration_not_found">Калибрација звучника није доступна</string>
+    <string name="gpu_profiles_category">ГПУ профил</string>
+    <string name="gpu_profile_standard">Стандард</string>
+    <string name="gpu_profile_game">Игра</string>
+    <string name="cpu_minimum_label">Минимум</string>
+    <string name="cpu_maximum_label">Максимум</string>
+    <string name="gpu_thermal_title">Занемарите термичку границу</string>
+    <string name="gpu_thermal_summary">Више топлоте. Враћа се на батерији од 45 °Ц или након поновног покретања</string>
+    <string name="gpu_thermal_restored">Батерија је врућа, топлотно ограничење ГПУ-а је враћено</string>
 </resources>

@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Penggunaan kuasa tinggi</string>
     <string name="cpu_extreme_warning">Mod ekstrem menjana lebih banyak haba dan kehabisan bateri. Pendikitan haba tidak pernah dilumpuhkan.</string>
     <string name="cpu_frequencies_category">Had kekerapan manual</string>
+    <string name="cpu_governors_category">Gabenor CPU</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">Kawalan GPU</string>
+    <string name="gpu_control_summary">Had kekerapan</string>
     <string name="cpu_cores_category">teras CPU</string>
     <string name="cpu_efficiency_cluster">Kelompok kecekapan</string>
     <string name="cpu_performance_cluster">Kelompok prestasi</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Permainan (berat)</string>
     <string name="thermal_gaming_competitive">Permainan (berdaya saing)</string>
     <string name="thermal_yuanshen">Yuanshen</string>
+    <string name="bypass_charge_title">Mengecas pintasan</string>
+    <string name="bypass_charge_summary">Kuasa peranti terus daripada pengecas</string>
+    <string name="bypass_charge_status_on">Aktif: berjalan terus dari pengecas</string>
+    <string name="bypass_charge_status_off">Tidak aktif: mengecas seperti biasa</string>
+    <string name="bypass_charge_status_on_short">hidup</string>
+    <string name="bypass_charge_status_off_short">Mati</string>
+    <string name="bypass_charge_description">Berhenti mengecas bateri dan kuasa peranti terus dari kabel USB. Ini mengurangkan haba dan mengelakkan kitaran cas tambahan semasa bermain permainan atau menavigasi. Palamkan pengecas dahulu, dan matikannya sebelum mencabut plag jika anda mahu bateri dicas semula.</string>
+    <string name="bypass_charge_not_supported">Kernel ini tidak mendedahkan nod smart_chg, jadi pengecasan pintasan tidak tersedia.</string>
+    <string name="bypass_charge_failed">Pengecasan pintasan gagal digunakan</string>
+    <string name="bypass_tile_not_supported">Tidak disokong</string>
     <string name="touch_boost_title">Rangsangan sentuhan</string>
     <string name="touch_boost_summary">Respons sentuhan yang lebih pantas</string>
     <string name="touch_boost_description">Menaikkan kadar undian pengawal sentuh, mengurangkan kependaman ketik-untuk-tindak balas. Boleh meningkatkan sedikit tarikan kuasa semasa penggunaan aktif.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Penentukuran pembesar suara</string>
     <string name="speaker_calibration_summary">ujian penentukuran kendiri pembesar suara CIT</string>
     <string name="speaker_calibration_not_found">Penentukuran pembesar suara tidak tersedia</string>
+    <string name="gpu_profiles_category">Profil GPU</string>
+    <string name="gpu_profile_standard">Standard</string>
+    <string name="gpu_profile_game">Permainan</string>
+    <string name="cpu_minimum_label">minimum</string>
+    <string name="cpu_maximum_label">maksimum</string>
+    <string name="gpu_thermal_title">Abaikan had haba</string>
+    <string name="gpu_thermal_summary">Lebih panas. Dipulihkan pada bateri 45 °C atau selepas but semula</string>
+    <string name="gpu_thermal_restored">Bateri panas, had haba GPU dipulihkan</string>
 </resources>

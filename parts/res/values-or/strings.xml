@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">ଉଚ୍ଚ ଶକ୍ତି ବ୍ୟବହାର |</string>
     <string name="cpu_extreme_warning">ଅତ୍ୟଧିକ ମୋଡ୍ ଅଧିକ ଉତ୍ତାପ ଏବଂ ବ୍ୟାଟେରୀ ଡ୍ରେନ୍ ସୃଷ୍ଟି କରେ | ଥର୍ମାଲ୍ ଥ୍ରଟଲିଂ କଦାପି ଅକ୍ଷମ ନୁହେଁ |</string>
     <string name="cpu_frequencies_category">ମାନୁଆଲ୍ ଫ୍ରିକ୍ୱେନ୍ସି ସୀମା |</string>
+    <string name="cpu_governors_category">CPU ରାଜ୍ୟପାଳ |</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">GPU ନିୟନ୍ତ୍ରଣ |</string>
+    <string name="gpu_control_summary">ଫ୍ରିକ୍ୱେନ୍ସି ସୀମା |</string>
     <string name="cpu_cores_category">CPU କୋର |</string>
     <string name="cpu_efficiency_cluster">ଦକ୍ଷତା କ୍ଲଷ୍ଟର |</string>
     <string name="cpu_performance_cluster">କାର୍ଯ୍ୟଦକ୍ଷତା କ୍ଲଷ୍ଟର |</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">ଖେଳ (ଭାରୀ)</string>
     <string name="thermal_gaming_competitive">ଖେଳ (ପ୍ରତିଯୋଗୀ)</string>
     <string name="thermal_yuanshen">ୟୁଆନସେନ୍ |</string>
+    <string name="bypass_charge_title">ବାଇପାସ୍ ଚାର୍ଜିଂ |</string>
+    <string name="bypass_charge_summary">ଡିଭାଇସକୁ ସିଧାସଳଖ ଚାର୍ଜରରୁ ଶକ୍ତି ଦିଅନ୍ତୁ |</string>
+    <string name="bypass_charge_status_on">ସକ୍ରିୟ: ଚାର୍ଜରରୁ ସିଧାସଳଖ ଚାଲୁଛି |</string>
+    <string name="bypass_charge_status_off">ନିଷ୍କ୍ରିୟ: ସାଧାରଣ ଭାବରେ ଚାର୍ଜ କରିବା |</string>
+    <string name="bypass_charge_status_on_short">ଅନ୍</string>
+    <string name="bypass_charge_status_off_short">ବନ୍ଦ</string>
+    <string name="bypass_charge_description">ବ୍ୟାଟେରୀ ଚାର୍ଜ କରିବା ବନ୍ଦ କରିଦିଏ ଏବଂ ଡିଭାଇସକୁ ସିଧାସଳଖ USB କେବୁଲରୁ ଶକ୍ତି ପ୍ରଦାନ କରେ | ଏହା ଉତ୍ତାପକୁ ହ୍ରାସ କରିଥାଏ ଏବଂ ଖେଳ କିମ୍ବା ନାଭିଗେଟ୍ କରିବା ସମୟରେ ଅତିରିକ୍ତ ଚାର୍ଜ ଚକ୍ରକୁ ଏଡାଇଥାଏ | ପ୍ରଥମେ ଏକ ଚାର୍ଜର୍ ପ୍ଲଗ୍ କରନ୍ତୁ, ଏବଂ ଯଦି ଆପଣ ବ୍ୟାଟେରୀ ପୁନର୍ବାର ଚାର୍ଜ କରିବାକୁ ଚାହୁଁଛନ୍ତି ତେବେ ଅନ୍ପ୍ଲଗ୍ କରିବା ପୂର୍ବରୁ ଏହାକୁ ବନ୍ଦ କରନ୍ତୁ |</string>
+    <string name="bypass_charge_not_supported">ଏହି କର୍ଣ୍ଣଲ ସ୍ମାର୍ଟ_ chg ନୋଡକୁ ପ୍ରକାଶ କରେ ନାହିଁ, ତେଣୁ ବାଇପାସ୍ ଚାର୍ଜିଂ ଉପଲବ୍ଧ ନାହିଁ |</string>
+    <string name="bypass_charge_failed">ବାଇପାସ୍ ଚାର୍ଜିଂ ପ୍ରୟୋଗ କରିବାରେ ବିଫଳ ହେଲା |</string>
+    <string name="bypass_tile_not_supported">ସମର୍ଥିତ ନୁହେଁ |</string>
     <string name="touch_boost_title">ସ୍ପର୍ଶ ବୃଦ୍ଧି |</string>
     <string name="touch_boost_summary">ଶୀଘ୍ର ସ୍ପର୍ଶ ପ୍ରତିକ୍ରିୟା |</string>
     <string name="touch_boost_description">ଟଚ୍-ଟୁ-ପ୍ରତିକ୍ରିୟା ବିଳମ୍ବକୁ ହ୍ରାସ କରି ସ୍ପର୍ଶ ନିୟନ୍ତ୍ରକ ମତଦାନ ହାର ବୃଦ୍ଧି କରେ | ସକ୍ରିୟ ବ୍ୟବହାର ସମୟରେ ଶକ୍ତି ଡ୍ରକୁ ସାମାନ୍ୟ ବ increase ାଇପାରେ |</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">ସ୍ପିକର କାଲିବ୍ରେସନ୍ |</string>
     <string name="speaker_calibration_summary">CIT ସ୍ପିକର ଆତ୍ମ-କାଲିବ୍ରେସନ୍ ପରୀକ୍ଷା |</string>
     <string name="speaker_calibration_not_found">ସ୍ପିକର କାଲିବ୍ରେସନ୍ ଉପଲବ୍ଧ ନାହିଁ |</string>
+    <string name="gpu_profiles_category">GPU ପ୍ରୋଫାଇଲ୍ |</string>
+    <string name="gpu_profile_standard">ମାନକ</string>
+    <string name="gpu_profile_game">ଖେଳ</string>
+    <string name="cpu_minimum_label">ସର୍ବନିମ୍ନ</string>
+    <string name="cpu_maximum_label">ସର୍ବାଧିକ</string>
+    <string name="gpu_thermal_title">ତାପଜ ସୀମାକୁ ଅଣଦେଖା କରନ୍ତୁ |</string>
+    <string name="gpu_thermal_summary">ଅଧିକ ଉତ୍ତାପ | 45 ° C ବ୍ୟାଟେରୀରେ କିମ୍ବା ପୁନ bo ବୁଟ ପରେ ପୁନ ored ସ୍ଥାପିତ |</string>
+    <string name="gpu_thermal_restored">ବ୍ୟାଟେରୀ ଗରମ, ଜିପିୟୁ ତାପଜ ସୀମା ପୁନ restored ସ୍ଥାପିତ ହେଲା |</string>
 </resources>

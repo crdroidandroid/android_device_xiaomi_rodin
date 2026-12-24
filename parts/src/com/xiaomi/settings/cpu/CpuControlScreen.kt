@@ -70,6 +70,7 @@ fun CpuControlScreen(onBack: () -> Unit) {
     var state by remember { mutableStateOf(manager.readState()) }
     var applying by remember { mutableStateOf(false) }
     var editingPolicy by remember { mutableStateOf<CpuPolicyState?>(null) }
+    var governorPolicy by remember { mutableStateOf<CpuPolicyState?>(null) }
     var showThrottleWarning by remember { mutableStateOf(false) }
 
     fun runCpuOperation(operation: () -> Boolean) {
@@ -221,6 +222,20 @@ fun CpuControlScreen(onBack: () -> Unit) {
                 }
             }
 
+            item(key = "governors") {
+                PartsPreferenceGroup(title = stringResource(R.string.cpu_governors_category)) {
+                    state.policies.forEachIndexed { index, policy ->
+                        PartsPreference(
+                            icon = Icons.Filled.Speed,
+                            title = clusterName(index, state.policies.size),
+                            summary = policy.governor,
+                            enabled = !applying,
+                            onClick = { governorPolicy = policy },
+                        )
+                    }
+                }
+            }
+
             item(key = "cores") {
                 PartsPreferenceGroup(title = stringResource(R.string.cpu_cores_category)) {
                     state.cores.forEach { core ->
@@ -256,6 +271,32 @@ fun CpuControlScreen(onBack: () -> Unit) {
             onApply = { minimum, maximum ->
                 editingPolicy = null
                 runCpuOperation { manager.setFrequencyRange(policy.id, minimum, maximum) }
+            },
+        )
+    }
+
+    governorPolicy?.let { policy ->
+        AlertDialog(
+            onDismissRequest = { governorPolicy = null },
+            title = { Text(stringResource(R.string.cpu_governors_category)) },
+            text = {
+                Column {
+                    policy.governors.forEach { governor ->
+                        TextButton(
+                            onClick = {
+                                governorPolicy = null
+                                runCpuOperation { manager.setGovernor(policy.id, governor) }
+                            },
+                        ) {
+                            Text(governor)
+                        }
+                    }
+                }
+            },
+            confirmButton = {
+                TextButton(onClick = { governorPolicy = null }) {
+                    Text(stringResource(R.string.cancel))
+                }
             },
         )
     }
@@ -346,7 +387,7 @@ private fun clusterName(index: Int, clusterCount: Int): String = when {
 }
 
 @Composable
-private fun FrequencyRangeDialog(
+internal fun FrequencyRangeDialog(
     policy: CpuPolicyState,
     clusterName: String,
     onDismiss: () -> Unit,
@@ -372,23 +413,27 @@ private fun FrequencyRangeDialog(
             Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceBetween,
-                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(16.dp),
                 ) {
-                    Text(
-                        text = stringResource(
-                            R.string.cpu_min_frequency,
-                            formatFrequency(frequencies[minimumIndex]),
-                        ),
-                        style = MaterialTheme.typography.bodyMedium,
-                    )
-                    Text(
-                        text = stringResource(
-                            R.string.cpu_max_frequency,
-                            formatFrequency(frequencies[maximumIndex]),
-                        ),
-                        style = MaterialTheme.typography.bodyMedium,
-                    )
+                    listOf(
+                        R.string.cpu_minimum_label to minimumIndex,
+                        R.string.cpu_maximum_label to maximumIndex,
+                    ).forEach { (label, index) ->
+                        Column(
+                            modifier = Modifier.weight(1f),
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                        ) {
+                            Text(
+                                text = stringResource(label),
+                                style = MaterialTheme.typography.labelMedium,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                            Text(
+                                text = formatFrequency(frequencies[index]),
+                                style = MaterialTheme.typography.titleMedium,
+                            )
+                        }
+                    }
                 }
                 if (frequencies.size > 1) {
                     RangeSlider(
@@ -420,7 +465,7 @@ private fun FrequencyRangeDialog(
 private fun nearestIndex(frequencies: List<Long>, value: Long): Int =
     frequencies.indices.minByOrNull { index -> kotlin.math.abs(frequencies[index] - value) } ?: 0
 
-private fun formatFrequency(kilohertz: Long): String =
+internal fun formatFrequency(kilohertz: Long): String =
     if (kilohertz >= 1_000_000L) {
         String.format(Locale.getDefault(), "%.2f GHz", kilohertz / 1_000_000.0)
     } else {

@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">بەکارهێنانی هێزی بەرز</string>
     <string name="cpu_extreme_warning">دۆخی توند گەرمییەکی بەرچاو زیاتر و تەواوکردنی پاتری دروست دەکات. گازگرتنی گەرمی هەرگیز لەکارناخرێت.</string>
     <string name="cpu_frequencies_category">سنووری فرێکوێنسی دەستی</string>
+    <string name="cpu_governors_category">بەڕێوەبەری CPU</string>
+    <string name="gpu_category">GPU</string>
+    <string name="gpu_control_title">کۆنترۆڵی GPU</string>
+    <string name="gpu_control_summary">سنووری فریکوێنسی</string>
     <string name="cpu_cores_category">ناوەکی سی پی یو</string>
     <string name="cpu_efficiency_cluster">پۆلی کارایی</string>
     <string name="cpu_performance_cluster">پۆلی ئەدای کارکردن</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">یاریکردن (قورس)</string>
     <string name="thermal_gaming_competitive">یاریکردن (ڕکابەری)</string>
     <string name="thermal_yuanshen">یوانشێن</string>
+    <string name="bypass_charge_title">شەحنکردنی تێپەڕێن</string>
+    <string name="bypass_charge_summary">ئامێرەکە ڕاستەوخۆ لە شەحنکەرەوە کارەبای پێبدە</string>
+    <string name="bypass_charge_status_on">چالاکە: ڕاستەوخۆ لە شەحنکەرەوە کار دەکات</string>
+    <string name="bypass_charge_status_off">ناچالاکە: شەحنکردنی ئاسایی</string>
+    <string name="bypass_charge_status_on_short">کارا</string>
+    <string name="bypass_charge_status_off_short">ناکارا</string>
+    <string name="bypass_charge_description">شەحنکردنی پاتری ڕادەگرێت و ئامێرەکە ڕاستەوخۆ لە کێبڵی USB کارەبای پێدەدات. ئەمە گەرمی کەم دەکاتەوە و لە کاتی یاری یان ڕێدۆزیدا خولی شەحنی زیادە ڕێگری لێدەکات. سەرەتا شەحنکەر ببەستە، و ئەگەر دەتەوێت پاتری دووبارە شەحن بێتەوە پێش لێکردنەوە ئەمە بکوژێنەوە.</string>
+    <string name="bypass_charge_not_supported">ئەم کێرنڵە گرێی smart_chg ی نییە، بۆیە شەحنکردنی تێپەڕێن بەردەست نییە.</string>
+    <string name="bypass_charge_failed">نەتوانرا شەحنکردنی تێپەڕێن جێبەجێ بکرێت</string>
+    <string name="bypass_tile_not_supported">پشتگیری نەکراوە</string>
     <string name="touch_boost_title">تاچ بووست</string>
     <string name="touch_boost_summary">خێراتر وەڵامدانەوەی دەست لێدان</string>
     <string name="touch_boost_description">ڕێژەی ڕاپرسی کۆنترۆڵکەری تاچ بەرز دەکاتەوە، کەمکردنەوەی کاتە شاراوەکانی پەنجەدان بۆ وەڵام. لەوانەیە لە کاتی بەکارهێنانی چالاکدا کەمێک کارەبا زیاد بکات.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">قەبارەدانانی بڵندگۆ</string>
     <string name="speaker_calibration_summary">تاقیکردنەوەی خۆ قەبارەدانانی بڵندگۆی CIT</string>
     <string name="speaker_calibration_not_found">قەبارەدانانی بڵندگۆ بەردەست نییە</string>
+    <string name="gpu_profiles_category">پرۆفایلی GPU</string>
+    <string name="gpu_profile_standard">ستاندارد</string>
+    <string name="gpu_profile_game">یاری</string>
+    <string name="cpu_minimum_label">کەمترین</string>
+    <string name="cpu_maximum_label">زۆرترین</string>
+    <string name="gpu_thermal_title">پشتگوێخستنی سنووری گەرمی</string>
+    <string name="gpu_thermal_summary">گەرمی زیاتر. لە 45 °C ی پاتری یان دوای داگیرساندنەوە دەگەڕێتەوە</string>
+    <string name="gpu_thermal_restored">پاتری گەرمە، سنووری گەرمی GPU گەڕێندرایەوە</string>
 </resources>

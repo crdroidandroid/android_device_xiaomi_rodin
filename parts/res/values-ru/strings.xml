@@ -28,6 +28,10 @@
     <string name="cpu_extreme_warning_title">Высокая мощность</string>
     <string name="cpu_extreme_warning">Экстремальный режим приводит к значительно большему нагреву и расходу заряда батареи. Тепловое регулирование никогда не отключается.</string>
     <string name="cpu_frequencies_category">Ручное ограничение частоты</string>
+    <string name="cpu_governors_category">Регулятор процессора</string>
+    <string name="gpu_category">графический процессор</string>
+    <string name="gpu_control_title">Управление графическим процессором</string>
+    <string name="gpu_control_summary">Пределы частоты</string>
     <string name="cpu_cores_category">ядер процессора</string>
     <string name="cpu_efficiency_cluster">Кластер эффективности</string>
     <string name="cpu_performance_cluster">Кластер производительности</string>
@@ -173,6 +177,16 @@
     <string name="thermal_gaming_heavy">Игры (тяжелые)</string>
     <string name="thermal_gaming_competitive">Игровые (соревновательные)</string>
     <string name="thermal_yuanshen">Юаньшэнь</string>
+    <string name="bypass_charge_title">Обход зарядки</string>
+    <string name="bypass_charge_summary">Запитайте устройство напрямую от зарядного устройства</string>
+    <string name="bypass_charge_status_on">Активный: работает напрямую от зарядного устройства</string>
+    <string name="bypass_charge_status_off">Неактивен: заряжается нормально</string>
+    <string name="bypass_charge_status_on_short">На</string>
+    <string name="bypass_charge_status_off_short">Выключенный</string>
+    <string name="bypass_charge_description">Прекращает зарядку аккумулятора и питает устройство напрямую от USB-кабеля. Это снижает нагрев и позволяет избежать дополнительных циклов зарядки во время игр или навигации. Сначала подключите зарядное устройство и выключите его, прежде чем отсоединять, если вы хотите, чтобы аккумулятор снова зарядился.</string>
+    <string name="bypass_charge_not_supported">Это ядро ​​не предоставляет доступ к узлу smart_chg, поэтому обход зарядки недоступен.</string>
+    <string name="bypass_charge_failed">Не удалось применить байпасную зарядку</string>
+    <string name="bypass_tile_not_supported">Не поддерживается</string>
     <string name="touch_boost_title">Сенсорное усиление</string>
     <string name="touch_boost_summary">Более быстрый отклик на прикосновение</string>
     <string name="touch_boost_description">Увеличивает частоту опроса сенсорного контроллера, уменьшая задержку ответа. Может немного увеличиваться энергопотребление при активном использовании.</string>
@@ -183,4 +197,12 @@
     <string name="speaker_calibration_title">Калибровка динамиков</string>
     <string name="speaker_calibration_summary">Тест самокалибровки динамика CIT</string>
     <string name="speaker_calibration_not_found">Калибровка динамиков недоступна</string>
+    <string name="gpu_profiles_category">Профиль графического процессора</string>
+    <string name="gpu_profile_standard">Стандартный</string>
+    <string name="gpu_profile_game">Игра</string>
+    <string name="cpu_minimum_label">Минимум</string>
+    <string name="cpu_maximum_label">Максимум</string>
+    <string name="gpu_thermal_title">Игнорировать температурный предел</string>
+    <string name="gpu_thermal_summary">Больше тепла. Восстанавливается при температуре батареи 45 °C или после перезагрузки.</string>
+    <string name="gpu_thermal_restored">Батарея горячая, температурный предел графического процессора восстановлен</string>
 </resources>
