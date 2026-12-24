@@ -16,6 +16,7 @@ import android.view.Display
 import android.view.Display.HdrCapabilities
 import com.xiaomi.settings.cpu.CpuControlService
 import com.xiaomi.settings.display.ColorService
+import com.xiaomi.settings.display.RefreshRateService
 import com.xiaomi.settings.thermal.ThermalUtils
 import com.xiaomi.settings.touchsampling.TouchSamplingService
 
@@ -66,6 +67,11 @@ class BootCompletedReceiver : BroadcastReceiver() {
         runCatching {
             CpuControlService.applySavedConfiguration(context)
         }.onFailure { e -> Log.e(TAG, "Failed to apply CPU configuration", e) }
+
+        // Per-app refresh rate
+        runCatching {
+            RefreshRateService.sync(context)
+        }.onFailure { e -> Log.e(TAG, "Failed to start RefreshRateService", e) }
 
         // Force-enable all HDR types (Dolby Vision, HDR10, HLG, HDR10+)
         runCatching {

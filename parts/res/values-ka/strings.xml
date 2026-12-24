@@ -16,7 +16,6 @@
     <string name="cpu_control_description">პროფილები ადაპტირდება ბირთვის მიერ გამოვლენილ სიხშირეებთან. Android თერმული დაცვა აქტიური რჩება ყველა რეჟიმში.</string>
     <string name="cpu_profiles_category">შესრულების პროფილი</string>
     <string name="cpu_profile_economy">ბატარეის დამზოგი</string>
-    <string name="cpu_profile_economy_summary">მხოლოდ ეფექტურობის ბირთვები, სიხშირეები შეზღუდულია ბატარეის ხანგრძლივობისთვის</string>
     <string name="cpu_profile_normal">ნორმალური</string>
     <string name="cpu_profile_normal_summary">ყველა ბირთვი ჩართულია ბირთვის ნორმალური ადაპტაციური დიაპაზონით</string>
     <string name="cpu_profile_boost">გაძლიერება</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">თერმული ლიმიტის იგნორირება</string>
     <string name="gpu_thermal_summary">მეტი სითბო. აღდგენილია 45 °C ბატარეაზე ან გადატვირთვის შემდეგ</string>
     <string name="gpu_thermal_restored">ბატარეა ცხელია, GPU თერმული ლიმიტი აღდგენილია</string>
+    <string name="refresh_rate_title">განახლების სიხშირე აპების მიხედვით</string>
+    <string name="refresh_rate_summary">აირჩიეთ განახლების სიხშირე თითოეული აპისთვის</string>
+    <string name="refresh_rate_default">სისტემის ნაგულისხმევი</string>
+    <string name="refresh_rate_search">აპების ძიება</string>
 </resources>

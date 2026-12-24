@@ -22,6 +22,7 @@ import com.xiaomi.settings.battery.BypassChargeScreen
 import com.xiaomi.settings.cpu.CpuControlScreen
 import com.xiaomi.settings.cpu.GpuControlScreen
 import com.xiaomi.settings.display.DisplayColoursScreen
+import com.xiaomi.settings.display.RefreshRateScreen
 import com.xiaomi.settings.display.ScreenResolutionScreen
 import com.xiaomi.settings.monitor.MemoryMonitorScreen
 import com.xiaomi.settings.thermal.ThermalManagementScreen
@@ -69,6 +70,7 @@ private fun PartsNavHost() {
             XiaomiPartsHomeScreen(
                 onNavigateToDisplay     = { nav.navigate("displayColours") },
                 onNavigateToResolution  = { nav.navigate("screenResolution") },
+                onNavigateToRefreshRate = { nav.navigate("refreshRate") },
                 onNavigateToCpu         = { nav.navigate("cpuControl") },
                 onNavigateToGpu         = { nav.navigate("gpuControl") },
                 onNavigateToBattery     = { nav.navigate("batteryStatus") },
@@ -80,6 +82,7 @@ private fun PartsNavHost() {
         }
         composable("displayColours")    { DisplayColoursScreen { nav.popBackStack() } }
         composable("screenResolution")  { ScreenResolutionScreen { nav.popBackStack() } }
+        composable("refreshRate")       { RefreshRateScreen { nav.popBackStack() } }
         composable("cpuControl")        { CpuControlScreen { nav.popBackStack() } }
         composable("gpuControl")        { GpuControlScreen { nav.popBackStack() } }
         composable("batteryStatus")     { BatteryStatusScreen { nav.popBackStack() } }

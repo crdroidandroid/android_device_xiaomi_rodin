@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Профильдер ядро тарабынан ачылган жыштыктарга ылайыкташат. Android жылуулук коргоо ар бир режимде активдүү бойдон калууда.</string>
     <string name="cpu_profiles_category">Аткаруу профили</string>
     <string name="cpu_profile_economy">Батареяны үнөмдөгүч</string>
-    <string name="cpu_profile_economy_summary">Натыйжалуулуктун өзөктөрү гана, жыштыктар батареянын узак иштөө мөөнөтү үчүн чектелген</string>
     <string name="cpu_profile_normal">Кадимки</string>
     <string name="cpu_profile_normal_summary">Бардык өзөктөр ядронун кадимки адаптация диапазону менен иштетилген</string>
     <string name="cpu_profile_boost">Boost</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Термикалык чектөөгө көңүл бурбаңыз</string>
     <string name="gpu_thermal_summary">Көбүрөөк жылуулук. 45 °C батареяда же кайра жүктөөдөн кийин калыбына келтирилген</string>
     <string name="gpu_thermal_restored">Батарея ысык, GPU жылуулук чеги калыбына келтирилди</string>
+    <string name="refresh_rate_title">Ар бир колдонмонун жаңыртуу жыштыгы</string>
+    <string name="refresh_rate_summary">Ар бир колдонмо үчүн жаңыртуу жыштыгын тандаңыз</string>
+    <string name="refresh_rate_default">Тутумдун демейки параметри</string>
+    <string name="refresh_rate_search">Колдонмолорду издөө</string>
 </resources>

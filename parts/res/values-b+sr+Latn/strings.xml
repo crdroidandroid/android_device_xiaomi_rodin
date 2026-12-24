@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Profili se prilagođavaju frekvencijama izloženim od strane kernela. Android termička zaštita ostaje aktivna u svakom režimu.</string>
     <string name="cpu_profiles_category">Profil performansi</string>
     <string name="cpu_profile_economy">Ušteda baterije</string>
-    <string name="cpu_profile_economy_summary">Samo efikasna jezgra, frekvencije su ograničene za duži vek trajanja baterije</string>
     <string name="cpu_profile_normal">Normalno</string>
     <string name="cpu_profile_normal_summary">Sva jezgra su omogućena sa normalnim prilagodljivim opsegom kernela</string>
     <string name="cpu_profile_boost">Boost</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Занемарите термичку границу</string>
     <string name="gpu_thermal_summary">Више топлоте. Враћа се на батерији од 45 °Ц или након поновног покретања</string>
     <string name="gpu_thermal_restored">Батерија је врућа, топлотно ограничење ГПУ-а је враћено</string>
+    <string name="refresh_rate_title">Brzina osvežavanja po aplikaciji</string>
+    <string name="refresh_rate_summary">Izaberite brzinu osvežavanja za svaku aplikaciju</string>
+    <string name="refresh_rate_default">Podrazumevano sistemsko</string>
+    <string name="refresh_rate_search">Pretražite aplikacije</string>
 </resources>

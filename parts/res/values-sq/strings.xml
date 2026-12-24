@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Profilet përshtaten me frekuencat e ekspozuara nga kerneli. Mbrojtja termike Android mbetet aktive në çdo modalitet.</string>
     <string name="cpu_profiles_category">Profili i performancës</string>
     <string name="cpu_profile_economy">Kursyesi i baterisë</string>
-    <string name="cpu_profile_economy_summary">Vetëm bërthamat e efikasitetit, frekuencat e kufizuara për jetëgjatësi më të gjatë të baterisë</string>
     <string name="cpu_profile_normal">Normale</string>
     <string name="cpu_profile_normal_summary">Të gjitha bërthamat e aktivizuara me diapazonin normal adaptiv të kernelit</string>
     <string name="cpu_profile_boost">Nxitje</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Injoroni kufirin termik</string>
     <string name="gpu_thermal_summary">Më shumë nxehtësi. Rivendos në baterinë 45 °C ose pas rindezjes</string>
     <string name="gpu_thermal_restored">Bateria është e nxehtë, kufiri termik i GPU-së është restauruar</string>
+    <string name="refresh_rate_title">Shpejtësia e rifreskimit sipas aplikacionit</string>
+    <string name="refresh_rate_summary">Zgjidh shpejtësinë e rifreskimit për çdo aplikacion</string>
+    <string name="refresh_rate_default">Parazgjedhja e sistemit</string>
+    <string name="refresh_rate_search">Kërko aplikacione</string>
 </resources>

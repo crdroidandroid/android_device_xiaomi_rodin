@@ -16,7 +16,6 @@
     <string name="cpu_control_description">መገለጫዎች በከርነል ከተጋለጡ ድግግሞሾች ጋር ይጣጣማሉ። አንድሮይድ የሙቀት ጥበቃ በሁሉም ሁነታ ንቁ ሆኖ ይቆያል።</string>
     <string name="cpu_profiles_category">የአፈጻጸም መገለጫ</string>
     <string name="cpu_profile_economy">ባትሪ ቆጣቢ</string>
-    <string name="cpu_profile_economy_summary">የውጤታማነት ኮሮች ብቻ፣ ድግግሞሾች ለረጅም የባትሪ ዕድሜ ተዘግተዋል።</string>
     <string name="cpu_profile_normal">መደበኛ</string>
     <string name="cpu_profile_normal_summary">ሁሉም ኮሮች በከርነል መደበኛ የመላመድ ክልል ነቅተዋል።</string>
     <string name="cpu_profile_boost">ከፍ ማድረግ</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">የሙቀት ገደብን ችላ በል</string>
     <string name="gpu_thermal_summary">ተጨማሪ ሙቀት. በ 45 ዲግሪ ሴንቲ ግሬድ ባትሪ ወይም ዳግም ከተነሳ በኋላ ወደነበረበት ተመልሷል</string>
     <string name="gpu_thermal_restored">የባትሪ ሙቀት፣ የጂፒዩ የሙቀት ገደብ ተመልሷል</string>
+    <string name="refresh_rate_title">የእያንዳንዱ መተግበሪያ የማደስ ፍጥነት</string>
+    <string name="refresh_rate_summary">ለእያንዳንዱ መተግበሪያ የማደስ ፍጥነት ይምረጡ</string>
+    <string name="refresh_rate_default">የሥርዓት ነባሪ</string>
+    <string name="refresh_rate_search">መተግበሪያዎችን ፈልግ</string>
 </resources>

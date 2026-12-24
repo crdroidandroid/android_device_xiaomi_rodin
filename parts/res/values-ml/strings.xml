@@ -16,7 +16,6 @@
     <string name="cpu_control_description">പ്രൊഫൈലുകൾ കേർണൽ തുറന്നുകാട്ടുന്ന ആവൃത്തികളുമായി പൊരുത്തപ്പെടുന്നു. ആൻഡ്രോയിഡ് തെർമൽ പ്രൊട്ടക്ഷൻ എല്ലാ മോഡിലും സജീവമായി തുടരുന്നു.</string>
     <string name="cpu_profiles_category">പ്രകടന പ്രൊഫൈൽ</string>
     <string name="cpu_profile_economy">ബാറ്ററി സേവർ</string>
-    <string name="cpu_profile_economy_summary">എഫിഷ്യൻസി കോറുകൾ മാത്രം, ദൈർഘ്യമേറിയ ബാറ്ററി ലൈഫിനുള്ള ഫ്രീക്വൻസികൾ</string>
     <string name="cpu_profile_normal">സാധാരണ</string>
     <string name="cpu_profile_normal_summary">എല്ലാ കോറുകളും കേർണലിൻ്റെ സാധാരണ അഡാപ്റ്റീവ് ശ്രേണി ഉപയോഗിച്ച് പ്രവർത്തനക്ഷമമാക്കി</string>
     <string name="cpu_profile_boost">ബൂസ്റ്റ്</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">താപ പരിധി അവഗണിക്കുക</string>
     <string name="gpu_thermal_summary">കൂടുതൽ ചൂട്. 45 °C ബാറ്ററിയിലോ റീബൂട്ടിന് ശേഷമോ പുനഃസ്ഥാപിച്ചു</string>
     <string name="gpu_thermal_restored">ബാറ്ററി ചൂട്, GPU താപ പരിധി പുനഃസ്ഥാപിച്ചു</string>
+    <string name="refresh_rate_title">ഓരോ ആപ്പിനുമുള്ള റീഫ്രഷ് റേറ്റ്</string>
+    <string name="refresh_rate_summary">ഓരോ ആപ്പിനും റീഫ്രഷ് റേറ്റ് തിരഞ്ഞെടുക്കുക</string>
+    <string name="refresh_rate_default">സിസ്‌റ്റം ഡിഫോൾട്ട്</string>
+    <string name="refresh_rate_search">ആപ്പുകൾ തിരയുക</string>
 </resources>

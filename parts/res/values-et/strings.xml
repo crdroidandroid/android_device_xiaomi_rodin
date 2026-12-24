@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Profiilid kohanduvad kerneli eksponeeritud sagedustega. Androidi termokaitse jääb aktiivseks igas režiimis.</string>
     <string name="cpu_profiles_category">Toimivusprofiil</string>
     <string name="cpu_profile_economy">Akusäästja</string>
-    <string name="cpu_profile_economy_summary">Ainult tõhusad südamikud, sagedused on aku pikema tööea tagamiseks piiratud</string>
     <string name="cpu_profile_normal">Tavaline</string>
     <string name="cpu_profile_normal_summary">Kõik tuumad on lubatud kerneli tavalises adaptiivses vahemikus</string>
     <string name="cpu_profile_boost">Boost</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Ignoreeri soojuspiirangut</string>
     <string name="gpu_thermal_summary">Rohkem soojust. Taastatud 45 °C aku juures või pärast taaskäivitamist</string>
     <string name="gpu_thermal_restored">Aku kuum, GPU termiline piirang taastatud</string>
+    <string name="refresh_rate_title">Rakendusepõhine värskendussagedus</string>
+    <string name="refresh_rate_summary">Valige iga rakenduse jaoks värskendussagedus</string>
+    <string name="refresh_rate_default">Süsteemi vaikeseade</string>
+    <string name="refresh_rate_search">Otsige rakendusi</string>
 </resources>

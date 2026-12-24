@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Պրոֆիլները հարմարվում են միջուկի բացահայտած հաճախականություններին: Android-ի ջերմային պաշտպանությունը մնում է ակտիվ բոլոր ռեժիմներում:</string>
     <string name="cpu_profiles_category">Կատարման պրոֆիլ</string>
     <string name="cpu_profile_economy">Մարտկոցի տնտեսում</string>
-    <string name="cpu_profile_economy_summary">Միայն արդյունավետության միջուկներ, հաճախականություններ, որոնք սահմանափակում են մարտկոցի ավելի երկար ժամկետը</string>
     <string name="cpu_profile_normal">Նորմալ</string>
     <string name="cpu_profile_normal_summary">Բոլոր միջուկները միացված են միջուկի նորմալ հարմարվողական տիրույթով</string>
     <string name="cpu_profile_boost">Բարձրացնել</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Անտեսեք ջերմային սահմանը</string>
     <string name="gpu_thermal_summary">Ավելի շատ ջերմություն: Վերականգնվում է 45 °C մարտկոցով կամ վերագործարկումից հետո</string>
     <string name="gpu_thermal_restored">Մարտկոցը տաք է, GPU-ի ջերմային սահմանը վերականգնված է</string>
+    <string name="refresh_rate_title">Թարմացման հաճախականությունն ըստ հավելվածի</string>
+    <string name="refresh_rate_summary">Ընտրեք թարմացման հաճախականությունը յուրաքանչյուր հավելվածի համար</string>
+    <string name="refresh_rate_default">Համակարգի կանխադրված</string>
+    <string name="refresh_rate_search">Որոնել հավելվածներ</string>
 </resources>

@@ -16,7 +16,6 @@
     <string name="cpu_control_description">प्रोफाइल कर्नलद्वारे उघड केलेल्या फ्रिक्वेन्सीशी जुळवून घेतात. Android थर्मल संरक्षण प्रत्येक मोडमध्ये सक्रिय राहते.</string>
     <string name="cpu_profiles_category">कार्यप्रदर्शन प्रोफाइल</string>
     <string name="cpu_profile_economy">बॅटरी सेव्‍हर</string>
-    <string name="cpu_profile_economy_summary">केवळ कार्यक्षमता कोर, दीर्घ बॅटरी आयुष्यासाठी फ्रिक्वेन्सी मर्यादित</string>
     <string name="cpu_profile_normal">सामान्य</string>
     <string name="cpu_profile_normal_summary">कर्नलच्या सामान्य अनुकूली श्रेणीसह सर्व कोर सक्षम केले आहेत</string>
     <string name="cpu_profile_boost">बूस्ट</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">थर्मल मर्यादेकडे दुर्लक्ष करा</string>
     <string name="gpu_thermal_summary">जास्त उष्णता. 45 °C बॅटरीवर किंवा रीबूट केल्यानंतर पुनर्संचयित</string>
     <string name="gpu_thermal_restored">बॅटरी गरम, GPU थर्मल मर्यादा पुनर्संचयित</string>
+    <string name="refresh_rate_title">प्रत्येक अ‍ॅपचा रिफ्रेश रेट</string>
+    <string name="refresh_rate_summary">प्रत्येक अ‍ॅपसाठी रिफ्रेश रेट निवडा</string>
+    <string name="refresh_rate_default">सिस्टीम डीफॉल्ट</string>
+    <string name="refresh_rate_search">ॲप्स शोधा</string>
 </resources>

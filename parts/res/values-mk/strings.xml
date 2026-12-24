@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Профилите се прилагодуваат на фреквенциите изложени од кернелот. Термичката заштита на Android останува активна во секој режим.</string>
     <string name="cpu_profiles_category">Профил на перформанси</string>
     <string name="cpu_profile_economy">Штедач на батерија</string>
-    <string name="cpu_profile_economy_summary">Само јадра за ефикасност, фреквенции ограничени за подолго траење на батеријата</string>
     <string name="cpu_profile_normal">Нормално</string>
     <string name="cpu_profile_normal_summary">Сите јадра се овозможени со нормалниот адаптивен опсег на јадрото</string>
     <string name="cpu_profile_boost">Засили</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Игнорирајте ја термичката граница</string>
     <string name="gpu_thermal_summary">Повеќе топлина. Обновен на 45 °C батерија или по рестартирање</string>
     <string name="gpu_thermal_restored">Батеријата е жешка, термичката граница на графичкиот процесор е вратена</string>
+    <string name="refresh_rate_title">Стапка на освежување по апликација</string>
+    <string name="refresh_rate_summary">Изберете стапка на освежување за секоја апликација</string>
+    <string name="refresh_rate_default">Стандардно за системот</string>
+    <string name="refresh_rate_search">Пребарувајте апликации</string>
 </resources>

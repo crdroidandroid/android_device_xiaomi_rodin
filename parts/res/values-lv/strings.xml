@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Profili pielāgojas kodola pakļautajām frekvencēm. Android termiskā aizsardzība paliek aktīva visos režīmos.</string>
     <string name="cpu_profiles_category">Veiktspējas profils</string>
     <string name="cpu_profile_economy">Akumulatora enerģijas taupīšanas režīms</string>
-    <string name="cpu_profile_economy_summary">Tikai efektivitātes serdeņi, ierobežotas frekvences ilgākam akumulatora darbības laikam</string>
     <string name="cpu_profile_normal">Normāls</string>
     <string name="cpu_profile_normal_summary">Visi kodoli ir iespējoti ar kodola parasto adaptīvo diapazonu</string>
     <string name="cpu_profile_boost">Palielināt</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Ignorēt termisko ierobežojumu</string>
     <string name="gpu_thermal_summary">Vairāk siltuma. Atjaunots pie 45 °C akumulatora vai pēc pārstartēšanas</string>
     <string name="gpu_thermal_restored">Akumulators ir karsts, GPU termiskais ierobežojums ir atjaunots</string>
+    <string name="refresh_rate_title">Atsvaidzes intensitāte katrai lietotnei</string>
+    <string name="refresh_rate_summary">Izvēlieties atsvaidzes intensitāti katrai lietotnei</string>
+    <string name="refresh_rate_default">Sistēmas noklusējums</string>
+    <string name="refresh_rate_search">Meklēt lietotnes</string>
 </resources>

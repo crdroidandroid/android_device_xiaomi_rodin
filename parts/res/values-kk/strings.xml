@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Профильдер ядро шығаратын жиіліктерге бейімделеді. Android термиялық қорғанысы кез келген режимде белсенді болып қалады.</string>
     <string name="cpu_profiles_category">Өнімділік профилі</string>
     <string name="cpu_profile_economy">Батареяны үнемдеу</string>
-    <string name="cpu_profile_economy_summary">Тек тиімділік ядролары, жиіліктер батареяның ұзағырақ қызмет ету мерзімі үшін шектелген</string>
     <string name="cpu_profile_normal">Қалыпты</string>
     <string name="cpu_profile_normal_summary">Барлық ядролар ядроның қалыпты бейімделу ауқымымен қосылған</string>
     <string name="cpu_profile_boost">Күшейтіңіз</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Термиялық шектеуді елемеңіз</string>
     <string name="gpu_thermal_summary">Көбірек жылу. 45 °C батареяда немесе қайта жүктегеннен кейін қалпына келтірілді</string>
     <string name="gpu_thermal_restored">Батарея ыстық, GPU термиялық шегі қалпына келтірілді</string>
+    <string name="refresh_rate_title">Әр қолданбаның жаңарту жиілігі</string>
+    <string name="refresh_rate_summary">Әр қолданба үшін жаңарту жиілігін таңдаңыз</string>
+    <string name="refresh_rate_default">Жүйенің әдепкі параметрі</string>
+    <string name="refresh_rate_search">Қолданбаларды іздеу</string>
 </resources>

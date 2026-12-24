@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Profilurile se adaptează la frecvențele expuse de nucleu. Protecția termică Android rămâne activă în fiecare mod.</string>
     <string name="cpu_profiles_category">Profil de performanță</string>
     <string name="cpu_profile_economy">Economisirea bateriei</string>
-    <string name="cpu_profile_economy_summary">Numai miezuri de eficiență, frecvențe limitate pentru o viață mai lungă a bateriei</string>
     <string name="cpu_profile_normal">Normal</string>
     <string name="cpu_profile_normal_summary">Toate nucleele sunt activate cu intervalul adaptiv normal al nucleului</string>
     <string name="cpu_profile_boost">Boost</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Ignorați limita termică</string>
     <string name="gpu_thermal_summary">Mai multă căldură. Restaurat la 45 °C baterie sau după repornire</string>
     <string name="gpu_thermal_restored">Bateria fierbinte, limita termică GPU restabilită</string>
+    <string name="refresh_rate_title">Rată de reîmprospătare per aplicație</string>
+    <string name="refresh_rate_summary">Alege o rată de reîmprospătare pentru fiecare aplicație</string>
+    <string name="refresh_rate_default">Prestabilită de sistem</string>
+    <string name="refresh_rate_search">Caută aplicații</string>
 </resources>

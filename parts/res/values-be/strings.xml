@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Профілі адаптуюцца да частот, адкрытых ядром. Тэрмаабарона Android застаецца актыўнай у кожным рэжыме.</string>
     <string name="cpu_profiles_category">Профіль прадукцыйнасці</string>
     <string name="cpu_profile_economy">Рэжым энергазберажэння</string>
-    <string name="cpu_profile_economy_summary">Толькі эфектыўныя ядра, абмежаванне частот для падаўжэння часу аўтаномнай працы</string>
     <string name="cpu_profile_normal">Нармальны</string>
     <string name="cpu_profile_normal_summary">Усе ядра ўключаны ў звычайны адаптыўны дыяпазон ядра</string>
     <string name="cpu_profile_boost">Павышэнне</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Ігнараваць цеплавы ліміт</string>
     <string name="gpu_thermal_summary">Больш цяпла. Аднаўляецца пры тэмпературы батарэі 45 °C або пасля перазагрузкі</string>
     <string name="gpu_thermal_restored">Батарэя разагрэта, абмежаванне тэмпературы GPU адноўлена</string>
+    <string name="refresh_rate_title">Частата абнаўлення для праграм</string>
+    <string name="refresh_rate_summary">Выберыце частату абнаўлення для кожнай праграмы</string>
+    <string name="refresh_rate_default">Стандартная сістэмная</string>
+    <string name="refresh_rate_search">Пошук праграм</string>
 </resources>

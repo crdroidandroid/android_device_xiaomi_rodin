@@ -16,7 +16,6 @@
     <string name="cpu_control_description">प्रोफाइल कर्नेल द्वारा उजागर आवृत्तियों के अनुकूल होते हैं। एंड्रॉइड थर्मल प्रोटेक्शन हर मोड में सक्रिय रहता है।</string>
     <string name="cpu_profiles_category">प्रदर्शन प्रोफ़ाइल</string>
     <string name="cpu_profile_economy">बैटरी सेवर</string>
-    <string name="cpu_profile_economy_summary">केवल दक्षता कोर, लंबी बैटरी जीवन के लिए आवृत्तियों को सीमित किया गया</string>
     <string name="cpu_profile_normal">सामान्य</string>
     <string name="cpu_profile_normal_summary">सभी कोर कर्नेल की सामान्य अनुकूली सीमा के साथ सक्षम हैं</string>
     <string name="cpu_profile_boost">बूस्ट</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">थर्मल सीमा पर ध्यान न दें</string>
     <string name="gpu_thermal_summary">अधिक गर्मी. 45 डिग्री सेल्सियस बैटरी पर या रिबूट के बाद बहाल किया गया</string>
     <string name="gpu_thermal_restored">बैटरी गर्म हो गई, GPU थर्मल सीमा बहाल हो गई</string>
+    <string name="refresh_rate_title">हर ऐप्लिकेशन के लिए रीफ़्रेश रेट</string>
+    <string name="refresh_rate_summary">हर ऐप्लिकेशन के लिए रीफ़्रेश रेट चुनें</string>
+    <string name="refresh_rate_default">सिस्टम डिफ़ॉल्ट</string>
+    <string name="refresh_rate_search">ऐप्लिकेशन खोजें</string>
 </resources>

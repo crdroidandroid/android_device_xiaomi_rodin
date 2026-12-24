@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Profiele pas aan by die frekwensies wat deur die kern blootgestel word. Android-termiese beskerming bly aktief in elke modus.</string>
     <string name="cpu_profiles_category">Prestasieprofiel</string>
     <string name="cpu_profile_economy">Batterybespaarder</string>
-    <string name="cpu_profile_economy_summary">Slegs doeltreffendheidskerne, frekwensies beperk vir langer batterylewe</string>
     <string name="cpu_profile_normal">Normaal</string>
     <string name="cpu_profile_normal_summary">Alle kerns geaktiveer met die kern se normale aanpasbare reeks</string>
     <string name="cpu_profile_boost">Versterking</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Ignoreer termiese limiet</string>
     <string name="gpu_thermal_summary">Meer hitte. Herstel by 45 °C battery of na herselflaai</string>
     <string name="gpu_thermal_restored">Battery warm, GPU termiese limiet herstel</string>
+    <string name="refresh_rate_title">Verfristempo per app</string>
+    <string name="refresh_rate_summary">Kies ’n verfristempo vir elke app</string>
+    <string name="refresh_rate_default">Stelselverstek</string>
+    <string name="refresh_rate_search">Soek programme</string>
 </resources>

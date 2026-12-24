@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Профілі адаптуються до частот, наданих ядром. Теплозахист Android залишається активним у будь-якому режимі.</string>
     <string name="cpu_profiles_category">Профіль продуктивності</string>
     <string name="cpu_profile_economy">Режим енергозбереження</string>
-    <string name="cpu_profile_economy_summary">Лише ефективні ядра, частоти обмежені для довшого терміну служби акумулятора</string>
     <string name="cpu_profile_normal">Нормальний</string>
     <string name="cpu_profile_normal_summary">Усі ядра ввімкнено з нормальним діапазоном адаптації ядра</string>
     <string name="cpu_profile_boost">Посилення</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Ігнорувати теплове обмеження</string>
     <string name="gpu_thermal_summary">Більше тепла. Відновиться за 45 °C акумулятора або після перезапуску</string>
     <string name="gpu_thermal_restored">Акумулятор гарячий, теплове обмеження GPU відновлено</string>
+    <string name="refresh_rate_title">Частота оновлення для додатків</string>
+    <string name="refresh_rate_summary">Виберіть частоту оновлення для кожного додатка</string>
+    <string name="refresh_rate_default">Системна за умовчанням</string>
+    <string name="refresh_rate_search">Пошук додатків</string>
 </resources>

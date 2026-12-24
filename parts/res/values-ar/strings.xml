@@ -16,7 +16,6 @@
     <string name="cpu_control_description">تتكيف الملفات الشخصية مع الترددات التي تتعرض لها النواة. تظل الحماية الحرارية لنظام Android نشطة في كل وضع.</string>
     <string name="cpu_profiles_category">ملف تعريف الأداء</string>
     <string name="cpu_profile_economy">توفير شحن البطارية</string>
-    <string name="cpu_profile_economy_summary">نوى الكفاءة فقط، والترددات محددة لعمر أطول للبطارية</string>
     <string name="cpu_profile_normal">عادي</string>
     <string name="cpu_profile_normal_summary">جميع النوى ممكّنة بنطاق التكيف الطبيعي للنواة</string>
     <string name="cpu_profile_boost">دفعة</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">تجاهل الحد الحراري</string>
     <string name="gpu_thermal_summary">المزيد من الحرارة. تمت استعادته عند 45 درجة مئوية للبطارية أو بعد إعادة التشغيل</string>
     <string name="gpu_thermal_restored">البطارية ساخنة، وتم استعادة الحد الحراري لوحدة معالجة الرسومات</string>
+    <string name="refresh_rate_title">معدل التحديث لكل تطبيق</string>
+    <string name="refresh_rate_summary">اختيار معدل التحديث لكل تطبيق</string>
+    <string name="refresh_rate_default">الإعداد التلقائي للنظام</string>
+    <string name="refresh_rate_search">البحث في التطبيقات</string>
 </resources>

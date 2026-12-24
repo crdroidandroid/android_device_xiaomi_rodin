@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Τα προφίλ προσαρμόζονται στις συχνότητες που εκτίθενται από τον πυρήνα. Η θερμική προστασία Android παραμένει ενεργή σε κάθε λειτουργία.</string>
     <string name="cpu_profiles_category">Προφίλ απόδοσης</string>
     <string name="cpu_profile_economy">Εξοικονόμηση μπαταρίας</string>
-    <string name="cpu_profile_economy_summary">Μόνο πυρήνες αποδοτικότητας, περιορισμένες συχνότητες για μεγαλύτερη διάρκεια ζωής της μπαταρίας</string>
     <string name="cpu_profile_normal">Κανονικό</string>
     <string name="cpu_profile_normal_summary">Όλοι οι πυρήνες ενεργοποιημένοι με την κανονική προσαρμοστική περιοχή του πυρήνα</string>
     <string name="cpu_profile_boost">Ενίσχυση</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Αγνοήστε το θερμικό όριο</string>
     <string name="gpu_thermal_summary">Περισσότερη ζέστη. Αποκαταστάθηκε στους 45 °C μπαταρία ή μετά την επανεκκίνηση</string>
     <string name="gpu_thermal_restored">Ζεστή μπαταρία, αποκαταστάθηκε το θερμικό όριο GPU</string>
+    <string name="refresh_rate_title">Ρυθμός ανανέωσης ανά εφαρμογή</string>
+    <string name="refresh_rate_summary">Επιλέξτε ρυθμό ανανέωσης για κάθε εφαρμογή</string>
+    <string name="refresh_rate_default">Προεπιλογή συστήματος</string>
+    <string name="refresh_rate_search">Αναζήτηση εφαρμογών</string>
 </resources>

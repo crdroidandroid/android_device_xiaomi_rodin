@@ -16,7 +16,6 @@
     <string name="cpu_control_description">ప్రొఫైల్‌లు కెర్నల్ ద్వారా బహిర్గతమయ్యే ఫ్రీక్వెన్సీలకు అనుగుణంగా ఉంటాయి. Android థర్మల్ రక్షణ ప్రతి మోడ్‌లో సక్రియంగా ఉంటుంది.</string>
     <string name="cpu_profiles_category">పనితీరు ప్రొఫైల్</string>
     <string name="cpu_profile_economy">బ్యాటరీ సేవర్</string>
-    <string name="cpu_profile_economy_summary">ఎఫిషియెన్సీ కోర్‌లు మాత్రమే, ఎక్కువ బ్యాటరీ లైఫ్ కోసం ఫ్రీక్వెన్సీలు పరిమితం చేయబడ్డాయి</string>
     <string name="cpu_profile_normal">సాధారణం</string>
     <string name="cpu_profile_normal_summary">అన్ని కోర్లు కెర్నల్ యొక్క సాధారణ అనుకూల పరిధితో ప్రారంభించబడ్డాయి</string>
     <string name="cpu_profile_boost">బూస్ట్</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">థర్మల్ పరిమితిని విస్మరించండి</string>
     <string name="gpu_thermal_summary">మరింత వేడి. 45 °C బ్యాటరీ వద్ద లేదా రీబూట్ తర్వాత పునరుద్ధరించబడింది</string>
     <string name="gpu_thermal_restored">బ్యాటరీ వేడి, GPU థర్మల్ పరిమితి పునరుద్ధరించబడింది</string>
+    <string name="refresh_rate_title">ప్రతి యాప్ రిఫ్రెష్ రేట్</string>
+    <string name="refresh_rate_summary">ప్రతి యాప్‌కు రిఫ్రెష్ రేట్‌ను ఎంచుకోండి</string>
+    <string name="refresh_rate_default">సిస్టమ్ ఆటోమేటిక్ సెట్టింగ్</string>
+    <string name="refresh_rate_search">యాప్‌లను సెర్చ్ చేయండి</string>
 </resources>

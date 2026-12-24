@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Profil beradaptasi dengan frekuensi yang diekspos oleh kernel. Perlindungan termal Android tetap aktif di setiap mode.</string>
     <string name="cpu_profiles_category">Profil kinerja</string>
     <string name="cpu_profile_economy">Penghemat Baterai</string>
-    <string name="cpu_profile_economy_summary">Hanya inti efisiensi, frekuensi dibatasi untuk masa pakai baterai lebih lama</string>
     <string name="cpu_profile_normal">Biasa</string>
     <string name="cpu_profile_normal_summary">Semua inti diaktifkan dengan rentang adaptif normal kernel</string>
     <string name="cpu_profile_boost">Peningkatan</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Abaikan batas termal</string>
     <string name="gpu_thermal_summary">Lebih banyak panas. Dipulihkan pada baterai 45 °C atau setelah reboot</string>
     <string name="gpu_thermal_restored">Baterai panas, batas termal GPU dipulihkan</string>
+    <string name="refresh_rate_title">Kecepatan refresh per aplikasi</string>
+    <string name="refresh_rate_summary">Pilih kecepatan refresh untuk setiap aplikasi</string>
+    <string name="refresh_rate_default">Default sistem</string>
+    <string name="refresh_rate_search">Telusuri aplikasi</string>
 </resources>

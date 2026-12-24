@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Profaili hubadilika kulingana na masafa yaliyofichuliwa na kernel. Ulinzi wa mfumo wa joto wa Android unaendelea kutumika katika kila hali.</string>
     <string name="cpu_profiles_category">Wasifu wa utendaji</string>
     <string name="cpu_profile_economy">Kiokoa Betri</string>
-    <string name="cpu_profile_economy_summary">Viini vya utendakazi pekee, masafa yamepunguzwa kwa muda mrefu wa matumizi ya betri</string>
     <string name="cpu_profile_normal">Kawaida</string>
     <string name="cpu_profile_normal_summary">Misingi yote imewashwa kwa masafa ya kawaida ya kubadilika ya kernel</string>
     <string name="cpu_profile_boost">Kuongeza</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Puuza kikomo cha joto</string>
     <string name="gpu_thermal_summary">Joto zaidi. Imerejeshwa kwa betri ya 45 °C au baada ya kuwasha upya</string>
     <string name="gpu_thermal_restored">Betri ina moto, kikomo cha joto cha GPU kimerejeshwa</string>
+    <string name="refresh_rate_title">Kasi ya kuonyesha upya kwa kila programu</string>
+    <string name="refresh_rate_summary">Chagua kasi ya kuonyesha upya kwa kila programu</string>
+    <string name="refresh_rate_default">Chaguomsingi la mfumo</string>
+    <string name="refresh_rate_search">Tafuta programu</string>
 </resources>

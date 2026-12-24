@@ -16,7 +16,6 @@
     <string name="cpu_control_description">আলেখ্যনসমূহ কাৰ্ণেলে উন্মোচন কৰা কম্পাঙ্কসমূহৰ সৈতে খাপ খায়। প্ৰতিটো মোডতে এণ্ড্ৰইড থাৰ্মেল প্ৰটেকচন সক্ৰিয় হৈ থাকে।</string>
     <string name="cpu_profiles_category">পৰিৱেশন আলেখ্যন</string>
     <string name="cpu_profile_economy">বেটাৰী সঞ্চয়কাৰী</string>
-    <string name="cpu_profile_economy_summary">কেৱল দক্ষতা কোৰ, দীঘলীয়া বেটাৰী জীৱনৰ বাবে কম্পাঙ্কসমূহ কেপ কৰা হৈছে</string>
     <string name="cpu_profile_normal">স্বাভাৱিক</string>
     <string name="cpu_profile_normal_summary">সকলো কোৰ কাৰ্ণেলৰ সাধাৰণ অভিযোজিত পৰিসৰৰ সৈতে সামৰ্থবান কৰা হৈছে</string>
     <string name="cpu_profile_boost">বুষ্ট</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">তাপীয় সীমাক আওকাণ কৰক</string>
     <string name="gpu_thermal_summary">অধিক গৰম। 45 °C বেটাৰীত বা পুনৰাৰম্ভ কৰাৰ পিছত পুনৰুদ্ধাৰ কৰা হৈছে</string>
     <string name="gpu_thermal_restored">বেটাৰী গৰম, GPU তাপীয় সীমা পুনৰুদ্ধাৰ কৰা হৈছে</string>
+    <string name="refresh_rate_title">প্ৰতিটো এপৰ ৰিফ্ৰেশ্ব ৰেট</string>
+    <string name="refresh_rate_summary">প্ৰতিটো এপৰ বাবে ৰিফ্ৰেশ্ব ৰেট বাছনি কৰক</string>
+    <string name="refresh_rate_default">ছিষ্টেম ডিফ’ল্ট</string>
+    <string name="refresh_rate_search">এপ সন্ধান কৰক</string>
 </resources>

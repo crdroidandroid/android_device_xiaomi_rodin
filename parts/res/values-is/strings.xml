@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Snið aðlagast tíðnunum sem kjarnan sýnir. Android hitavörn er áfram virk í öllum stillingum.</string>
     <string name="cpu_profiles_category">Frammistöðusnið</string>
     <string name="cpu_profile_economy">Rafhlöðusparnaður</string>
-    <string name="cpu_profile_economy_summary">Einungis skilvirknikjarnar, tíðni háð fyrir lengri endingu rafhlöðunnar</string>
     <string name="cpu_profile_normal">Venjulegt</string>
     <string name="cpu_profile_normal_summary">Allir kjarna virkir með venjulegu aðlögunarsviði kjarnans</string>
     <string name="cpu_profile_boost">Uppörvun</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Hunsa hitamörk</string>
     <string name="gpu_thermal_summary">Meiri hiti. Endurheimt við 45 °C rafhlöðu eða eftir endurræsingu</string>
     <string name="gpu_thermal_restored">Rafhlaða heit, GPU hitamörk endurheimt</string>
+    <string name="refresh_rate_title">Endurnýjunartíðni fyrir hvert forrit</string>
+    <string name="refresh_rate_summary">Veldu endurnýjunartíðni fyrir hvert forrit</string>
+    <string name="refresh_rate_default">Sjálfgildi kerfis</string>
+    <string name="refresh_rate_search">Leita í forritum</string>
 </resources>

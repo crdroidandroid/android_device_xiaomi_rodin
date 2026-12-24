@@ -16,7 +16,6 @@
     <string name="cpu_control_description">প্রোফাইলগুলি কার্নেলের দ্বারা প্রকাশিত ফ্রিকোয়েন্সির সাথে খাপ খায়। অ্যান্ড্রয়েড থার্মাল সুরক্ষা প্রতিটি মোডে সক্রিয় থাকে।</string>
     <string name="cpu_profiles_category">পারফরম্যান্স প্রোফাইল</string>
     <string name="cpu_profile_economy">ব্যাটারি সেভার</string>
-    <string name="cpu_profile_economy_summary">শুধুমাত্র এফিসিয়েন্সি কোর, দীর্ঘ ব্যাটারি লাইফের জন্য ফ্রিকোয়েন্সি সীমাবদ্ধ</string>
     <string name="cpu_profile_normal">স্বাভাবিক</string>
     <string name="cpu_profile_normal_summary">সমস্ত কোর কার্নেলের স্বাভাবিক অভিযোজিত পরিসরের সাথে সক্ষম</string>
     <string name="cpu_profile_boost">বুস্ট</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">তাপ সীমা উপেক্ষা করুন</string>
     <string name="gpu_thermal_summary">আরও তাপ। 45 °C ব্যাটারিতে বা রিবুট করার পরে পুনরুদ্ধার করা হয়</string>
     <string name="gpu_thermal_restored">ব্যাটারি গরম, GPU তাপ সীমা পুনরুদ্ধার করা হয়েছে</string>
+    <string name="refresh_rate_title">অ্যাপ অনুযায়ী রিফ্রেশ রেট</string>
+    <string name="refresh_rate_summary">প্রতিটি অ্যাপের জন্য রিফ্রেশ রেট বেছে নিন</string>
+    <string name="refresh_rate_default">সিস্টেম ডিফল্ট</string>
+    <string name="refresh_rate_search">অ্যাপ খুঁজুন</string>
 </resources>

@@ -16,7 +16,6 @@
     <string name="cpu_control_description">پروفائلز دانا کے ذریعہ سامنے آنے والی تعدد کے مطابق ہوتے ہیں۔ اینڈرائیڈ تھرمل پروٹیکشن ہر موڈ میں فعال رہتا ہے۔</string>
     <string name="cpu_profiles_category">پرفارمنس پروفائل</string>
     <string name="cpu_profile_economy">بیٹری سیور</string>
-    <string name="cpu_profile_economy_summary">صرف ایفیشنسی کور، طویل بیٹری لائف کے لیے فریکوئنسی محدود</string>
     <string name="cpu_profile_normal">نارمل</string>
     <string name="cpu_profile_normal_summary">تمام کور دانا کی عام موافقت کی حد کے ساتھ فعال ہیں۔</string>
     <string name="cpu_profile_boost">فروغ</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">تھرمل حد نظر انداز کریں</string>
     <string name="gpu_thermal_summary">زیادہ گرمی۔ بیٹری 45 °C پر یا ری بوٹ کے بعد بحال</string>
     <string name="gpu_thermal_restored">بیٹری گرم ہے، GPU تھرمل حد بحال کر دی گئی</string>
+    <string name="refresh_rate_title">فی ایپ ریفریش ریٹ</string>
+    <string name="refresh_rate_summary">ہر ایپ کے لیے ریفریش ریٹ منتخب کریں</string>
+    <string name="refresh_rate_default">سسٹم ڈیفالٹ</string>
+    <string name="refresh_rate_search">ایپس تلاش کریں</string>
 </resources>

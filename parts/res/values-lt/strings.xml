@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Profiliai prisitaiko prie branduolio rodomų dažnių. „Android“ šiluminė apsauga išlieka aktyvi visuose režimuose.</string>
     <string name="cpu_profiles_category">Našumo profilis</string>
     <string name="cpu_profile_economy">Akumuliator. tausoj. priem.</string>
-    <string name="cpu_profile_economy_summary">Tik efektyvūs branduoliai, riboti dažniai, kad akumuliatorius veiktų ilgiau</string>
     <string name="cpu_profile_normal">Įprasta</string>
     <string name="cpu_profile_normal_summary">Visi branduoliai įjungti naudojant įprastą branduolio prisitaikymo diapazoną</string>
     <string name="cpu_profile_boost">Padidinti</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Nepaisykite šiluminės ribos</string>
     <string name="gpu_thermal_summary">Daugiau šilumos. Atkurta esant 45 °C akumuliatoriui arba po perkrovimo</string>
     <string name="gpu_thermal_restored">Baterija įkaitusi, GPU šiluminė riba atkurta</string>
+    <string name="refresh_rate_title">Programų atnaujinimo dažnis</string>
+    <string name="refresh_rate_summary">Pasirinkite kiekvienos programos atnaujinimo dažnį</string>
+    <string name="refresh_rate_default">Numatytasis sistemos</string>
+    <string name="refresh_rate_search">Ieškoti programų</string>
 </resources>

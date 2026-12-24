@@ -16,7 +16,6 @@
     <string name="cpu_control_description">ទម្រង់សម្របខ្លួនទៅនឹងប្រេកង់ដែលបង្ហាញដោយខឺណែល។ ការការពារកម្ដៅ Android នៅតែសកម្មនៅគ្រប់ទម្រង់។</string>
     <string name="cpu_profiles_category">កម្រងព័ត៌មានការអនុវត្ត</string>
     <string name="cpu_profile_economy">មុខងារ​សន្សំ​ថ្ម</string>
-    <string name="cpu_profile_economy_summary">ស្នូលប្រសិទ្ធភាពតែប៉ុណ្ណោះ ប្រេកង់កំណត់សម្រាប់ថាមពលថ្មបានយូរ</string>
     <string name="cpu_profile_normal">ធម្មតា។</string>
     <string name="cpu_profile_normal_summary">ស្នូលទាំងអស់ត្រូវបានបើកជាមួយនឹងជួរសម្របខ្លួនធម្មតារបស់ខឺណែល។</string>
     <string name="cpu_profile_boost">ជំរុញ</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">មិនអើពើដែនកំណត់កម្ដៅ</string>
     <string name="gpu_thermal_summary">កំដៅកាន់តែច្រើន។ បានស្ដារឡើងវិញនៅ 45 °C ថ្ម ឬបន្ទាប់ពីការចាប់ផ្ដើមឡើងវិញ</string>
     <string name="gpu_thermal_restored">ថ្មក្តៅ ដែនកំណត់កម្ដៅ GPU ត្រូវបានស្ដារឡើងវិញ</string>
+    <string name="refresh_rate_title">អត្រា​ផ្ទុក​ឡើង​វិញ​តាម​កម្មវិធី</string>
+    <string name="refresh_rate_summary">ជ្រើសរើស​អត្រា​ផ្ទុក​ឡើង​វិញ​សម្រាប់​កម្មវិធី​នីមួយៗ</string>
+    <string name="refresh_rate_default">លំនាំ​ដើម​ប្រព័ន្ធ</string>
+    <string name="refresh_rate_search">ស្វែងរក​កម្មវិធី</string>
 </resources>

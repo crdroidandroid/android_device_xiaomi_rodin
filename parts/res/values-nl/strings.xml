@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Profielen passen zich aan de frequenties aan die door de kernel worden blootgesteld. De thermische beveiliging van Android blijft in elke modus actief.</string>
     <string name="cpu_profiles_category">Prestatieprofiel</string>
     <string name="cpu_profile_economy">Batterijbesparing</string>
-    <string name="cpu_profile_economy_summary">Alleen efficiëntiekernen, frequentielimieten voor een langere levensduur van de batterij</string>
     <string name="cpu_profile_normal">Normaal</string>
     <string name="cpu_profile_normal_summary">Alle cores ingeschakeld met het normale adaptieve bereik van de kernel</string>
     <string name="cpu_profile_boost">Versterking</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Negeer de thermische limiet</string>
     <string name="gpu_thermal_summary">Meer warmte. Hersteld bij 45 °C batterij of na opnieuw opstarten</string>
     <string name="gpu_thermal_restored">Batterij heet, thermische limiet van GPU hersteld</string>
+    <string name="refresh_rate_title">Vernieuwingssnelheid per app</string>
+    <string name="refresh_rate_summary">Kies een vernieuwingssnelheid voor elke app</string>
+    <string name="refresh_rate_default">Systeemstandaard</string>
+    <string name="refresh_rate_search">Apps zoeken</string>
 </resources>

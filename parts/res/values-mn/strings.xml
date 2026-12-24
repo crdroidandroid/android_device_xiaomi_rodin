@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Профайл нь цөмийн ил гарсан давтамжид дасан зохицдог. Андройдын дулааны хамгаалалт бүх горимд идэвхтэй хэвээр байна.</string>
     <string name="cpu_profiles_category">Гүйцэтгэлийн танилцуулга</string>
     <string name="cpu_profile_economy">Батарей хэмнэгч</string>
-    <string name="cpu_profile_economy_summary">Зөвхөн үр ашгийн цөм, батерейг уртасгахын тулд давтамжийг хязгаарласан</string>
     <string name="cpu_profile_normal">хэвийн</string>
     <string name="cpu_profile_normal_summary">Бүх цөм нь цөмийн хэвийн дасан зохицох мужид идэвхжсэн</string>
     <string name="cpu_profile_boost">Өсгөх</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Дулааны хязгаарыг үл тоомсорло</string>
     <string name="gpu_thermal_summary">Илүү их дулаан. Батарейг 45 ° C-д эсвэл дахин ачаалсны дараа сэргээнэ</string>
     <string name="gpu_thermal_restored">Батерей халсан, GPU дулааны хязгаар сэргээгдсэн</string>
+    <string name="refresh_rate_title">Апп тус бүрийн сэргээх давтамж</string>
+    <string name="refresh_rate_summary">Апп бүрд сэргээх давтамж сонгоно уу</string>
+    <string name="refresh_rate_default">Системийн өгөгдмөл</string>
+    <string name="refresh_rate_search">Апп хайх</string>
 </resources>

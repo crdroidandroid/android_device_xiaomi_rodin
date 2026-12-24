@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Mae proffiliau\'n addasu i\'r amleddau a ddatgelir gan y cnewyllyn. Mae amddiffyniad thermol Android yn parhau i fod yn weithredol ym mhob modd.</string>
     <string name="cpu_profiles_category">Proffil perfformiad</string>
     <string name="cpu_profile_economy">Arbedwr Batri</string>
-    <string name="cpu_profile_economy_summary">creiddiau effeithlonrwydd yn unig, amlder wedi\'i gapio ar gyfer bywyd batri hirach</string>
     <string name="cpu_profile_normal">Normal</string>
     <string name="cpu_profile_normal_summary">Pob craidd wedi\'i alluogi gydag ystod addasol arferol y cnewyllyn</string>
     <string name="cpu_profile_boost">Hwb</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Anwybyddu’r terfyn thermol</string>
     <string name="gpu_thermal_summary">Mwy o wres. Adferir ar 45 °C y batri neu ar ôl ailgychwyn</string>
     <string name="gpu_thermal_restored">Batri’n boeth, adferwyd terfyn thermol y GPU</string>
+    <string name="refresh_rate_title">Cyfradd adnewyddu fesul ap</string>
+    <string name="refresh_rate_summary">Dewiswch gyfradd adnewyddu ar gyfer pob ap</string>
+    <string name="refresh_rate_default">Rhagosodiad y system</string>
+    <string name="refresh_rate_search">Chwilio am apiau</string>
 </resources>

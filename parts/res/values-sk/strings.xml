@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Profily sa prispôsobujú frekvenciám vystaveným jadrom. Tepelná ochrana systému Android zostáva aktívna v každom režime.</string>
     <string name="cpu_profiles_category">Výkonnostný profil</string>
     <string name="cpu_profile_economy">Šetrič batérie</string>
-    <string name="cpu_profile_economy_summary">Iba efektívne jadrá, obmedzené frekvencie pre dlhšiu výdrž batérie</string>
     <string name="cpu_profile_normal">Normálne</string>
     <string name="cpu_profile_normal_summary">Všetky jadrá sú povolené s normálnym adaptívnym rozsahom jadra</string>
     <string name="cpu_profile_boost">Zosilnenie</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Ignorujte teplotný limit</string>
     <string name="gpu_thermal_summary">Viac tepla. Obnovené pri 45 °C batérie alebo po reštarte</string>
     <string name="gpu_thermal_restored">Batéria je horúca, tepelný limit GPU bol obnovený</string>
+    <string name="refresh_rate_title">Obnovovacia frekvencia podľa aplikácie</string>
+    <string name="refresh_rate_summary">Vyberte obnovovaciu frekvenciu pre každú aplikáciu</string>
+    <string name="refresh_rate_default">Predvolené nastavenie systému</string>
+    <string name="refresh_rate_search">Hľadať aplikácie</string>
 </resources>

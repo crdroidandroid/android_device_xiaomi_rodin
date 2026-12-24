@@ -16,7 +16,6 @@
     <string name="cpu_control_description">I profîi a si adatin aes frecuencis esponudis dal nucli. La protezion termiche di Android e reste ative in dutis lis modalitâts.</string>
     <string name="cpu_profiles_category">Profil di prestazion</string>
     <string name="cpu_profile_economy">Sparagn energjetic</string>
-    <string name="cpu_profile_economy_summary">Dome nuclis di eficience, frecuencis limitadis par une vite plui lungje de baterie</string>
     <string name="cpu_profile_normal">Normâl</string>
     <string name="cpu_profile_normal_summary">Ducj i nuclis abilâts cul spetri adatîf normâl dal nucli</string>
     <string name="cpu_profile_boost">Sostignî</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Ignore il limit termic</string>
     <string name="gpu_thermal_summary">Plui calôr. Ripristinât a 45 °C di batarie o tornant a inviâ</string>
     <string name="gpu_thermal_restored">Batarie cjalde, limit termic de GPU ripristinât</string>
+    <string name="refresh_rate_title">Frecuence di inzornament par aplicazion</string>
+    <string name="refresh_rate_summary">Sielç une frecuence di inzornament par ogni aplicazion</string>
+    <string name="refresh_rate_default">Predefinît dal sisteme</string>
+    <string name="refresh_rate_search">Cîr aplicazions</string>
 </resources>

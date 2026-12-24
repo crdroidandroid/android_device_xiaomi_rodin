@@ -16,7 +16,6 @@
     <string name="cpu_control_description">پرۆفایلەکان خۆیان لەگەڵ ئەو فرێکوێنسیانەدا دەگونجێنن کە لەلایەن ناوکەوە بەرکەوتوو دەبن. پاراستنی گەرمی ئەندرۆید لە هەموو دۆخێکدا چالاک دەمێنێتەوە.</string>
     <string name="cpu_profiles_category">پرۆفایلی ئەدای کارکردن</string>
     <string name="cpu_profile_economy">پاشکەوتکاری باتری</string>
-    <string name="cpu_profile_economy_summary">تەنها ناوەکی کارایی، فرێکوێنسیەکان بۆ تەمەنی پاتری درێژتر</string>
     <string name="cpu_profile_normal">ئاسایی</string>
     <string name="cpu_profile_normal_summary">هەموو ناوکەکان چالاک کراون بە مەودای گونجاوی ئاسایی ناوک</string>
     <string name="cpu_profile_boost">بووست</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">پشتگوێخستنی سنووری گەرمی</string>
     <string name="gpu_thermal_summary">گەرمی زیاتر. لە 45 °C ی پاتری یان دوای داگیرساندنەوە دەگەڕێتەوە</string>
     <string name="gpu_thermal_restored">پاتری گەرمە، سنووری گەرمی GPU گەڕێندرایەوە</string>
+    <string name="refresh_rate_title">ڕێژەی نوێکردنەوە بۆ هەر ئەپێک</string>
+    <string name="refresh_rate_summary">ڕێژەی نوێکردنەوە بۆ هەر ئەپێک هەڵبژێرە</string>
+    <string name="refresh_rate_default">بنەڕەتی سیستەم</string>
+    <string name="refresh_rate_search">گەڕان بۆ ئەپەکان</string>
 </resources>

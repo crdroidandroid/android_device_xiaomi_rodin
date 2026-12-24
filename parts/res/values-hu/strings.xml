@@ -16,7 +16,6 @@
     <string name="cpu_control_description">A profilok alkalmazkodnak a kernel által kitett frekvenciákhoz. Az Android hővédelem minden üzemmódban aktív marad.</string>
     <string name="cpu_profiles_category">Teljesítményprofil</string>
     <string name="cpu_profile_economy">Akkumulátorkímélő mód</string>
-    <string name="cpu_profile_economy_summary">Csak hatékony magok, frekvenciakorlát a hosszabb akkumulátor-élettartam érdekében</string>
     <string name="cpu_profile_normal">Normál</string>
     <string name="cpu_profile_normal_summary">Minden mag engedélyezve van a kernel normál adaptív tartományával</string>
     <string name="cpu_profile_boost">Boost</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">A hőkorlát figyelmen kívül hagyása</string>
     <string name="gpu_thermal_summary">Több hőt. 45 °C-os akkumulátoron vagy újraindítás után helyreállították</string>
     <string name="gpu_thermal_restored">Az akkumulátor felmelegedett, a GPU hőkorlátja helyreállt</string>
+    <string name="refresh_rate_title">Alkalmazásonkénti képfrissítési gyakoriság</string>
+    <string name="refresh_rate_summary">Válasszon képfrissítési gyakoriságot minden alkalmazáshoz</string>
+    <string name="refresh_rate_default">Rendszerbeállítás</string>
+    <string name="refresh_rate_search">Alkalmazások keresése</string>
 </resources>

@@ -16,7 +16,6 @@
     <string name="cpu_control_description">ໂປຣໄຟລ໌ປັບຕົວເຂົ້າກັບຄວາມຖີ່ທີ່ເປີດເຜີຍໂດຍ kernel. ການປົກປ້ອງຄວາມຮ້ອນຂອງ Android ຍັງຄົງມີການເຄື່ອນໄຫວຢູ່ໃນທຸກໂໝດ.</string>
     <string name="cpu_profiles_category">ໂປຣໄຟລ໌ປະສິດທິພາບ</string>
     <string name="cpu_profile_economy">ຕົວປະຢັດແບັດເຕີຣີ</string>
-    <string name="cpu_profile_economy_summary">ແກນປະສິດທິພາບເທົ່ານັ້ນ, ຄວາມຖີ່ທີ່ຈຳກັດໄວ້ເພື່ອໃຫ້ອາຍຸແບັດເຕີຣີດົນຂຶ້ນ</string>
     <string name="cpu_profile_normal">ປົກກະຕິ</string>
     <string name="cpu_profile_normal_summary">ແກນທັງໝົດທີ່ເປີດໃຊ້ງານກັບໄລຍະການປັບຕົວແບບປົກກະຕິຂອງ kernel</string>
     <string name="cpu_profile_boost">ເສີມ</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">ບໍ່ສົນໃຈຂີດຈຳກັດຄວາມຮ້ອນ</string>
     <string name="gpu_thermal_summary">ຄວາມຮ້ອນຫຼາຍຂຶ້ນ. ຟື້ນຟູທີ່ 45 °C ຫມໍ້ໄຟຫຼືຫຼັງຈາກ reboot</string>
     <string name="gpu_thermal_restored">ແບັດເຕີຣີຮ້ອນ, ການຈຳກັດຄວາມຮ້ອນຂອງ GPU ກັບຄືນມາ</string>
+    <string name="refresh_rate_title">ອັດຕາຣີເຟຣຊຕໍ່ແອັບ</string>
+    <string name="refresh_rate_summary">ເລືອກອັດຕາຣີເຟຣຊສຳລັບແຕ່ລະແອັບ</string>
+    <string name="refresh_rate_default">ຄ່າເລີ່ມຕົ້ນຂອງລະບົບ</string>
+    <string name="refresh_rate_search">ຊອກຫາແອັບ</string>
 </resources>

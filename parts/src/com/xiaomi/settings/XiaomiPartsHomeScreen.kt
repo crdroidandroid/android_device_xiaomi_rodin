@@ -13,6 +13,7 @@ import androidx.compose.material.icons.filled.BatteryChargingFull
 import androidx.compose.material.icons.filled.BatterySaver
 import androidx.compose.material.icons.filled.Fingerprint
 import androidx.compose.material.icons.filled.Memory
+import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Speaker
 import androidx.compose.material.icons.filled.Speed
 import androidx.compose.runtime.Composable
@@ -32,6 +33,7 @@ import com.xiaomi.settings.utils.PartsToast
 fun XiaomiPartsHomeScreen(
     onNavigateToDisplay: () -> Unit,
     onNavigateToResolution: () -> Unit,
+    onNavigateToRefreshRate: () -> Unit,
     onNavigateToCpu: () -> Unit,
     onNavigateToGpu: () -> Unit,
     onNavigateToBattery: () -> Unit,
@@ -63,6 +65,12 @@ fun XiaomiPartsHomeScreen(
                         title = stringResource(R.string.screen_resolution_title),
                         summary = stringResource(R.string.screen_resolution_home_summary),
                         onClick = onNavigateToResolution,
+                    )
+                    PartsPreference(
+                        icon = Icons.Filled.Refresh,
+                        title = stringResource(R.string.refresh_rate_title),
+                        summary = stringResource(R.string.refresh_rate_summary),
+                        onClick = onNavigateToRefreshRate,
                     )
                 }
             }

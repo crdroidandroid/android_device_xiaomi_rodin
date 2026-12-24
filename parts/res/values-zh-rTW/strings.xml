@@ -16,7 +16,6 @@
     <string name="cpu_control_description">設定檔適應核心公開的頻率。 Android 熱保護在每種模式下均保持活動狀態。</string>
     <string name="cpu_profiles_category">效能簡介</string>
     <string name="cpu_profile_economy">省電模式</string>
-    <string name="cpu_profile_economy_summary">僅效率核心，頻率上限可延長電池壽命</string>
     <string name="cpu_profile_normal">正常</string>
     <string name="cpu_profile_normal_summary">所有核心均啟用核心的正常自適應範圍</string>
     <string name="cpu_profile_boost">提升</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">忽略溫控限制</string>
     <string name="gpu_thermal_summary">發熱增加。電池達 45 °C 或重新啟動後恢復</string>
     <string name="gpu_thermal_restored">電池過熱，已恢復 GPU 溫控限制</string>
+    <string name="refresh_rate_title">個別應用程式更新頻率</string>
+    <string name="refresh_rate_summary">為每個應用程式選擇更新頻率</string>
+    <string name="refresh_rate_default">系統預設</string>
+    <string name="refresh_rate_search">搜尋應用程式</string>
 </resources>

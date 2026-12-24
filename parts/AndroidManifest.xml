@@ -58,6 +58,10 @@
         </service>
 
         <service
+            android:name=".display.RefreshRateService"
+            android:exported="false" />
+
+        <service
             android:name=".PartsTileService"
             android:label="@string/xiaomi_parts_title"
             android:icon="@drawable/ic_xiaomi_parts"

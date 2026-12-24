@@ -16,7 +16,6 @@
     <string name="cpu_control_description">โปรไฟล์ปรับให้เข้ากับความถี่ที่เคอร์เนลเปิดเผย การป้องกันความร้อนของ Android ยังคงทำงานอยู่ในทุกโหมด</string>
     <string name="cpu_profiles_category">โปรไฟล์ประสิทธิภาพ</string>
     <string name="cpu_profile_economy">โหมดประหยัดแบตเตอรี่</string>
-    <string name="cpu_profile_economy_summary">แกนประสิทธิภาพเท่านั้น ความถี่ถูกจำกัดไว้เพื่ออายุการใช้งานแบตเตอรี่ที่ยาวนานขึ้น</string>
     <string name="cpu_profile_normal">ปกติ</string>
     <string name="cpu_profile_normal_summary">คอร์ทั้งหมดเปิดใช้งานด้วยช่วงการปรับตัวปกติของเคอร์เนล</string>
     <string name="cpu_profile_boost">บูสต์</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">ละเว้นขีดจำกัดความร้อน</string>
     <string name="gpu_thermal_summary">ความร้อนมากขึ้น คืนสภาพที่อุณหภูมิแบตเตอรี่ 45 °C หรือหลังจากรีบูต</string>
     <string name="gpu_thermal_restored">แบตเตอรี่ร้อน ขีดจำกัดความร้อนของ GPU ได้รับการกู้คืนแล้ว</string>
+    <string name="refresh_rate_title">อัตราการรีเฟรชแยกตามแอป</string>
+    <string name="refresh_rate_summary">เลือกอัตราการรีเฟรชสำหรับแต่ละแอป</string>
+    <string name="refresh_rate_default">ค่าเริ่มต้นของระบบ</string>
+    <string name="refresh_rate_search">ค้นหาแอป</string>
 </resources>

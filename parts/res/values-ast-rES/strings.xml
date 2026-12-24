@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Profiles adapt to the frequencies exposed by the kernel. Android thermal protection remains active in every mode.</string>
     <string name="cpu_profiles_category">Performance profile</string>
     <string name="cpu_profile_economy">Economy</string>
-    <string name="cpu_profile_economy_summary">Efficiency cores only, frequencies capped for longer battery life</string>
     <string name="cpu_profile_normal">Normal</string>
     <string name="cpu_profile_normal_summary">All cores enabled with the kernel’s normal adaptive range</string>
     <string name="cpu_profile_boost">Boost</string>
@@ -204,4 +203,8 @@
     <string name="gpu_thermal_title">Inorar la llende térmica</string>
     <string name="gpu_thermal_summary">Más calor. Restáurase a 45 °C de batería o al reaniciar</string>
     <string name="gpu_thermal_restored">Batería caliente, restauróse la llende térmica de la GPU</string>
+    <string name="refresh_rate_title">Tasa d’anovamientu per aplicación</string>
+    <string name="refresh_rate_summary">Escueyi la tasa d’anovamientu de cada aplicación</string>
+    <string name="refresh_rate_default">Predetermináu del sistema</string>
+    <string name="refresh_rate_search">Buscar aplicaciones</string>
 </resources>

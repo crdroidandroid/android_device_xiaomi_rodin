@@ -16,7 +16,6 @@
     <string name="cpu_control_description">ਪਰੋਫਾਇਲ ਕਰਨਲ ਦੁਆਰਾ ਪ੍ਰਗਟ ਕੀਤੀ ਬਾਰੰਬਾਰਤਾ ਦੇ ਅਨੁਕੂਲ ਹੁੰਦੇ ਹਨ। Android ਥਰਮਲ ਸੁਰੱਖਿਆ ਹਰ ਮੋਡ ਵਿੱਚ ਕਿਰਿਆਸ਼ੀਲ ਰਹਿੰਦੀ ਹੈ।</string>
     <string name="cpu_profiles_category">ਪ੍ਰਦਰਸ਼ਨ ਪ੍ਰੋਫਾਈਲ</string>
     <string name="cpu_profile_economy">ਬੈਟਰੀ ਸੇਵਰ</string>
-    <string name="cpu_profile_economy_summary">ਕੇਵਲ ਕੁਸ਼ਲਤਾ ਕੋਰ, ਲੰਬੀ ਬੈਟਰੀ ਲਾਈਫ ਲਈ ਫ੍ਰੀਕੁਐਂਸੀ ਕੈਪਡ</string>
     <string name="cpu_profile_normal">ਸਧਾਰਨ</string>
     <string name="cpu_profile_normal_summary">ਕਰਨਲ ਦੀ ਆਮ ਅਨੁਕੂਲ ਰੇਂਜ ਦੇ ਨਾਲ ਸਾਰੇ ਕੋਰ ਸਮਰਥਿਤ ਹਨ</string>
     <string name="cpu_profile_boost">ਬੂਸਟ</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">ਥਰਮਲ ਸੀਮਾ ਨੂੰ ਅਣਡਿੱਠ ਕਰੋ</string>
     <string name="gpu_thermal_summary">ਹੋਰ ਗਰਮੀ. 45 °C ਬੈਟਰੀ \'ਤੇ ਜਾਂ ਰੀਬੂਟ ਤੋਂ ਬਾਅਦ ਰੀਸਟੋਰ ਕੀਤਾ ਗਿਆ</string>
     <string name="gpu_thermal_restored">ਬੈਟਰੀ ਗਰਮ, GPU ਥਰਮਲ ਸੀਮਾ ਨੂੰ ਬਹਾਲ ਕੀਤਾ ਗਿਆ</string>
+    <string name="refresh_rate_title">ਹਰ ਐਪ ਲਈ ਰਿਫ੍ਰੈਸ਼ ਦਰ</string>
+    <string name="refresh_rate_summary">ਹਰੇਕ ਐਪ ਲਈ ਰਿਫ੍ਰੈਸ਼ ਦਰ ਚੁਣੋ</string>
+    <string name="refresh_rate_default">ਸਿਸਟਮ ਪੂਰਵ-ਨਿਰਧਾਰਿਤ</string>
+    <string name="refresh_rate_search">ਐਪਾਂ ਖੋਜੋ</string>
 </resources>

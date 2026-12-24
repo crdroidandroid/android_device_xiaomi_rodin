@@ -165,7 +165,7 @@ class CpuControlManager(context: Context) {
         val cores = discoverCores()
         if (initialPolicies.isEmpty() || cores.isEmpty()) return false
 
-        val desiredCoreStates = desiredCoreStates(profile, initialPolicies, cores)
+        val desiredCoreStates = desiredCoreStates(profile, cores)
         var success = true
 
         // Bring required cores online before touching their policy directories.
@@ -319,13 +319,12 @@ class CpuControlManager(context: Context) {
 
     private fun desiredCoreStates(
         profile: CpuProfile,
-        policies: List<CpuPolicyState>,
         cores: List<CpuCoreState>,
     ): Map<Int, Boolean> {
-        val efficiencyCpus = policies.firstOrNull()?.cpus.orEmpty().toSet()
         return cores.associate { core ->
             val online = when (profile) {
-                CpuProfile.ECONOMY -> core.id == 0 || core.id in efficiencyCpus
+                // Economy only caps frequencies; idle states handle unused cores.
+                CpuProfile.ECONOMY,
                 CpuProfile.NORMAL,
                 CpuProfile.BOOST,
                 CpuProfile.EXTREME -> true
@@ -356,7 +355,15 @@ class CpuControlManager(context: Context) {
                 frequencies.filter { it <= thermalMaximum }
             }
         return when (profile) {
-            CpuProfile.ECONOMY -> hardwareMinimum to frequencyAt(profileSteps, 0.50f)
+            CpuProfile.ECONOMY -> {
+                val range = RODIN_ECONOMY_POLICY_RANGES[policy.id]
+                if (range == null) {
+                    hardwareMinimum to frequencyAt(profileSteps, 0.50f)
+                } else {
+                    nearestFrequency(profileSteps, range.first) to
+                        nearestFrequency(profileSteps, range.second)
+                }
+            }
             CpuProfile.NORMAL -> hardwareMinimum to hardwareMaximum
             CpuProfile.BOOST -> frequencyAt(profileSteps, 0.40f) to hardwareMaximum
             CpuProfile.EXTREME -> hardwareMaximum to hardwareMaximum
@@ -487,6 +494,13 @@ class CpuControlManager(context: Context) {
             0 to (300_000L..1_200_000L step 100_000L).toList(),
             4 to (400_000L..2_800_000L step 100_000L).toList(),
             7 to (1_000_000L..2_700_000L step 100_000L).toList(),
+        )
+
+        // Battery saver floor and ceiling per policy, in kHz.
+        private val RODIN_ECONOMY_POLICY_RANGES = mapOf(
+            0 to (300_000L to 1_000_000L),
+            4 to (400_000L to 1_800_000L),
+            7 to (1_000_000L to 2_200_000L),
         )
 
         private fun manualMinimumKey(policyId: Int) = "$KEY_MANUAL_MINIMUM_PREFIX$policyId"

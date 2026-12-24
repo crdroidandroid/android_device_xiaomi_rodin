@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Els perfils s\'adapten a les freqüències exposades pel nucli. La protecció tèrmica d\'Android roman activa en tots els modes.</string>
     <string name="cpu_profiles_category">Perfil de rendiment</string>
     <string name="cpu_profile_economy">Estalvi de bateria</string>
-    <string name="cpu_profile_economy_summary">Només nuclis d\'eficiència, freqüències limitades per a una major durada de la bateria</string>
     <string name="cpu_profile_normal">Normal</string>
     <string name="cpu_profile_normal_summary">Tots els nuclis habilitats amb el rang adaptatiu normal del nucli</string>
     <string name="cpu_profile_boost">Impuls</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Ignorar el límit tèrmic</string>
     <string name="gpu_thermal_summary">Més calor. Restaurat a una bateria de 45 °C o després de reiniciar</string>
     <string name="gpu_thermal_restored">Bateria calenta, límit tèrmic de la GPU restaurat</string>
+    <string name="refresh_rate_title">Freqüència d’actualització per aplicació</string>
+    <string name="refresh_rate_summary">Tria la freqüència d’actualització de cada aplicació</string>
+    <string name="refresh_rate_default">Predeterminada del sistema</string>
+    <string name="refresh_rate_search">Cerca aplicacions</string>
 </resources>

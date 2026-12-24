@@ -16,7 +16,6 @@
     <string name="cpu_control_description">פרופילים מסתגלים לתדרים שנחשפים על ידי הקרנל. ההגנה התרמית של אנדרואיד נשארת פעילה בכל מצב.</string>
     <string name="cpu_profiles_category">פרופיל ביצועים</string>
     <string name="cpu_profile_economy">חיסכון בסוללה</string>
-    <string name="cpu_profile_economy_summary">ליבות יעילות בלבד, תדרים מוגבלים לחיי סוללה ארוכים יותר</string>
     <string name="cpu_profile_normal">רגיל</string>
     <string name="cpu_profile_normal_summary">כל הליבות מופעלות עם טווח ההסתגלות הרגיל של הליבה</string>
     <string name="cpu_profile_boost">בוסט</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">התעלם ממגבלה תרמית</string>
     <string name="gpu_thermal_summary">עוד חום. שוחזר בסוללה של 45 מעלות צלזיוס או לאחר אתחול מחדש</string>
     <string name="gpu_thermal_restored">סוללה חמה, מגבלה תרמית של GPU שוחזרה</string>
+    <string name="refresh_rate_title">קצב רענון לפי אפליקציה</string>
+    <string name="refresh_rate_summary">בחירת קצב רענון לכל אפליקציה</string>
+    <string name="refresh_rate_default">ברירת המחדל של המערכת</string>
+    <string name="refresh_rate_search">חיפוש אפליקציות</string>
 </resources>

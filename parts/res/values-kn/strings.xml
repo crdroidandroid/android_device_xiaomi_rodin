@@ -16,7 +16,6 @@
     <string name="cpu_control_description">ಪ್ರೊಫೈಲ್‌ಗಳು ಕರ್ನಲ್‌ನಿಂದ ತೆರೆದ ಆವರ್ತನಗಳಿಗೆ ಹೊಂದಿಕೊಳ್ಳುತ್ತವೆ. ಆಂಡ್ರಾಯ್ಡ್ ಥರ್ಮಲ್ ಪ್ರೊಟೆಕ್ಷನ್ ಪ್ರತಿ ಮೋಡ್‌ನಲ್ಲಿಯೂ ಸಕ್ರಿಯವಾಗಿರುತ್ತದೆ.</string>
     <string name="cpu_profiles_category">ಕಾರ್ಯಕ್ಷಮತೆಯ ಪ್ರೊಫೈಲ್</string>
     <string name="cpu_profile_economy">ಬ್ಯಾಟರಿ ಸೇವರ್‌‌</string>
-    <string name="cpu_profile_economy_summary">ದಕ್ಷತೆಯ ಕೋರ್‌ಗಳು ಮಾತ್ರ, ದೀರ್ಘಾವಧಿಯ ಬ್ಯಾಟರಿ ಬಾಳಿಕೆಗಾಗಿ ಆವರ್ತನಗಳು ಸೀಮಿತವಾಗಿವೆ</string>
     <string name="cpu_profile_normal">ಸಾಮಾನ್ಯ</string>
     <string name="cpu_profile_normal_summary">ಎಲ್ಲಾ ಕೋರ್‌ಗಳನ್ನು ಕರ್ನಲ್‌ನ ಸಾಮಾನ್ಯ ಹೊಂದಾಣಿಕೆಯ ಶ್ರೇಣಿಯೊಂದಿಗೆ ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ</string>
     <string name="cpu_profile_boost">ಬೂಸ್ಟ್</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">ಉಷ್ಣ ಮಿತಿಯನ್ನು ನಿರ್ಲಕ್ಷಿಸಿ</string>
     <string name="gpu_thermal_summary">ಹೆಚ್ಚು ಶಾಖ. 45 °C ಬ್ಯಾಟರಿಯಲ್ಲಿ ಅಥವಾ ರೀಬೂಟ್ ಮಾಡಿದ ನಂತರ ಮರುಸ್ಥಾಪಿಸಲಾಗಿದೆ</string>
     <string name="gpu_thermal_restored">ಬ್ಯಾಟರಿ ಬಿಸಿಯಾಗಿದೆ, GPU ಥರ್ಮಲ್ ಮಿತಿಯನ್ನು ಮರುಸ್ಥಾಪಿಸಲಾಗಿದೆ</string>
+    <string name="refresh_rate_title">ಪ್ರತಿ ಆ್ಯಪ್‌ನ ರಿಫ್ರೆಶ್ ರೇಟ್</string>
+    <string name="refresh_rate_summary">ಪ್ರತಿ ಆ್ಯಪ್‌ಗೆ ರಿಫ್ರೆಶ್ ರೇಟ್ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="refresh_rate_default">ಸಿಸ್ಟಂ ಡೀಫಾಲ್ಟ್</string>
+    <string name="refresh_rate_search">ಆ್ಯಪ್‌ಗಳನ್ನು ಹುಡುಕಿ</string>
 </resources>

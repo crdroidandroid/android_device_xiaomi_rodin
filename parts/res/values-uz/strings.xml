@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Profillar yadro ta\'sir qiladigan chastotalarga moslashadi. Android termal himoyasi har bir rejimda faol bo\'lib qoladi.</string>
     <string name="cpu_profiles_category">Ishlash profili</string>
     <string name="cpu_profile_economy">Quvvat tejash</string>
-    <string name="cpu_profile_economy_summary">Faqat samaradorlik yadrolari, batareyaning uzoqroq ishlash muddati uchun chastotalar cheklangan</string>
     <string name="cpu_profile_normal">Oddiy</string>
     <string name="cpu_profile_normal_summary">Barcha yadrolar yadroning normal moslashish diapazoni bilan yoqilgan</string>
     <string name="cpu_profile_boost">Boost</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Issiqlik chegarasini eʼtiborsiz qoldirish</string>
     <string name="gpu_thermal_summary">Koʻproq qiziydi. Batareya 45 °C boʻlganda yoki qayta yoqilganda tiklanadi</string>
     <string name="gpu_thermal_restored">Batareya qizidi, GPU issiqlik chegarasi tiklandi</string>
+    <string name="refresh_rate_title">Ilovalar uchun yangilanish chastotasi</string>
+    <string name="refresh_rate_summary">Har bir ilova uchun yangilanish chastotasini tanlang</string>
+    <string name="refresh_rate_default">Tizim standarti</string>
+    <string name="refresh_rate_search">Ilovalarni qidirish</string>
 </resources>

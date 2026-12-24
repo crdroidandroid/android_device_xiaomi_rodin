@@ -27,7 +27,7 @@
     <string name="cpu_control_description">Profiles adapt to the frequencies exposed by the kernel. Android thermal protection remains active in every mode.</string>
     <string name="cpu_profiles_category">Performance profile</string>
     <string name="cpu_profile_economy">Economy</string>
-    <string name="cpu_profile_economy_summary">Efficiency cores only, frequencies capped for longer battery life</string>
+    <string name="cpu_profile_economy_summary">All cores on, frequencies capped for longer battery life</string>
     <string name="cpu_profile_normal">Normal</string>
     <string name="cpu_profile_normal_summary">All cores enabled with the kernel’s normal adaptive range</string>
     <string name="cpu_profile_boost">Boost</string>
@@ -233,4 +233,8 @@
     <string name="gpu_thermal_title">Ignore thermal limit</string>
     <string name="gpu_thermal_summary">More heat. Restored at 45 °C battery or after reboot</string>
     <string name="gpu_thermal_restored">Battery hot, GPU thermal limit restored</string>
+    <string name="refresh_rate_title">Per-app refresh rate</string>
+    <string name="refresh_rate_summary">Choose a refresh rate for each app</string>
+    <string name="refresh_rate_default">System default</string>
+    <string name="refresh_rate_search">Search apps</string>
 </resources>

@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Profilak nukleoak erakusten dituen maiztasunetara egokitzen dira. Android babes termikoak aktibo jarraitzen du modu guztietan.</string>
     <string name="cpu_profiles_category">Errendimendu-profila</string>
     <string name="cpu_profile_economy">Bateria-aurreztailea</string>
-    <string name="cpu_profile_economy_summary">Eraginkortasun-nukleoak soilik, bateriaren iraupen luzeagorako maiztasunak mugatuta</string>
     <string name="cpu_profile_normal">Normala</string>
     <string name="cpu_profile_normal_summary">Nukleo guztiak nukleoaren egokitzapen-barruti normalarekin gaituta</string>
     <string name="cpu_profile_boost">Bultzada</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Ez ikusi muga termikoa</string>
     <string name="gpu_thermal_summary">Bero gehiago. 45 °C-ko baterian berrezarri edo berrabiarazi ondoren</string>
     <string name="gpu_thermal_restored">Bateria beroa, GPUaren muga termikoa leheneratu da</string>
+    <string name="refresh_rate_title">Aplikazio bakoitzeko freskatze-tasa</string>
+    <string name="refresh_rate_summary">Aukeratu aplikazio bakoitzaren freskatze-tasa</string>
+    <string name="refresh_rate_default">Sistemaren lehenetsia</string>
+    <string name="refresh_rate_search">Bilatu aplikazioak</string>
 </resources>

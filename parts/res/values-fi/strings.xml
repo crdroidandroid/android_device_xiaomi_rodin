@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Profiilit mukautuvat ytimen paljastamiin taajuuksiin. Android-lämpösuoja pysyy aktiivisena kaikissa tiloissa.</string>
     <string name="cpu_profiles_category">Suorituskykyprofiili</string>
     <string name="cpu_profile_economy">Virransäästö</string>
-    <string name="cpu_profile_economy_summary">Vain tehoytimet, taajuudet rajoitettu pidentää akun käyttöikää</string>
     <string name="cpu_profile_normal">Normaali</string>
     <string name="cpu_profile_normal_summary">Kaikki ytimet käytössä ytimen normaalilla mukautuvalla alueella</string>
     <string name="cpu_profile_boost">Tehosta</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Ohita lämpöraja</string>
     <string name="gpu_thermal_summary">Lisää lämpöä. Palautettu 45 °C akun lämpötilassa tai uudelleenkäynnistyksen jälkeen</string>
     <string name="gpu_thermal_restored">Akku kuuma, GPU:n lämpöraja palautettu</string>
+    <string name="refresh_rate_title">Sovelluskohtainen virkistystaajuus</string>
+    <string name="refresh_rate_summary">Valitse virkistystaajuus kullekin sovellukselle</string>
+    <string name="refresh_rate_default">Järjestelmän oletus</string>
+    <string name="refresh_rate_search">Hae sovelluksia</string>
 </resources>

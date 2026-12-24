@@ -16,7 +16,6 @@
     <string name="cpu_control_description">પ્રોફાઇલ્સ કર્નલ દ્વારા ખુલ્લી ફ્રીક્વન્સીઝને અનુકૂલન કરે છે. એન્ડ્રોઇડ થર્મલ પ્રોટેક્શન દરેક મોડમાં સક્રિય રહે છે.</string>
     <string name="cpu_profiles_category">પ્રદર્શન પ્રોફાઇલ</string>
     <string name="cpu_profile_economy">બૅટરી સેવર</string>
-    <string name="cpu_profile_economy_summary">માત્ર કાર્યક્ષમતા કોરો, લાંબા સમય સુધી બેટરી જીવન માટે આવર્તન કેપ</string>
     <string name="cpu_profile_normal">સામાન્ય</string>
     <string name="cpu_profile_normal_summary">કર્નલની સામાન્ય અનુકૂલનશીલ શ્રેણી સાથે તમામ કોરો સક્ષમ છે</string>
     <string name="cpu_profile_boost">બુસ્ટ</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">થર્મલ મર્યાદાને અવગણો</string>
     <string name="gpu_thermal_summary">વધુ ગરમી. 45 °C બેટરી પર અથવા રીબૂટ પછી પુનઃસ્થાપિત</string>
     <string name="gpu_thermal_restored">બેટરી ગરમ, GPU થર્મલ મર્યાદા પુનઃસ્થાપિત</string>
+    <string name="refresh_rate_title">ઍપ દીઠ રિફ્રેશ રેટ</string>
+    <string name="refresh_rate_summary">દરેક ઍપ માટે રિફ્રેશ રેટ પસંદ કરો</string>
+    <string name="refresh_rate_default">સિસ્ટમ ડિફૉલ્ટ</string>
+    <string name="refresh_rate_search">ઍપ શોધો</string>
 </resources>

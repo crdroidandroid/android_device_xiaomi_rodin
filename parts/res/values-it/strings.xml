@@ -24,7 +24,6 @@
     <string name="cpu_control_description">I profili si adattano alle frequenze esposte dal kernel. La protezione termica di Android rimane attiva in ogni modalità.</string>
     <string name="cpu_profiles_category">Profilo prestazioni</string>
     <string name="cpu_profile_economy">Economica</string>
-    <string name="cpu_profile_economy_summary">Solo core efficienti e frequenze limitate per prolungare la durata della batteria</string>
     <string name="cpu_profile_normal">Normale</string>
     <string name="cpu_profile_normal_summary">Tutti i core attivi con il normale intervallo adattivo del kernel</string>
     <string name="cpu_profile_boost">Boost</string>
@@ -227,4 +226,8 @@
     <string name="gpu_thermal_title">Ignora limite termico</string>
     <string name="gpu_thermal_summary">Più calore. Ripristinato a 45 °C della batteria o al riavvio</string>
     <string name="gpu_thermal_restored">Batteria calda, limite termico della GPU ripristinato</string>
+    <string name="refresh_rate_title">Frequenza di aggiornamento per app</string>
+    <string name="refresh_rate_summary">Scegli la frequenza di aggiornamento per ogni app</string>
+    <string name="refresh_rate_default">Predefinita di sistema</string>
+    <string name="refresh_rate_search">Cerca app</string>
 </resources>

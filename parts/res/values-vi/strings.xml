@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Cấu hình thích ứng với tần số mà hạt nhân hiển thị. Tính năng bảo vệ nhiệt của Android vẫn hoạt động ở mọi chế độ.</string>
     <string name="cpu_profiles_category">Hồ sơ năng lực</string>
     <string name="cpu_profile_economy">Trình tiết kiệm pin</string>
-    <string name="cpu_profile_economy_summary">Chỉ các lõi hiệu quả, giới hạn tần số để có thời lượng pin dài hơn</string>
     <string name="cpu_profile_normal">Bình thường</string>
     <string name="cpu_profile_normal_summary">Tất cả các lõi được kích hoạt với phạm vi thích ứng bình thường của hạt nhân</string>
     <string name="cpu_profile_boost">Tăng cường</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Bỏ qua giới hạn nhiệt</string>
     <string name="gpu_thermal_summary">Nóng hơn. Khôi phục khi pin đạt 45 °C hoặc khởi động lại</string>
     <string name="gpu_thermal_restored">Pin nóng, đã khôi phục giới hạn nhiệt GPU</string>
+    <string name="refresh_rate_title">Tốc độ làm mới theo ứng dụng</string>
+    <string name="refresh_rate_summary">Chọn tốc độ làm mới cho từng ứng dụng</string>
+    <string name="refresh_rate_default">Mặc định của hệ thống</string>
+    <string name="refresh_rate_search">Tìm ứng dụng</string>
 </resources>

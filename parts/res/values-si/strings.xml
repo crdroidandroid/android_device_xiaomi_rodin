@@ -16,7 +16,6 @@
     <string name="cpu_control_description">පැතිකඩ කර්නලය මගින් නිරාවරණය වන සංඛ්‍යාතවලට අනුගත වේ. ඇන්ඩ්‍රොයිඩ් තාප ආරක්ෂණය සෑම මාදිලියකම සක්‍රීයව පවතී.</string>
     <string name="cpu_profiles_category">කාර්ය සාධන පැතිකඩ</string>
     <string name="cpu_profile_economy">බැටරි සුරැකුම</string>
-    <string name="cpu_profile_economy_summary">කාර්යක්ෂමතා මධ්‍යයන් පමණි, වැඩි බැටරි ආයු කාලයක් සඳහා සීමා කර ඇති සංඛ්‍යාත</string>
     <string name="cpu_profile_normal">සාමාන්ය</string>
     <string name="cpu_profile_normal_summary">සියලුම හරයන් කර්නලයේ සාමාන්‍ය අනුවර්තන පරාසය සමඟ සක්‍රීය කර ඇත</string>
     <string name="cpu_profile_boost">බූස්ට්</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">තාප සීමාව නොසලකා හරින්න</string>
     <string name="gpu_thermal_summary">වැඩි උණුසුම. 45 °C බැටරියේ හෝ නැවත පණගැන්වීමෙන් පසු ප්‍රතිසාධනය කරන ලදී</string>
     <string name="gpu_thermal_restored">බැටරි උණුසුම්, GPU තාප සීමාව ප්‍රතිසාධනය කරන ලදී</string>
+    <string name="refresh_rate_title">යෙදුම අනුව නැවුම් කිරීමේ අනුපාතය</string>
+    <string name="refresh_rate_summary">එක් එක් යෙදුම සඳහා නැවුම් කිරීමේ අනුපාතයක් තෝරන්න</string>
+    <string name="refresh_rate_default">පද්ධති පෙරනිමිය</string>
+    <string name="refresh_rate_search">යෙදුම් සොයන්න</string>
 </resources>

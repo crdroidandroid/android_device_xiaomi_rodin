@@ -16,7 +16,6 @@
     <string name="cpu_control_description">சுயவிவரங்கள் கர்னலால் வெளிப்படும் அதிர்வெண்களுக்கு ஏற்றவாறு மாற்றியமைக்கின்றன. ஆண்ட்ராய்டு வெப்ப பாதுகாப்பு ஒவ்வொரு பயன்முறையிலும் செயலில் உள்ளது.</string>
     <string name="cpu_profiles_category">செயல்திறன் சுயவிவரம்</string>
     <string name="cpu_profile_economy">பேட்டரி சேமிப்பு</string>
-    <string name="cpu_profile_economy_summary">திறன் கோர்கள் மட்டும், நீண்ட பேட்டரி ஆயுள் கொண்ட அதிர்வெண்கள்</string>
     <string name="cpu_profile_normal">இயல்பானது</string>
     <string name="cpu_profile_normal_summary">கர்னலின் இயல்பான அடாப்டிவ் வரம்பில் அனைத்து கோர்களும் இயக்கப்பட்டன</string>
     <string name="cpu_profile_boost">பூஸ்ட்</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">வெப்ப வரம்பைப் புறக்கணிக்கவும்</string>
     <string name="gpu_thermal_summary">அதிக வெப்பம். 45 °C பேட்டரியில் அல்லது மறுதொடக்கம் செய்த பிறகு மீட்டமைக்கப்பட்டது</string>
     <string name="gpu_thermal_restored">பேட்டரி சூடாக உள்ளது, GPU வெப்ப வரம்பு மீட்டமைக்கப்பட்டது</string>
+    <string name="refresh_rate_title">ஒவ்வொரு ஆப்ஸுக்குமான ரெஃப்ரெஷ் ரேட்</string>
+    <string name="refresh_rate_summary">ஒவ்வொரு ஆப்ஸுக்கும் ரெஃப்ரெஷ் ரேட்டைத் தேர்வுசெய்யவும்</string>
+    <string name="refresh_rate_default">சிஸ்டம் இயல்புநிலை</string>
+    <string name="refresh_rate_search">ஆப்ஸைத் தேடுக</string>
 </resources>

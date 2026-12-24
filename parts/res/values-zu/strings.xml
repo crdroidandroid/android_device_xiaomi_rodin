@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Amaphrofayili ajwayelana namaza avezwa yi-kernel. Ukuvikelwa kwe-thermal ye-Android kuhlala kusebenza kuyo yonke imodi.</string>
     <string name="cpu_profiles_category">Iphrofayela yokusebenza</string>
     <string name="cpu_profile_economy">Isilondolozi sebhethri</string>
-    <string name="cpu_profile_economy_summary">Ama-cores okusebenza kahle kuphela, amafrikhwensi anqunyelwe impilo ende yebhethri</string>
     <string name="cpu_profile_normal">Jwayelekile</string>
     <string name="cpu_profile_normal_summary">Wonke ama-cores anikwe amandla ngobubanzi obujwayelekile be-kernel</string>
     <string name="cpu_profile_boost">Thuthukisa</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Ziba umkhawulo wokushisa</string>
     <string name="gpu_thermal_summary">Ukushisa okwengeziwe. Kubuyiselwa ku-45 °C webhethri noma ngemva kokuqalisa</string>
     <string name="gpu_thermal_restored">Ibhethri liyashisa, umkhawulo wokushisa we-GPU ubuyisiwe</string>
+    <string name="refresh_rate_title">Izinga lokuvuselela nge-app ngayinye</string>
+    <string name="refresh_rate_summary">Khetha izinga lokuvuselela le-app ngayinye</string>
+    <string name="refresh_rate_default">Okuzenzakalelayo kwesistimu</string>
+    <string name="refresh_rate_search">Sesha ama-app</string>
 </resources>

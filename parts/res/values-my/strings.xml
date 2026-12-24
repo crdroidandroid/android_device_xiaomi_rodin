@@ -16,7 +16,6 @@
     <string name="cpu_control_description">ပရိုဖိုင်များသည် kernel မှထုတ်လွှတ်သော ကြိမ်နှုန်းများနှင့် လိုက်လျောညီထွေဖြစ်စေသည်။ Android အပူကာကွယ်ရေးသည် မုဒ်တိုင်းတွင် ဆက်လက်ရှိနေပါသည်။</string>
     <string name="cpu_profiles_category">Performance နော်။</string>
     <string name="cpu_profile_economy">ဘက်ထရီ အားထိန်း</string>
-    <string name="cpu_profile_economy_summary">စွမ်းဆောင်ရည် core များသာ၊ ဘက်ထရီသက်တမ်း ပိုကြာအောင် ကန့်သတ်ထားသော ကြိမ်နှုန်းများ</string>
     <string name="cpu_profile_normal">ပုံမှန်</string>
     <string name="cpu_profile_normal_summary">cores အားလုံးကို kernel ၏ ပုံမှန် adaptive range ဖြင့် ဖွင့်ထားသည်။</string>
     <string name="cpu_profile_boost">မြှင့်တင်ပါ။</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">အပူကန့်သတ်ချက်ကို လျစ်လျူရှုပါ။</string>
     <string name="gpu_thermal_summary">ပိုပူတယ်။ ဘက်ထရီ 45 ဒီဂရီစင်တီဂရိတ်တွင် သို့မဟုတ် ပြန်လည်စတင်ပြီးနောက် ပြန်လည်ရယူသည်။</string>
     <string name="gpu_thermal_restored">ဘက်ထရီပူ၊ GPU အပူကန့်သတ်ချက်ကို ပြန်လည်ရယူသည်။</string>
+    <string name="refresh_rate_title">အက်ပ်အလိုက် ပြန်လည်စတင်နှုန်း</string>
+    <string name="refresh_rate_summary">အက်ပ်တစ်ခုစီအတွက် ပြန်လည်စတင်နှုန်း ရွေးပါ</string>
+    <string name="refresh_rate_default">စနစ်မူရင်း</string>
+    <string name="refresh_rate_search">အက်ပ်များ ရှာရန်</string>
 </resources>

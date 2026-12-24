@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Profiller çekirdeğin açığa çıkardığı frekanslara uyum sağlar. Android termal koruması her modda etkin kalır.</string>
     <string name="cpu_profiles_category">Performans profili</string>
     <string name="cpu_profile_economy">Pil Tasarrufu</string>
-    <string name="cpu_profile_economy_summary">Yalnızca verimlilik çekirdekleri, daha uzun pil ömrü için frekanslar sınırlandırılmıştır</string>
     <string name="cpu_profile_normal">Normal</string>
     <string name="cpu_profile_normal_summary">Tüm çekirdekler, çekirdeğin normal uyarlanabilir aralığıyla etkinleştirildi</string>
     <string name="cpu_profile_boost">Arttır</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Termal sınırı göz ardı et</string>
     <string name="gpu_thermal_summary">Daha fazla ısı. 45 °C pilde veya yeniden başlatmanın ardından geri yüklendi</string>
     <string name="gpu_thermal_restored">Pil sıcak, GPU termal sınırı geri yüklendi</string>
+    <string name="refresh_rate_title">Uygulamaya özel yenileme hızı</string>
+    <string name="refresh_rate_summary">Her uygulama için yenileme hızı seçin</string>
+    <string name="refresh_rate_default">Sistem varsayılanı</string>
+    <string name="refresh_rate_search">Uygulama ara</string>
 </resources>

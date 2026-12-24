@@ -16,7 +16,6 @@
     <string name="cpu_control_description">پروفایل ها با فرکانس هایی که توسط هسته در معرض دید قرار می گیرند سازگار می شوند. حفاظت حرارتی اندروید در هر حالت فعال باقی می ماند.</string>
     <string name="cpu_profiles_category">نمایه عملکرد</string>
     <string name="cpu_profile_economy">بهینه‌سازی باتری</string>
-    <string name="cpu_profile_economy_summary">فقط هسته های کارآمد، فرکانس ها برای عمر باتری بیشتر محدود شده است</string>
     <string name="cpu_profile_normal">عادی</string>
     <string name="cpu_profile_normal_summary">همه هسته‌ها با محدوده تطبیقی معمولی هسته فعال شده‌اند</string>
     <string name="cpu_profile_boost">تقویت</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">محدودیت حرارتی را نادیده بگیرید</string>
     <string name="gpu_thermal_summary">گرمای بیشتر در باتری 45 درجه سانتیگراد یا پس از راه اندازی مجدد بازیابی می شود</string>
     <string name="gpu_thermal_restored">باتری داغ است، محدودیت حرارتی GPU بازیابی شد</string>
+    <string name="refresh_rate_title">نرخ بازآوری برای هر برنامه</string>
+    <string name="refresh_rate_summary">برای هر برنامه نرخ بازآوری انتخاب کنید</string>
+    <string name="refresh_rate_default">پیش‌فرض سیستم</string>
+    <string name="refresh_rate_search">جستجوی برنامه‌ها</string>
 </resources>

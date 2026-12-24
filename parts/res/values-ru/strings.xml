@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Профили адаптируются к частотам, предоставляемым ядром. Тепловая защита Android остается активной в любом режиме.</string>
     <string name="cpu_profiles_category">Профиль производительности</string>
     <string name="cpu_profile_economy">Режим энергосбережения</string>
-    <string name="cpu_profile_economy_summary">Только эффективные ядра, частота ограничена для увеличения срока службы батареи</string>
     <string name="cpu_profile_normal">Нормальный</string>
     <string name="cpu_profile_normal_summary">Все ядра включены в обычном адаптивном диапазоне ядра.</string>
     <string name="cpu_profile_boost">Повышение</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Игнорировать температурный предел</string>
     <string name="gpu_thermal_summary">Больше тепла. Восстанавливается при температуре батареи 45 °C или после перезагрузки.</string>
     <string name="gpu_thermal_restored">Батарея горячая, температурный предел графического процессора восстановлен</string>
+    <string name="refresh_rate_title">Частота обновления для приложений</string>
+    <string name="refresh_rate_summary">Выберите частоту обновления для каждого приложения</string>
+    <string name="refresh_rate_default">Системная по умолчанию</string>
+    <string name="refresh_rate_search">Поиск приложений</string>
 </resources>

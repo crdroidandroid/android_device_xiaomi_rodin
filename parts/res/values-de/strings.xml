@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Profile passen sich den vom Kernel bereitgestellten Frequenzen an. Der Android-Wärmeschutz bleibt in jedem Modus aktiv.</string>
     <string name="cpu_profiles_category">Leistungsprofil</string>
     <string name="cpu_profile_economy">Energiesparmodus</string>
-    <string name="cpu_profile_economy_summary">Nur Effizienzkerne, Frequenzen begrenzt für längere Batterielebensdauer</string>
     <string name="cpu_profile_normal">Normal</string>
     <string name="cpu_profile_normal_summary">Alle Kerne sind mit dem normalen adaptiven Bereich des Kernels aktiviert</string>
     <string name="cpu_profile_boost">Boost</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Ignorieren Sie die thermische Grenze</string>
     <string name="gpu_thermal_summary">Mehr Hitze. Wird bei 45 °C Batterie oder nach einem Neustart wiederhergestellt</string>
     <string name="gpu_thermal_restored">Akku heiß, GPU-Temperaturgrenze wiederhergestellt</string>
+    <string name="refresh_rate_title">Bildwiederholrate pro App</string>
+    <string name="refresh_rate_summary">Bildwiederholrate für jede App auswählen</string>
+    <string name="refresh_rate_default">Systemstandard</string>
+    <string name="refresh_rate_search">Apps suchen</string>
 </resources>

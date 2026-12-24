@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Profillər nüvənin məruz qaldığı tezliklərə uyğunlaşır. Android istilik qorunması hər rejimdə aktiv olaraq qalır.</string>
     <string name="cpu_profiles_category">Performans profili</string>
     <string name="cpu_profile_economy">Enerjiyə qənaət</string>
-    <string name="cpu_profile_economy_summary">Yalnız səmərəlilik nüvələri, daha uzun batareya ömrü üçün tezliklər məhdudlaşdırılır</string>
     <string name="cpu_profile_normal">Normal</string>
     <string name="cpu_profile_normal_summary">Bütün nüvələr nüvənin normal adaptiv diapazonu ilə aktivləşdirilib</string>
     <string name="cpu_profile_boost">Gücləndirin</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Termal limiti nəzərə alma</string>
     <string name="gpu_thermal_summary">Daha çox istilik. 45 °C batareyada və ya yenidən başladıqdan sonra bərpa olunur</string>
     <string name="gpu_thermal_restored">Batareya isti, GPU istilik limiti bərpa edildi</string>
+    <string name="refresh_rate_title">Tətbiq üzrə yenilənmə tezliyi</string>
+    <string name="refresh_rate_summary">Hər tətbiq üçün yenilənmə tezliyini seçin</string>
+    <string name="refresh_rate_default">Sistem defoltu</string>
+    <string name="refresh_rate_search">Tətbiq axtarın</string>
 </resources>

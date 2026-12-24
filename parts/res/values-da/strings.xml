@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Profiler tilpasser sig de frekvenser, der eksponeres af kernen. Android termisk beskyttelse forbliver aktiv i alle tilstande.</string>
     <string name="cpu_profiles_category">Præstationsprofil</string>
     <string name="cpu_profile_economy">Batterisparefunktion</string>
-    <string name="cpu_profile_economy_summary">Kun effektivitetskerner, frekvenser begrænset for længere batterilevetid</string>
     <string name="cpu_profile_normal">Normal</string>
     <string name="cpu_profile_normal_summary">Alle kerner aktiveret med kernens normale adaptive område</string>
     <string name="cpu_profile_boost">Boost</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Ignorer termisk grænse</string>
     <string name="gpu_thermal_summary">Mere varme. Gendannet ved 45 °C batteri eller efter genstart</string>
     <string name="gpu_thermal_restored">Varmt batteri, GPU\'s termiske grænse gendannet</string>
+    <string name="refresh_rate_title">Opdateringshastighed pr. app</string>
+    <string name="refresh_rate_summary">Vælg en opdateringshastighed for hver app</string>
+    <string name="refresh_rate_default">Systemstandard</string>
+    <string name="refresh_rate_search">Søg efter apps</string>
 </resources>

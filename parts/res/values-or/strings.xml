@@ -16,7 +16,6 @@
     <string name="cpu_control_description">ପ୍ରୋଫାଇଲ୍ କର୍ଣ୍ଣଲ ଦ୍ୱାରା ପ୍ରକାଶିତ ଫ୍ରିକ୍ୱେନ୍ସି ସହିତ ଖାପ ଖାଏ | ଆଣ୍ଡ୍ରଏଡ୍ ଥର୍ମାଲ୍ ସୁରକ୍ଷା ପ୍ରତ୍ୟେକ ମୋଡ୍ ରେ ସକ୍ରିୟ ରହିଥାଏ |</string>
     <string name="cpu_profiles_category">କାର୍ଯ୍ୟଦକ୍ଷତା ପ୍ରୋଫାଇଲ୍ |</string>
     <string name="cpu_profile_economy">ବେଟେରୀ ସେଭର</string>
-    <string name="cpu_profile_economy_summary">କେବଳ ଦକ୍ଷତା ମୂଳ, ଅଧିକ ବ୍ୟାଟେରୀ ଜୀବନ ପାଇଁ ଫ୍ରିକ୍ୱେନ୍ସିଗୁଡିକ କ୍ୟାପ୍ |</string>
     <string name="cpu_profile_normal">ସାଧାରଣ |</string>
     <string name="cpu_profile_normal_summary">କର୍ଣ୍ଣଲର ସାଧାରଣ ଆଡାପ୍ଟିଭ୍ ପରିସର ସହିତ ସମସ୍ତ କୋର ସକ୍ଷମ |</string>
     <string name="cpu_profile_boost">ବୃଦ୍ଧି କର |</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">ତାପଜ ସୀମାକୁ ଅଣଦେଖା କରନ୍ତୁ |</string>
     <string name="gpu_thermal_summary">ଅଧିକ ଉତ୍ତାପ | 45 ° C ବ୍ୟାଟେରୀରେ କିମ୍ବା ପୁନ bo ବୁଟ ପରେ ପୁନ ored ସ୍ଥାପିତ |</string>
     <string name="gpu_thermal_restored">ବ୍ୟାଟେରୀ ଗରମ, ଜିପିୟୁ ତାପଜ ସୀମା ପୁନ restored ସ୍ଥାପିତ ହେଲା |</string>
+    <string name="refresh_rate_title">ପ୍ରତି ଆପର ରିଫ୍ରେସ ରେଟ</string>
+    <string name="refresh_rate_summary">ପ୍ରତ୍ୟେକ ଆପ ପାଇଁ ରିଫ୍ରେସ ରେଟ ବାଛନ୍ତୁ</string>
+    <string name="refresh_rate_default">ସିଷ୍ଟମ ଡିଫଲ୍ଟ</string>
+    <string name="refresh_rate_search">ଆପଗୁଡ଼ିକ ସର୍ଚ୍ଚ କରନ୍ତୁ</string>
 </resources>

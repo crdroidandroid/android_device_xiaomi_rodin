@@ -16,7 +16,6 @@
     <string name="cpu_control_description">プロファイルは、カーネルによって公開される周波数に適応します。 Android の熱保護はどのモードでも有効なままです。</string>
     <string name="cpu_profiles_category">パフォーマンスプロファイル</string>
     <string name="cpu_profile_economy">バッテリー セーバー</string>
-    <string name="cpu_profile_economy_summary">効率コアのみ、バッテリー寿命を延ばすために周波数制限あり</string>
     <string name="cpu_profile_normal">通常</string>
     <string name="cpu_profile_normal_summary">カーネルの通常の適応範囲ですべてのコアが有効化</string>
     <string name="cpu_profile_boost">ブースト</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">温度制限を無視する</string>
     <string name="gpu_thermal_summary">さらなる熱気。 45 °C バッテリーまたは再起動後に復元</string>
     <string name="gpu_thermal_restored">バッテリーが高温になり、GPU の温度制限が回復しました</string>
+    <string name="refresh_rate_title">アプリごとのリフレッシュレート</string>
+    <string name="refresh_rate_summary">アプリごとにリフレッシュレートを選択します</string>
+    <string name="refresh_rate_default">システムのデフォルト</string>
+    <string name="refresh_rate_search">アプリを検索</string>
 </resources>

@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Bidh pròifilean ag atharrachadh a rèir na tricead a tha an kernel a’ nochdadh. Tha dìon teirmeach Android fhathast gnìomhach anns a h-uile modh.</string>
     <string name="cpu_profiles_category">Pròifil dèanadais</string>
     <string name="cpu_profile_economy">Caomhnaiche a’ bhataraidh</string>
-    <string name="cpu_profile_economy_summary">Coraichean èifeachdais a-mhàin, triceadan cuibhrichte airson beatha bataraidh nas fhaide</string>
     <string name="cpu_profile_normal">àbhaisteach</string>
     <string name="cpu_profile_normal_summary">A h-uile cores air a chomasachadh le raon atharrachail àbhaisteach an kernel</string>
     <string name="cpu_profile_boost">Brosnaich</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Leig seachad a’ chrìoch theirmeach</string>
     <string name="gpu_thermal_summary">Barrachd teasa. Aisigear aig 45 °C a’ bhataraidh no an dèidh ath-thòiseachaidh</string>
     <string name="gpu_thermal_restored">Tha am bataraidh teth, chaidh crìoch theirmeach a’ GPU aiseag</string>
+    <string name="refresh_rate_title">Reat ath-nuadhachaidh gach aplacaid</string>
+    <string name="refresh_rate_summary">Tagh reat ath-nuadhachaidh airson gach aplacaid</string>
+    <string name="refresh_rate_default">Bun-roghainn an t-siostaim</string>
+    <string name="refresh_rate_search">Lorg aplacaidean</string>
 </resources>

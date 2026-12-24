@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Profil menyesuaikan diri dengan frekuensi yang didedahkan oleh kernel. Perlindungan haba Android kekal aktif dalam setiap mod.</string>
     <string name="cpu_profiles_category">Profil prestasi</string>
     <string name="cpu_profile_economy">Penjimat Bateri</string>
-    <string name="cpu_profile_economy_summary">Teras kecekapan sahaja, frekuensi dihadkan untuk hayat bateri yang lebih lama</string>
     <string name="cpu_profile_normal">Biasa</string>
     <string name="cpu_profile_normal_summary">Semua teras didayakan dengan julat penyesuaian biasa kernel</string>
     <string name="cpu_profile_boost">Boost</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Abaikan had haba</string>
     <string name="gpu_thermal_summary">Lebih panas. Dipulihkan pada bateri 45 °C atau selepas but semula</string>
     <string name="gpu_thermal_restored">Bateri panas, had haba GPU dipulihkan</string>
+    <string name="refresh_rate_title">Kadar segar semula setiap apl</string>
+    <string name="refresh_rate_summary">Pilih kadar segar semula untuk setiap apl</string>
+    <string name="refresh_rate_default">Lalai sistem</string>
+    <string name="refresh_rate_search">Cari apl</string>
 </resources>

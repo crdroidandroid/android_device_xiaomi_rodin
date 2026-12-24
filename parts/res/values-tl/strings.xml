@@ -16,7 +16,6 @@
     <string name="cpu_control_description">Ang mga profile ay umaangkop sa mga frequency na na-expose ng kernel. Nananatiling aktibo ang Android thermal protection sa bawat mode.</string>
     <string name="cpu_profiles_category">Profile ng pagganap</string>
     <string name="cpu_profile_economy">Pantipid ng Baterya</string>
-    <string name="cpu_profile_economy_summary">Mga core ng kahusayan lamang, nilimitahan ang mga frequency para sa mas mahabang buhay ng baterya</string>
     <string name="cpu_profile_normal">Normal</string>
     <string name="cpu_profile_normal_summary">Lahat ng mga core ay pinagana gamit ang normal na adaptive range ng kernel</string>
     <string name="cpu_profile_boost">Boost</string>
@@ -205,4 +204,8 @@
     <string name="gpu_thermal_title">Huwag pansinin ang thermal limit</string>
     <string name="gpu_thermal_summary">Mas init. Naibalik sa 45 °C na baterya o pagkatapos ng pag-reboot</string>
     <string name="gpu_thermal_restored">Mainit ang baterya, naibalik ang thermal limit ng GPU</string>
+    <string name="refresh_rate_title">Refresh rate kada app</string>
+    <string name="refresh_rate_summary">Pumili ng refresh rate para sa bawat app</string>
+    <string name="refresh_rate_default">Default ng system</string>
+    <string name="refresh_rate_search">Maghanap ng mga app</string>
 </resources>
