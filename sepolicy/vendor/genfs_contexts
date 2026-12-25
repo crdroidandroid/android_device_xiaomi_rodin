@@ -55,7 +55,6 @@ genfscon sysfs /devices/platform/soc/11f01000.i2c/i2c-5/5-0034/11f01000.i2c:mt63
 genfscon sysfs /devices/platform/soc/11f04000.i2c/i2c-12/12-0055/power_supply/                                	u:object_r:sysfs_batteryinfo:s0
 genfscon sysfs /devices/platform/soc/11280000.i2c/i2c-10/10-0055/power_supply                                   u:object_r:sysfs_batteryinfo:s0
 genfscon sysfs /devices/platform/soc/11280000.i2c/i2c-10/10-006f/power_supply                                   u:object_r:sysfs_batteryinfo:s0
-genfscon sysfs /devices/platform/charger/power_supply                                                           u:object_r:sysfs_batteryinfo:s0
 
 # DisplayFeature
 genfscon sysfs /devices/virtual/mi_display/disp_feature/disp-DSI-0                                    u:object_r:vendor_sysfs_displayfeature:s0

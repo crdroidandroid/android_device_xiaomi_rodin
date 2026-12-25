@@ -116,7 +116,7 @@
             <Limit name="size" min="64x64" max="4096x2176" />
             <Quirk name="wants-NAL-fragments" />
             <Feature name="adaptive-playback"/>
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" value="1"/>
             <Feature name="dynamic-color-aspects"/>
             <Limit name="concurrent-instances" max="15" />
             <Limit name="performance-point-3840x2160" value="60" />
@@ -136,7 +136,7 @@
             <Quirk name="wants-NAL-fragments" />
             <Feature name="adaptive-playback"/>
             <Feature name="low-latency"/>
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" value="1"/>
             <Feature name="dynamic-color-aspects"/>
             <Limit name="concurrent-instances" max="15" />
             <Limit name="performance-point-3840x2160" value="60" />
@@ -145,7 +145,7 @@
             <Alias name="OMX.MTK.VIDEO.DECODER.HEVC" />
             <Limit name="size" min="16x16" max="4096x2176" />
             <Feature name="adaptive-playback"/>
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" value="1"/>
             <Feature name="dynamic-color-aspects"/>
             <Limit name="concurrent-instances" max="15" />
             <Limit name="performance-point-3840x2160" value="60" />
@@ -163,7 +163,7 @@
             <Limit name="size" min="16x16" max="4096x2176" />
             <Feature name="adaptive-playback"/>
             <Feature name="low-latency"/>
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" value="1"/>
             <Feature name="dynamic-color-aspects"/>
             <Limit name="concurrent-instances" max="15" />
             <Limit name="performance-point-3840x2160" value="60" />
@@ -172,7 +172,7 @@
             <Alias name="OMX.MTK.VIDEO.DECODER.HEVC" />
             <Limit name="size" min="16x16" max="4096x2176" />
             <Feature name="adaptive-playback"/>
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" value="1"/>
             <Feature name="dynamic-color-aspects"/>
             <Limit name="concurrent-instances" max="15" />
             <Limit name="bitrate" range="1-100000000"/>
@@ -200,7 +200,7 @@
             <Limit name="alignment" value="1x1" />
             <Limit name="size" min="16x16" max="4096x2176" />
             <Feature name="adaptive-playback"/>
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" value="1"/>
             <Feature name="dynamic-color-aspects"/>
             <Limit name="concurrent-instances" max="15" />
             <Limit name="performance-point-3840x2160" value="60" />
@@ -221,7 +221,7 @@
             <Limit name="alignment" value="1x1" />
             <Feature name="adaptive-playback"/>
             <Feature name="low-latency"/>
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" value="1"/>
             <Feature name="dynamic-color-aspects"/>
             <Limit name="concurrent-instances" max="15" />
             <Limit name="performance-point-3840x2160" value="60" />
@@ -231,7 +231,7 @@
             <Limit name="alignment" value="1x1" />
             <Limit name="size" min="16x16" max="4096x2176" />
             <Feature name="adaptive-playback"/>
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" value="1"/>
             <Feature name="dynamic-color-aspects"/>
             <Limit name="concurrent-instances" max="15" />
             <Limit name="performance-point-3840x2160" value="60" />
@@ -252,7 +252,7 @@
             <Limit name="alignment" value="1x1" />
             <Feature name="adaptive-playback"/>
             <Feature name="low-latency"/>
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" value="1"/>
             <Feature name="dynamic-color-aspects"/>
             <Limit name="concurrent-instances" max="15" />
             <Limit name="performance-point-3840x2160" value="60" />
@@ -267,7 +267,7 @@
             <Limit name="blocks-per-second" range="1-491520" />
             <Limit name="bitrate" range="1-40000000" />
             <Feature name="adaptive-playback" />
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" value="1"/>
         </MediaCodec>
         <MediaCodec name="c2.android.hevc.decoder" type="video/hevc" update="true">
             <Alias name="OMX.google.hevc.decoder" />
@@ -279,7 +279,7 @@
             <Limit name="blocks-per-second" range="1-491520" />
             <Limit name="bitrate" range="1-5000000" />
             <Feature name="adaptive-playback" />
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" value="1"/>
         </MediaCodec>
         <MediaCodec name="c2.android.vp9.decoder" type="video/x-vnd.on2.vp9" update="true">
             <Alias name="OMX.google.vp9.decoder" />
@@ -290,7 +290,7 @@
                 <Limit name="blocks-per-second" range="1-108000" />
                 <Limit name="bitrate" range="1-5000000" />
             <Feature name="adaptive-playback" />
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" value="1"/>
         </MediaCodec>
         <MediaCodec name="c2.android.av1.decoder" type="video/av01" update="true">
             <Limit name="size" min="2x2" max="1920x1080" />
@@ -300,7 +300,7 @@
             <Limit name="blocks-per-second" range="1-2073600" />
             <Limit name="bitrate" range="1-120000000" />
             <Feature name="adaptive-playback" />
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" value="1"/>
         </MediaCodec>
     </Decoders>
     <Encoders>
@@ -354,7 +354,7 @@
             <Limit name="performance-point-1920x1079" value="180" />
             <Limit name="performance-point-1920x1080" value="120" />
             <Feature name="encoding-statistics" />
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" value="1"/>
         </MediaCodec>
         <MediaCodec name="c2.mtk.hevc.encoder" type="video/hevc">
             <Alias name="OMX.MTK.VIDEO.ENCODER.HEVC" />
@@ -374,7 +374,7 @@
             <Feature name="encoding-statistics" />
             <Feature name="hdr-editing"/>
             <Feature name="hlg-editing"/>
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" value="1"/>
         </MediaCodec>
         <MediaCodec name="c2.mtk.heif.encoder" type="image/vnd.android.heic" >
             <Alias name="OMX.MTK.VIDEO.ENCODER.HEIF" />

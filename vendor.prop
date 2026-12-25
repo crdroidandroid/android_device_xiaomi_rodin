@@ -118,6 +118,8 @@ ro.crypto.volume.options=aes-256-xts:aes-256-hctr2
 # Display
 debug.mediatek.disp_decompress=1
 debug.renderengine.backend=skiaglthreaded
+debug.renderengine.skia_tracing_enabled=false
+debug.renderengine.skia_use_perfetto_track_events=false
 debug.sf.auto_latch_unsignaled=1
 debug.sf.default_idle_timer_ms=1100
 debug.sf.dim_in_gamma_in_enhanced_screenshots=1
@@ -151,6 +153,8 @@ debug.sf.enable_sdr_dimming=1
 debug.sf.frame_rate_multiple_threshold=120
 debug.sf.hwc.min.duration=2000000
 debug.sf.predict_hwc_composition_strategy=0
+debug.sf.enable_transaction_tracing=false
+debug.sf.enable_egl_image_tracker=0
 debug.sf.set_binder_thread_rt=1
 debug.sf.set_idle_timer_ms=1100
 debug.sf.treat_170m_as_sRGB=1
@@ -211,6 +215,9 @@ vendor.agps.submarine.mode=0
 ro.vendor.gps.chrdev=gps_drv_dl_v051
 
 # Graphics
+debug.hwui.use_hint_manager=true
+debug.hwui.skia_tracing_enabled=false
+debug.hwui.skia_use_perfetto_track_events=false
 debug.hwui.initialize_gl_always=0
 debug.hwui.render_dirty_regions=false
 ro.hwui.use_vulkan=true

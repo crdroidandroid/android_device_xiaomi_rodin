@@ -14,7 +14,6 @@ IS_PHONE := true
 TARGET_FACE_UNLOCK_SUPPORTED := true
 TARGET_SUPPORTS_QUICK_TAP := true
 TARGET_SUPPORTS_BLUR := true
-TARGET_HAS_UDFPS := true
 
 PRODUCT_BRAND := Xiaomi
 PRODUCT_DEVICE := rodin
@@ -33,7 +32,7 @@ PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="rodin-user 17 CP2A.260605.016 OS4.0.2.0.XOJMIXM release-keys" \
-    BuildFingerprint=POCO/rodin_global/rodin:15/AP3A.240905.015.A2/OS4.0.2.0.XOJMI:user/release-keys \
+    BuildFingerprint=Xiaomi/rodin/missi:17/CP2A.260605.016/OS4.0.2.0.XOJMIXM:user/release-keys \
     DeviceName=rodin \
     DeviceProduct=rodin_global \
     SystemDevice=rodin \
