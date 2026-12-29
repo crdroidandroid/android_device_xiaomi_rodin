@@ -17,10 +17,10 @@
     <bool name="config_adaptive_sleep_available">true</bool>
 
     <!-- Fast brightness animation ramp rate in brightness units per second-->
-    <integer name="config_brightness_ramp_rate_fast">4932</integer>
+    <integer name="config_brightness_ramp_rate_fast">180</integer>
 
     <!-- Slow brightness animation ramp rate in brightness units per second-->
-    <integer name="config_brightness_ramp_rate_slow">3932</integer>
+    <integer name="config_brightness_ramp_rate_slow">60</integer>
 
     <!-- Disable screen brightness adjustments while in Doze/Ambient Display mode -->
     <bool name="config_brightWhenDozing">false</bool>
